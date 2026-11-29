@@ -29,7 +29,7 @@
     },
     "alvos": [
       "🎯 Linha Laranja 686 (58.656) — ATINGIDO 29/11 08:26 (mín 58.194; fechou 58.698)",
-      "🎯 próximo: cluster ~57,7K (Linha Vinho 57.910/MA686 3D 57.845/EMA777 3D 57.757/Trend Agulhadas 2023 57.748/Linha Branca 57.380) → ~56,96K (EMA2401 1D/EMA343 1W/EMA77 1M)"
+      "🎯 FINAL do short: Linha Branca do 343 (~57,38K em 29/11 08:26) = entrada long do Dollynho → zera e vira long (Augustus 29/11 ~08:50); no caminho: Linha Vinho 57.910/MA686 3D 57.845/EMA777 3D 57.757/Trend Agulhadas 2023 57.748"
     ],
     "stop": "fechamento do 343 ACIMA da MA7 da vela (14:09: > ~59.249 = média dos últimos 6 fechamentos; EMA7 atual 59.341) — linha dele (28/11 ~14:30) e stop na MA7 no lucro (MA7 59.315 < entrada 59.863). Fechou ACIMA = zera o short; long no fechamento seguinte que confirmar ACIMA da MA7. Intracandle não stopa. | anterior: 08:26 > ~59.418",
     "historico_stop": [
@@ -126,7 +126,13 @@
       "plano_29_11_0826": "'Entraremos na Linha Branca, se tivermos essa oportunidade.' = long na Linha Branca do 343 (~57,38K no alvos.py em 29/11 08:26; desce ~42/dia), ordem no nível. Gatilhos anteriores (confirmação ACIMA da MA7 / arrefecimento total do Stoch) seguem válidos até ele dizer o contrário."
     },
     "dollynho_28_11_2100": "686 e 343 28/11 21:00 (343): 'Seguimos ABAIXO da MA7/EMA7;' 'Seguimos na Região dos Traps;' 'StochRSI cruzou!!, mas AINDA segue ABAIXO do Suporte Inferior, portanto, cuidado. Lembre do Contexto.' 'Sigo fora neste timeframe, aguardando arrefecimento total do StochRSI, ou recuperação confirmada ACIMA da MA7.' 'Bom domingo a todos!' Print 343 (21:55): ABAIXO DA LINHA VERMELHA (~61,8K), ABAIXO DA MA7, ACIMA DA LINHA BRANCA (~57,3K); RSI ABAIXO DO SUPORTE INFERIOR!!; Stoch CRUZOU 👀. Ele FORA.",
-    "dollynho_29_11_0826": "343 29/11 08:26: 'Ainda bem que aguardamos, não é mesmo? 😅' 'É o que costuma acontecer na Região dos Traps: Traps!' 'Pois bem, saímos da Região dos Traps;' 'StochRSI finalmente Zerou;' (K 7,61 nos dados) 'Entraremos na Linha Branca, se tivermos essa oportunidade.' 'Bom dia, senhores.' Print: ABAIXO da Linha Vermelha (~61,6K) e da MA7, ACIMA da Linha Branca (~57,3K); RSI ABAIXO DO SUPORTE INFERIOR!!; Stoch 'AINDA TEM ESPAÇO' 👀. Ele FORA; nosso short mantido."
+    "dollynho_29_11_0826": "343 29/11 08:26: 'Ainda bem que aguardamos, não é mesmo? 😅' 'É o que costuma acontecer na Região dos Traps: Traps!' 'Pois bem, saímos da Região dos Traps;' 'StochRSI finalmente Zerou;' (K 7,61 nos dados) 'Entraremos na Linha Branca, se tivermos essa oportunidade.' 'Bom dia, senhores.' Print: ABAIXO da Linha Vermelha (~61,6K) e da MA7, ACIMA da Linha Branca (~57,3K); RSI ABAIXO DO SUPORTE INFERIOR!!; Stoch 'AINDA TEM ESPAÇO' 👀. Ele FORA; nosso short mantido.",
+    "plano_linha_branca": {
+      "aprovado": "29/11 ~08:50 (Augustus: 'acompanhar ele')",
+      "acao": "mínima do 343 tocando a Linha Branca (alvos.py, ~57,38K em 29/11 08:26) → zera o short no nível e abre long no nível junto com o Dollynho",
+      "stop_long": "ele não deu ('stop justinho' na mensagem); referência interna: fechamento do 343 ABAIXO da Linha Branca",
+      "alvos_long": "MA7/EMA7 do 343 → MA21/EMA21"
+    }
   },
   "686m": {
     "postura": "short; 🎯 MA539 CONFIRMADO ABAIXO 12/11 21:00 (sem novo alvo definido)",
