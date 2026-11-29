@@ -165,7 +165,8 @@
     "rsi_atl": 9.63,
     "suportes_ciclo_dollynho": "EMA2401 ~56,9K → MA2401 ~52,7K (fundo do último ciclo) → MA2744 ~47,3K (24/11 21:00)",
     "dollynho_25_11": "DIÁRIO 25/11 21:00: 'Seguimos ABAIXO da MA7, mas deixamos um candle extremamente bullish, acima de outro já mais bullish ainda!!'; 'bounce na Média do RSI'; 'StochRSI segue indo testar a Resistência Superior'; 'o parâmetro segue sendo a MA7/EMA7. Abaixo delas seguimos bearish.' Print: ACIMA da EMA2401 (56.918) = suporte; RSI Suporte Inferior do Diário marcado em 41,86.",
-    "dollynho_27_11": "DIÁRIO 27/11 21:00 (Log 341): 'QED! A regra é clara, se recuperou apenas a MA7, mas ainda não a EMA7, presuma bull trap! Pois eis o bull trap! 😅' 'Perdemos a MA7;' 'Ainda assim, seguimos ACIMA da Média no RSI;' 'StochRSI ACIMA da Resistência Superior: aceleração ou reversão!' 'Amanhã é sábado... só no domingo tomar seu rumo.' 'Acompanhemos!' Print: ABAIXO da MA7/MA1617/Linha Laranja/Agulhada 2024, ACIMA da EMA2401 (56.918); RSI ACIMA DA MÉDIA; Stoch ACIMA (do 80)."
+    "dollynho_27_11": "DIÁRIO 27/11 21:00 (Log 341): 'QED! A regra é clara, se recuperou apenas a MA7, mas ainda não a EMA7, presuma bull trap! Pois eis o bull trap! 😅' 'Perdemos a MA7;' 'Ainda assim, seguimos ACIMA da Média no RSI;' 'StochRSI ACIMA da Resistência Superior: aceleração ou reversão!' 'Amanhã é sábado... só no domingo tomar seu rumo.' 'Acompanhemos!' Print: ABAIXO da MA7/MA1617/Linha Laranja/Agulhada 2024, ACIMA da EMA2401 (56.918); RSI ACIMA DA MÉDIA; Stoch ACIMA (do 80).",
+    "dollynho_28_11": "DIÁRIO 28/11 21:00 (Log 342): 'Seguimos ABAIXO da MA7;' 'Seguimos ACIMA da Média no RSI. Vejam a lateralização do RSI junto a Média.' 'StochRSI confirmou ACIMA da Resistência Superior, mas está cruzando!! CUIDADO!!' 'Amanhã tem Fechamento Semanal, não custa lembrar.' Print = 686 (21:55): ABAIXO DA MA77, ABAIXO DA MA7, DIVERGÊNCIA (antiga), RSI ABAIXO DO SUPORTE INFERIOR, Stoch 🚨 descendo do 50. Sem trade citado (FORA)."
   },
   "1W": {
     "postura": "sem trade",
@@ -193,7 +194,7 @@
     "obs_2511": "Log 339 CONFIRMADO pelo post dele = DOIS DIAS intracandle (2D aberto, fecha 26/11); nosso 339 saiu como DIÁRIO (número igual, título diferente)",
     "obs_2611": "26/11 21:00: Log 340 CONFIRMADO pelo post dele = DOIS DIAS (2D abriu o lote; nós abrimos com TRÊS DIAS).",
     "obs_2711": "27/11 21:00: Log 341 CONFIRMADO pelo post dele = DIÁRIO (Diário abriu o lote; ele não postou o 2D). Nosso 341 abriu com DOIS DIAS aberto (número igual, título diferente).",
-    "obs_2811": "28/11 21:00: nosso Log 342 = DOIS DIAS (2D fechou hoje, abre o lote; DIÁRIO e '686 e 343' em seguida); estimativa, corrigir se ele postar outro número."
+    "obs_2811": "28/11 21:00: Log 342 CONFIRMADO pelo post dele = DIÁRIO (Diário abriu o lote; ele não postou o 2D mesmo com o 2D fechando). Nosso 342 abriu com DOIS DIAS (número igual, título diferente)."
   },
   "gatilho_long_343": {
     "regra": "BALIZA RSI 23.67 (Dollynho 13/11 08:26): RSI do 343 ABAIXO de 23.67 = não tem short (zona de long/realização); ACIMA de 23.67 = não tem long. Resposta de 12/11 ~13:36: long só se RSI < 23.67 OU 343 fechar ACIMA da MA7/EMA7.",
