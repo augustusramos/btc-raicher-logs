@@ -374,3 +374,7 @@ Base: entradas dele no toque da MA7 do 343 durante a vela (26/11 14:09, 27/11 08
 - Não pergunte ao Augustus a cada 2ª ocorrência. Registre cada ocorrência em calibracao/padroes_em_observacao.md (data, timeframe, o que ele fez, se o padrão funcionou no preço depois).
 - Só leve ao Augustus quando o padrão estiver maduro: 4+ ocorrências, nenhuma contradição clara do próprio Dollynho, e resultado no preço conferido (e, quando der, teste no histórico). Aí pergunte se faz sentido virar padrão, com os números.
 - Até a aprovação, o Log segue as regras atuais.
+
+## Tabela de resultados (30/11) — VALE SEMPRE
+- Ao fechar um trade nosso (stop, alvo ou zerado), acrescente uma linha em calibracao/resultados.md (lado, entrada data/preço, saída data/preço/motivo, % sem alavancagem) e atualize o Resumo.
+- Quando o Dollynho anunciar entrada ou saída, preencha a tabela dele (preço estimado = nível citado, marcado "est.").
