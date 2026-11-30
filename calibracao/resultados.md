@@ -30,6 +30,20 @@ Sem o trade 1: −3,8% em 5 trades. Perda média −0,76%; maior perda −1,96%.
 | long | 29/11 14:09, toque na MA7 ~59.295 | a confirmar (reentrou depois) | a confirmar | posts |
 | long | 29/11 19:52→21:00, toque na MA7 ~59.334 | 29/11 21:00, 59.942 (MA21 + RSI 50) | ~+1,0% (est.) | estado.json |
 
+## Trades antigos do Dollynho (343, jan–out/2026, reconstruídos dos posts)
+Preço = fechamento do 343 citado no post (nossos dados Bitstamp); "est." em todos. Só entram trades com entrada E saída claras no texto.
+| Lado | Entrada | Saída | Resultado (est.) |
+|---|---|---|---|
+| short | 14/01 14:09, 97.573 ("Estou shortando essa divergência") | 28/01 14:09, alvo MA343 89.853 | +8,6% |
+| short | 16/07 08:26, 64.171 | 12/08 08:26, 64.112 ("Fechamos o trade") | +0,1% (fez parciais e aumentou a mão no meio) |
+| short | 02/10 ~14:09, 85.084 | 04/10 08:26, 85.282 (stop) | −0,2% |
+| short | 05/10 21:00, 85.756 | 09/10 14:09, 82.641 (zerou na EMA21) | +3,8% |
+| short | 11/10 14:09, 83.700 | 14/10 19:52, MA231 81.348 (realizou) | +2,9% |
+| short | 25/10 08:26, 80.330 (EMA7) | 25/10 14:09, 80.694 (fechou ACIMA da MA343) | −0,5% |
+Fora da conta (incompletos/ambíguos): stops de 01/07, 14/07, 15/09, 27/09 e trades fechados em 17/03 e 06/05 sem entrada clara; short de 25/10 21:00 (entrada no 686).
+
+**Resumo Dollynho (jan–nov, trades com entrada e saída claras, incluindo os de nov acima):** maioria short; ganhos grandes quando segue a tendência (+8,6%, +3,8%, +2,9%, +19% em nov), perdas pequenas nos stops (−0,2% a −0,5%). Mesmo padrão dos nossos.
+
 ## Leitura honesta até aqui
 - Amostra pequena (6 trades nossos). Ainda não dá para dizer se o método é lucrativo.
 - Padrão visível: perdas pequenas e frequentes nos stops da MA7, um ganho grande quando o trade segue a tendência maior. Isso é típico de seguir tendência, mas precisa de mais semanas para confirmar.
