@@ -1,7 +1,7 @@
 """Placar histórico: confere as afirmações do Dollynho (ACIMA/ABAIXO das médias e da Média do RSI)
 contra os nossos dados no fechamento correspondente, para todos os posts desde dez/2025.
 
-Uso: python tools/placar_historico.py <343m.csv.gz> <686m.csv.gz> <1D.csv.gz> [343m_recente.csv.gz ...]
+Uso: python tools/placar_historico.py <343m.csv.gz> <686m.csv.gz> <1D.csv.gz> [343m_recente.csv.gz] [686m_recente.csv.gz]
 Saída: calibracao/placar_historico.csv e resumo no stdout.
 """
 import json, re, sys, datetime as dt
@@ -66,19 +66,35 @@ def claims(text):
 
 def main():
     a = sys.argv[1:]
-    dados = {"343m": prep(load([a[0]] + a[3:])), "686m": prep(load([a[1]])), "1D": prep(load([a[2]]))}
+    dados = {"343m": prep(load([a[0]] + a[3:4])), "686m": prep(load([a[1]] + a[4:5])), "1D": prep(load([a[2]]))}
     dados["1D"]["fecha"] = dados["1D"].index + pd.Timedelta(days=1)
     posts = json.load(open("calibracao/historico/dollynho_posts.json"))
     rows = []
     for pid, ts, text, *_ in posts:
-        tf = tf_of(text)
-        if not tf:
-            continue
         t = pd.Timestamp(ts, unit="ms", tz="UTC")
+        h = text.strip(" /\n")[:30].upper()
+        if h.startswith("686 E 343"):
+            # post misto: trecho antes da 1ª menção ao 343 (depois do cabeçalho) = 686; depois = 343
+            corpo = text.strip(" /\n")[9:]
+            m = re.search(r"\b343\b", corpo)
+            partes = [("686m", corpo[:m.start()] if m else corpo)] + ([("343m", corpo[m.start():])] if m else [])
+        else:
+            tf = tf_of(text)
+            if not tf:
+                continue
+            partes = [(tf, text)]
+        for tf, trecho in partes:
+            rows += avaliar(pid, t, tf, trecho, dados)
+    finalizar(rows)
+
+
+def avaliar(pid, t, tf, text, dados):
+    rows = []
+    if True:
         df = dados[tf]
         fechados = df[df["fecha"] <= t]
         if fechados.empty or (t - fechados["fecha"].iloc[-1]) > pd.Timedelta(hours=6):
-            continue
+            return rows
         bar = fechados.iloc[-1]
         for lado, col in claims(text):
             if col == "rsi_ma":
@@ -91,6 +107,10 @@ def main():
             rows.append({"post": pid, "data": t.tz_convert("America/Sao_Paulo").strftime("%Y-%m-%d %H:%M"),
                          "tf": tf, "item": col, "dele": lado, "nosso": nosso, "igual": lado == nosso,
                          "dist_pct": round((a_ / b_ - 1) * 100, 3) if col != "rsi_ma" else round(a_ - b_, 2)})
+    return rows
+
+
+def finalizar(rows):
     r = pd.DataFrame(rows)
     r.to_csv("calibracao/placar_historico.csv", index=False)
     print("posts conferidos:", r["post"].nunique(), "afirmações:", len(r), "iguais: %.1f%%" % (r["igual"].mean() * 100))
