@@ -1,0 +1,13 @@
+# Padrões do Dollynho em observação
+
+Regra (30/11): acumular ocorrências e só perguntar ao Augustus quando estiver maduro (4+ ocorrências, sem contradição dele, resultado conferido no preço).
+
+| Padrão | Ocorrências (data/TF) | Contradições | Resultado no preço | Status |
+|---|---|---|---|---|
+| Short no toque da MA7/EMA7 por baixo (espelho do long aprovado 29/11) | 30/11 14:09 343 | — | a conferir | 1 |
+| Gatilho fechado em candle grande com stop longe → ele não entra, espera reteste/Stoch arrefecer | 21/11 14:09 343 (long); 27/11 14:09 343; 27/11 21:00 686 | — | 27/11: nosso short entrou e parou no stop (−0,23%) | 3 |
+| Diário ACIMA da MA7 e ABAIXO da EMA7 = bull trap presumido | 26/11 21:00 1D; 27/11 21:00 1D | — | 27/11: confirmou bull trap | 2 |
+| Baliza do 686 na MA21 (não cita a EMA21) | 28/11 21:00 686; 29/11 21:00 686 | — | a conferir | 2 |
+| Não posta o bloco do 2D aberto | 27/11; 28/11; 29/11 | — | — | 3 |
+| Stoch "cruzando" com gap ~5 e K virando contra D no teto | 28/11 21:00 1D | — | a conferir | 1 |
+| Stoch do Diário perdendo o 80 com preço ABAIXO da MA7/EMA7 = chance de novo fundo | 29/11 21:00 1D | — | a conferir | 1 |

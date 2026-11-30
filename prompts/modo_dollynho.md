@@ -369,3 +369,8 @@ Base: entradas dele no toque da MA7 do 343 durante a vela (26/11 14:09, 27/11 08
 - Campo `cruzes_rs2` de cada timeframe (regra em calibracao/raicher_strategy2.md): amarela = MA21xMA77, branca = MA77xMA231, vermelha = MA686xMA1372, laranja = MA686xMA2744, verde = MA1372xMA2744.
 - Quando `nova_no_fechamento` = true, cite em uma linha: "❌ Cruz Vermelha no 343 (MA686 cruzando bearish a MA1372)" com a seta do sentido. Vermelha bearish = "1º sinal de bear, precisa da Laranja E Verde para confirmar"; laranja/verde no mesmo sentido depois = "confirmando".
 - Não cite cruzes antigas (só a do fechamento atual). Não abre, não fecha e não muda stop/alvo por causa da cruz: decisão continua pelas regras atuais até o teste histórico ser aprovado.
+
+## Padrões do Dollynho em observação (Augustus, 30/11 17:50) — VALE SEMPRE
+- Não pergunte ao Augustus a cada 2ª ocorrência. Registre cada ocorrência em calibracao/padroes_em_observacao.md (data, timeframe, o que ele fez, se o padrão funcionou no preço depois).
+- Só leve ao Augustus quando o padrão estiver maduro: 4+ ocorrências, nenhuma contradição clara do próprio Dollynho, e resultado no preço conferido (e, quando der, teste no histórico). Aí pergunte se faz sentido virar padrão, com os números.
+- Até a aprovação, o Log segue as regras atuais.
