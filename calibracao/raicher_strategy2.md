@@ -66,3 +66,8 @@ Nenhuma regra do método foi alterada; isto é só a descrição do indicador.
   vermelha bullish n=  1 | 100% ok, med  +7.7% (n=1) | 100% ok, med  +8.9% (n=1) | 100% ok, med +68.5% (n=1)
 ```
 Conclusão: amarela e branca não superam o acaso de forma consistente (variam entre ~40% e ~67% e trocam de sinal conforme o timeframe/horizonte). Vermelha/laranja/verde: 1 a 4 casos por timeframe, poucos demais para concluir. Uso aprovado: só narração nos Logs, não decisão.
+
+## Strategy 1 e 3 (conferidos 30/11/2026 no gráfico, todos os plots lidos)
+- Raicher Strategy (o 1): a versão atual carregada pelo TradingView é idêntica ao Strategy 2 (mesmos 22 plots e mesmas entradas; a atualização de 11/04/2019 do 1 = publicação do 2).
+- Raicher Strategy 3: 13 médias (SMA/EMA/WMA, padrão SMA: 7, 21, 49, 77, 231, 343, 539, 686, 777, 1372, 1617, 2401, 2744) + projeções de cada média. Nenhuma cruz, seta, alerta ou sinal de compra/venda.
+- Conclusão: nenhum dos três gera sinal de trade. As entradas/saídas do Raicher e do Dollynho são leitura manual das médias + RSI + Stoch (o que o método já faz).
