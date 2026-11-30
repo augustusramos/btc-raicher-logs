@@ -100,6 +100,27 @@ def tf_state(tf: str, df: pd.DataFrame, cfg: dict) -> dict:
                                 "direcao": direction})
     st["ma_crosses"] = crosses
 
+    # Cruzes do indicador Raicher Strategy 2 (calibracao/raicher_strategy2.md): cor = par de médias, qualquer sentido.
+    cruzes = []
+    for cor, a, b in (("amarela", 21, 77), ("branca", 77, 231), ("vermelha", 686, 1372),
+                      ("laranja", 686, 2744), ("verde", 1372, 2744)):
+        ca, cb = f"ma{a}", f"ma{b}"
+        if ca not in df or cb not in df:
+            continue
+        diff = (df[ca] - df[cb]).dropna()
+        if len(diff) < 2:
+            continue
+        mudou = diff[(diff.shift() * diff) < 0]
+        ultima = None
+        if len(mudou):
+            t = mudou.index[-1]
+            ultima = {"quando": str(t), "sentido": "bullish" if mudou.iloc[-1] > 0 else "bearish",
+                      "valor": _f(df[ca].loc[t]), "velas_atras": int(len(diff) - 1 - diff.index.get_loc(t))}
+        cruzes.append({"cruz": cor, "par": f"MA{a} x MA{b}",
+                       "nova_no_fechamento": bool(ultima and ultima["velas_atras"] == 0),
+                       "ultima": ultima})
+    st["cruzes_rs2"] = cruzes
+
     # RSI
     r = df["rsi"]
     rnow = float(r.iloc[-1])

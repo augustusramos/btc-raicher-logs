@@ -364,3 +364,8 @@ Base: entradas dele no toque da MA7 do 343 durante a vela (26/11 14:09, 27/11 08
   3. Fechou ACIMA da MA21 com RSI ACIMA de 50 → mantém (baliza bullish): "Mantemos o trade. Stop: fechamento ABAIXO da MA7 (valor)."; daí em diante gestão normal (no lucro, stop na MA7).
   4. Nenhum dos três → mantém, stop = fechamento ABAIXO da MA7; alvo = MA21 / RSI 50.
 - A ⚖️ e as notas internas registram entrada, saída e resultado estimado; diferença com o que ele postar vai para o placar.
+
+## Cruzes do Raicher Strategy 2 (Augustus aprovou, 30/11) — VALE SEMPRE, SÓ NARRAÇÃO
+- Campo `cruzes_rs2` de cada timeframe (regra em calibracao/raicher_strategy2.md): amarela = MA21xMA77, branca = MA77xMA231, vermelha = MA686xMA1372, laranja = MA686xMA2744, verde = MA1372xMA2744.
+- Quando `nova_no_fechamento` = true, cite em uma linha: "❌ Cruz Vermelha no 343 (MA686 cruzando bearish a MA1372)" com a seta do sentido. Vermelha bearish = "1º sinal de bear, precisa da Laranja E Verde para confirmar"; laranja/verde no mesmo sentido depois = "confirmando".
+- Não cite cruzes antigas (só a do fechamento atual). Não abre, não fecha e não muda stop/alvo por causa da cruz: decisão continua pelas regras atuais até o teste histórico ser aprovado.
