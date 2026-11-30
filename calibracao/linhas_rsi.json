@@ -1,0 +1,16 @@
+{
+ "_como_usar": "Linhas desenhadas no RSI (não no preço). valor = rsi0 + inclinacao_por_semana * semanas desde data0. Só narrar no Semanal: ACIMA/ABAIXO da linha.",
+ "linhas": [
+  {
+   "nome": "Down Trend do RSI de Março-2024 (Raicher)",
+   "tf": "1W",
+   "data0": "2024-03-04",
+   "rsi0": 88.25,
+   "inclinacao_por_semana": -0.236,
+   "ancoras": "topos do RSI Semanal 04/03/2024 (88,25) e 09/12/2024 (78,80); toca 07/07/2025 (70,2)",
+   "conferencia": "06/09/2026 'Rompeu a Down Trend de 2024' (RSI 59,0 > linha ~57,5); 13/09 'Abaixo da Down Trend do RSI' (54,6 < ~57,3) — bate",
+   "fonte": "Raicher, posts de 06/09, 13/09 e 27/09/2026 (print Semanal HRknfzzaQAAP1Tk)",
+   "valor_30_11_2026": 54.7
+  }
+ ]
+}

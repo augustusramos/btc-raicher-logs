@@ -378,3 +378,6 @@ Base: entradas dele no toque da MA7 do 343 durante a vela (26/11 14:09, 27/11 08
 ## Tabela de resultados (30/11) — VALE SEMPRE
 - Ao fechar um trade nosso (stop, alvo ou zerado), acrescente uma linha em calibracao/resultados.md (lado, entrada data/preço, saída data/preço/motivo, % sem alavancagem) e atualize o Resumo.
 - Quando o Dollynho anunciar entrada ou saída, preencha a tabela dele (preço estimado = nível citado, marcado "est.").
+
+## Linhas no RSI (30/11)
+- calibracao/linhas_rsi.json guarda linhas desenhadas no RSI (hoje: Down Trend do RSI de Março-2024 do Raicher, Semanal). No Log do Semanal, diga se o RSI está ACIMA ou ABAIXO dela (valor = rsi0 + inclinação × semanas). Rompimento/perda só no fechamento semanal.
