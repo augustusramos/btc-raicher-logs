@@ -352,3 +352,15 @@ Dollynho 29/11 08:26: "Entraremos na Linha Branca, se tivermos essa oportunidade
 - Até lá, o short segue como está: stop = fechamento ACIMA da MA7 da próxima vela (média dos últimos 6 fechamentos); a 2ª via (arrefecimento total, K < ~1 + cruzamento bullish) continua zerando o short.
 - Mensagem enquanto não toca: linha de ação "Mantemos o trade, 🎯 Linha Branca, onde ele entra long. Stop: fechamento ACIMA da MA7 (valor)." (1 número). Ao tocar: "QED! Tocamos na Linha Branca! Fechamos o short e entramos long junto com ele, stop justinho."
 - Se ele mudar o plano (desistir, outro nível, entrar antes), seguimos o que ele disser.
+
+## Entrada no toque da MA7 e saída na MA21 / RSI 50 (Augustus aprovou, 29/11 ~22:00) — VALE SEMPRE
+Base: entradas dele no toque da MA7 do 343 durante a vela (26/11 14:09, 27/11 08:26 "possível entrada na MA7/MA49", 29/11 14:09, 29/11 21:00) e saídas no fechamento ao bater na MA21 + Resistência Inferior do RSI (26/11 14:09, 29/11 21:00). Complementa (não substitui) o long na confirmação ACIMA da MA7 (regra 28/11): vale o que acontecer primeiro.
+- Quando vale: fora do trade, sem condição de short fechada, com o gatilho/plano de long dele ativo (estado.json 343m.gatilho_long_dollynho) e a MA7 do 343 a até ~1,5% do preço.
+- Nível da ordem = MA7 da PRÓXIMA vela (média dos últimos 6 fechamentos, regra 28/11 ~14:45), escrito com 1 número.
+- Mensagem (fora do trade): "Seguimos fora. Possível entrada no toque da MA7 (59,4K), saída na MA21 / RSI 50." Se a confirmação ACIMA da MA7 também estiver valendo, pode somar numa frase só.
+- No fechamento seguinte, conferir no OHLC se a vela tocou o nível (mínima <= nível <= máxima, tolerância ~0,1%). Tocou → registrar long em estado.json ("entrada": preço = nível, "via": "toque na MA7 intracandle (padrão do Dollynho)") e aplicar a gestão NESTE fechamento:
+  1. Fechou ABAIXO da MA7 → stop: "Chegamos a entrar na MA7, mas fechamos ABAIXO dela. Seguimos fora." (resultado em trade_anterior).
+  2. Bateu na MA21 (máxima a até ~0,15% dela ou acima) e fechou ABAIXO da MA21 com RSI ABAIXO de 50 → saída no fechamento: "Chegamos a entrar na MA7, mas fechamos por conta da MA21 e da Resistência Inferior no RSI." (resultado em trade_anterior; volta a valer o plano de reentrada).
+  3. Fechou ACIMA da MA21 com RSI ACIMA de 50 → mantém (baliza bullish): "Mantemos o trade. Stop: fechamento ABAIXO da MA7 (valor)."; daí em diante gestão normal (no lucro, stop na MA7).
+  4. Nenhum dos três → mantém, stop = fechamento ABAIXO da MA7; alvo = MA21 / RSI 50.
+- A ⚖️ e as notas internas registram entrada, saída e resultado estimado; diferença com o que ele postar vai para o placar.

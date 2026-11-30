@@ -148,7 +148,12 @@
       "alvos_long": "MA7/EMA7 do 343 → MA21/EMA21"
     },
     "dollynho_29_11_1409": "343 29/11 14:09: 'Finalmente, ACIMA da MA7/EMA7;' 'Fechamos logo abaixo da MA21;' '👀 Atenção na Resistência Inferior no RSI;' 'StochRSI ganhou o Suporte Inferior.' 'Entramos no toque na MA7/EMA7. Estamos no candle de confirmação!!' 'Lembrem-se que teremos Fechamento Semanal!' 'Seguimos.' Print 14:48: ABAIXO da Linha Vermelha/MA21, ACIMA da Linha Branca; RSI na Resistência Inferior; Stoch ACIMA!! do 20. Ele LONG.",
-    "dollynho_29_11_2100": "343 29/11 21:00: 'Fechamos imediatamente ABAIXO da MA21;' 'E imediatamente ABAIXO da Resistência Inferior no RSI;' 'Chegamos a entrar na MA7, mas fechamos por conta dessas Resistências.' 'Queremos ver uma confirmação ACIMA da MA7 para renovar a entrada.' 'Amanhã voltamos a avaliar.' Print: ABAIXO da Linha Vermelha/Ciano/MA21, ACIMA da Linha Branca (~57,3K); RSI ABAIXO da Resistência Inferior; Stoch ACIMA!! do 50. Ele FORA (igual a nós)."
+    "dollynho_29_11_2100": "343 29/11 21:00: 'Fechamos imediatamente ABAIXO da MA21;' 'E imediatamente ABAIXO da Resistência Inferior no RSI;' 'Chegamos a entrar na MA7, mas fechamos por conta dessas Resistências.' 'Queremos ver uma confirmação ACIMA da MA7 para renovar a entrada.' 'Amanhã voltamos a avaliar.' Print: ABAIXO da Linha Vermelha/Ciano/MA21, ACIMA da Linha Branca (~57,3K); RSI ABAIXO da Resistência Inferior; Stoch ACIMA!! do 50. Ele FORA (igual a nós).",
+    "plano_toque_ma7": {
+      "aprovado": "29/11 ~22:00 (Augustus: 'sim pode fazer')",
+      "nivel_proxima_vela": 59437,
+      "obs": "02:43 de 30/11: se a vela tocar ~59.437 → long no nível; gestão no fechamento (abaixo da MA7 = stop; bateu MA21 com RSI < 50 = sai no fechamento; acima da MA21 com RSI > 50 = mantém). Se não tocar e fechar ACIMA da MA7 = long na confirmação (regra 28/11)."
+    }
   },
   "686m": {
     "postura": "short; 🎯 MA539 CONFIRMADO ABAIXO 12/11 21:00 (sem novo alvo definido)",
