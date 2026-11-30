@@ -381,3 +381,14 @@ Base: entradas dele no toque da MA7 do 343 durante a vela (26/11 14:09, 27/11 08
 
 ## Linhas no RSI (30/11)
 - calibracao/linhas_rsi.json guarda linhas desenhadas no RSI (hoje: Down Trend do RSI de Março-2024 do Raicher, Semanal). No Log do Semanal, diga se o RSI está ACIMA ou ABAIXO dela (valor = rsi0 + inclinação × semanas). Rompimento/perda só no fechamento semanal.
+
+## Short no toque da MA7/EMA7 e "se ele entrar short, entre também" (Augustus aprovou, 30/11 ~18:25) — VALE SEMPRE
+Base: Dollynho 30/11 14:09 "Possível entrada no toque da MA7/EMA7." (preço ABAIXO da MA7/EMA7, candle de confirmação). Espelho para SHORT da regra de 29/11 (long no toque da MA7). Augustus: "sim, se ele entrar short entre também".
+- **Seguir as entradas short dele:** quando ele anunciar short (no toque, na perda de uma média, no fechamento, em qualquer nível), os Logs entram junto no mesmo nível/fechamento. Grave "entrada" short em estado.json com "via": "seguindo o Dollynho (<frase dele>)" e preço = nível dele (ou o nosso cálculo do toque, se ele não deu preço). Stop: o que ele disser; se não disser, "stop justinho" na mensagem e, nas notas internas, fechamento do 343 ACIMA da MA7 da vela.
+- **Plano dele no toque (ordem no nível):** fora do trade, com o plano "entrada no toque da MA7/EMA7" ativo (estado.json 343m.gatilho_short_dollynho) e o preço ABAIXO das duas, a ordem fica na MA7/EMA7 da vela. Toque da EMA7 durante a vela ⇔ máxima >= EMA7 do fechamento anterior (a EMA7 intracandle = 0,75 × EMA7 anterior + 0,25 × preço); toque da MA7 ⇔ máxima >= média dos últimos 6 fechamentos. Tolerância ~0,1% abaixo. Vale o toque da mais baixa das duas.
+- **No fechamento seguinte, conferir no OHLC.** Tocou → registrar o short no nível e aplicar a gestão NESTE fechamento:
+  1. Fechou ACIMA da MA7 da vela → stop: "Chegamos a entrar no toque da EMA7, mas fechamos ACIMA da MA7. Seguimos fora." (resultado em trade_anterior).
+  2. Fechou ABAIXO → mantém: "Entramos short no toque da MA7/EMA7! Stop: fechamento ACIMA da MA7 (valor)." Depois, gestão normal (no lucro, stop na MA7/EMA7 candle a candle; nunca volta ao prejuízo). 🎯 = suportes do alvos.py (ex.: Linha Vinho/Trend das Agulhadas ~57,8K, Linha Branca ~57,3K).
+  Não tocou → sem entrada no toque; a entrada na confirmação ABAIXO da MA7 (fechamento) continua valendo como antes.
+- **Mensagem antes do toque (fora do trade):** "Seguimos fora. Short no toque da MA7/EMA7 (59,3K), junto com ele." (1 número = nível da mais baixa).
+- Se ele anunciar long na Linha Branca com o short aberto, vale o plano de 29/11 (zera o short no nível e entra long). Se ele desistir ou mudar o nível, seguimos o que ele disser.

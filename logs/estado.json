@@ -165,7 +165,13 @@
       "resultado_0243": "não tocou: mín 59.580 > nível 59.437 (+0,24%); fechou CONFIRMANDO ACIMA da MA7 → long na confirmação (regra 28/11) a 60.034"
     },
     "dollynho_30_11_0826": "343 30/11 08:26: 'Fechamos ABAIXO da MA49 e da MA21/EMA21;' 'Perdemos a EMA7;' 'Rejeitamos a Resistência Inferior no RSI;' 'StochRSI testando a Resistência Superior!' 'Confirmando perda da MA7, voltaremos a considerar novo short.' 'Bom dia, senhores!' Print 09:26: ABAIXO da Linha Vermelha (~61,6K)/MA21, ACIMA da Linha Branca (~57,3K; mín 57.209); RSI rejeitando o 50; Stoch 👀 perto do 80. Ele: sem posição declarada (FORA implícito); não anunciou o long da confirmação às 02:43. Nós: LONG desde 02:43 (60.034).",
-    "dollynho_30_11_1409": "343 30/11 14:09: 'Estamos novamente ABAIXO da MA7/EMA7;' '👀 Estamos no candle de confirmação;' 'RSI na Região dos Traps!!' 'StochRSI cruzou, rejeitando a Resistência Superior!' 'Possível entrada no toque da MA7/EMA7.' 'Seguimos.' Print 14:10: ABAIXO da MA21/Linha Vermelha/Ciano, ACIMA da Linha Branca (~57,2K). Ele FORA; plano = SHORT no toque da MA7/EMA7 por baixo (~59,47–59,62K) durante a vela 14:09→19:52; sem stop declarado."
+    "dollynho_30_11_1409": "343 30/11 14:09: 'Estamos novamente ABAIXO da MA7/EMA7;' '👀 Estamos no candle de confirmação;' 'RSI na Região dos Traps!!' 'StochRSI cruzou, rejeitando a Resistência Superior!' 'Possível entrada no toque da MA7/EMA7.' 'Seguimos.' Print 14:10: ABAIXO da MA21/Linha Vermelha/Ciano, ACIMA da Linha Branca (~57,2K). Ele FORA; plano = SHORT no toque da MA7/EMA7 por baixo (~59,47–59,62K) durante a vela 14:09→19:52; sem stop declarado.",
+    "plano_toque_short": {
+      "aprovado": "30/11 ~18:25 (Augustus: 'sim, se ele entrar short entre também')",
+      "plano_dele": "30/11 14:09: 'Possível entrada no toque da MA7/EMA7.'",
+      "vela_1409_1952": "nível EMA7 = EMA7 do fechamento 14:09 = 59.466 (tolerância ~0,1% → 59.407); MA7 = média dos últimos 6 fechamentos = 59.618. Ao vivo 18:20: máx 59.384 (0,14% abaixo da EMA7) = NÃO tocou até aqui; mín 57.794 (tocou o grupo Linha Vinho/Trend das Agulhadas ~57,8K). Conferir no fechamento 19:52; se ele disser que entrou, seguimos ele.",
+      "gestao": "tocou → short no nível; fechou ACIMA da MA7 da vela = stop; ABAIXO = mantém, stop fechamento ACIMA da MA7"
+    }
   },
   "686m": {
     "postura": "short; 🎯 MA539 CONFIRMADO ABAIXO 12/11 21:00 (sem novo alvo definido)",
