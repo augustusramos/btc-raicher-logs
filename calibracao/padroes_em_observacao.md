@@ -4,7 +4,8 @@ Regra (30/11): acumular ocorrências e só perguntar ao Augustus quando estiver 
 
 | Padrão | Ocorrências (data/TF) | Contradições | Resultado no preço | Status |
 |---|---|---|---|---|
-| Short no toque da MA7/EMA7 por baixo (espelho do long aprovado 29/11) | 30/11 14:09 343 | — | a conferir | 1 |
+| Short no toque da MA7/EMA7 por baixo (espelho do long aprovado 29/11) | 30/11 14:09 343 (não tocou; entrou na confirmação 19:52) | — | a conferir | 1 |
+| Short na confirmação ABAIXO da MA7 com stop na MA21 (não na MA7) | 30/11 19:52 343 | — | a conferir | 1 |
 | Gatilho fechado em candle grande com stop longe → ele não entra, espera reteste/Stoch arrefecer | 21/11 14:09 343 (long); 27/11 14:09 343; 27/11 21:00 686 | — | 27/11: nosso short entrou e parou no stop (−0,23%) | 3 |
 | Diário ACIMA da MA7 e ABAIXO da EMA7 = bull trap presumido | 26/11 21:00 1D; 27/11 21:00 1D | — | 27/11: confirmou bull trap | 2 |
 | Baliza do 686 na MA21 (não cita a EMA21) | 28/11 21:00 686; 29/11 21:00 686 | — | a conferir | 2 |

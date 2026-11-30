@@ -29,6 +29,7 @@ Sem o trade 1: −3,8% em 5 trades. Perda média −0,76%; maior perda −1,96%.
 | long | 26/11, toque na MA7 ~60.056 | 26/11 14:09, 60.515 (RSI < 50) | ~+0,8% (est.) | estado.json |
 | long | 29/11 14:09, toque na MA7 ~59.295 | a confirmar (reentrou depois) | a confirmar | posts |
 | long | 29/11 19:52→21:00, toque na MA7 ~59.334 | 29/11 21:00, 59.942 (MA21 + RSI 50) | ~+1,0% (est.) | estado.json |
+| short | 30/11 19:52, ~59.058 (confirmação ABAIXO da MA7; stop MA21, 🎯 Linha Verde Tracejada) | aberto | — | post 30/11 19:52 |
 
 ## Trades antigos do Dollynho (343, jan–out/2026, reconstruídos dos posts)
 Preço = fechamento do 343 citado no post (nossos dados Bitstamp); "est." em todos. Só entram trades com entrada E saída claras no texto.

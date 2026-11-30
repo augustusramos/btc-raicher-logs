@@ -57,11 +57,10 @@
       }
     },
     "alvos": [
-      "🎯 Linha Laranja/Amarela 686 ~58,4K (alvos.py 58.398)",
-      "🎯 Linha Vinho/Trend das Agulhadas/MA686 3D ~57,8K (57.775; tocada na vela 19:52)",
-      "🎯 Linha Branca 57.317 (cluster 57,0K com EMA77 1M/EMA2401 1D/EMA343 1W) = onde ele entra long → zerar short e entrar long no nível (plano 29/11)"
+      "🎯 Linha Verde Tracejada (alvo dele 30/11 19:52; alvos.py 54.798 às 19:52, -81/dia)",
+      "no caminho (alvos próprios): Linha Laranja/Amarela 686 ~58,4K; Linha Vinho/Trend das Agulhadas ~57,8K; Linha Branca 57.317 (cluster ~57,0K com EMA2401 1D/EMA343 1W); fundo 55.081"
     ],
-    "stop": "fechamento do 343 ACIMA da MA7 da próxima vela (média dos últimos 6 fechamentos = 59.461 para o 21:00); no lucro, stop na MA7/EMA7 candle a candle, nunca volta ao prejuízo",
+    "stop": "fechamento do 343 ACIMA da MA21 (stop dele 30/11 19:52: 'Stop na MA21'; MA21 59.801 no fechamento, ~59.762 para o 21:00 = média dos últimos 20 fechamentos). No lucro (MA7 abaixo da entrada), stop na MA7/EMA7 candle a candle, nunca volta ao prejuízo.",
     "historico_stop": [
       "MA7/EMA7 (09/11 08:26)",
       "EMA21 (09/11 14:09, após o pavio tocar a MA21)",
@@ -104,9 +103,10 @@
       "MA7 (28/11 ~14:30: Augustus \"vamos seguir a linha dele\" — gatilho de long do Dollynho na MA7; MA7 14:09 = 59.935)",
       "MA7 da vela (28/11 19:52: rejeição da MA7/EMA7, fechou 59.326; limiar 21:00 59.569; trade no lucro)",
       "MA7 do 343 (30/11 02:43: long aberto na confirmação ACIMA da MA7; stop = fechamento ABAIXO da MA7 da próxima vela ~59.557)",
-      "MA7 do 343 — ACIONADO 30/11 14:09 (fechou 58.856 < limiar 59.592); long zerado −1,96%"
+      "MA7 do 343 — ACIONADO 30/11 14:09 (fechou 58.856 < limiar 59.592); long zerado −1,96%",
+      "MA21 (30/11 19:52: short na confirmação ABAIXO da MA7; stop dado por ele 'Stop na MA21' ~59,8K; nosso Log tinha MA7 ~59,46K, corrigido para seguir ele)"
     ],
-    "proxima_entrada": "(short desde 30/11 19:52, 59.058) stop: fechamento ACIMA da MA7 da próxima vela (~59.461) = bear trap na MA7 → zerar. Toque na Linha Branca (~57,3K) → zerar short e entrar long com ele. | (fora desde 30/11 14:09) short se o 19:52 CONFIRMAR ABAIXO da MA7 (fechamento < ~59.618; EMA7 59.466) — gatilho dele 30/11 08:26 ('Confirmando perda da MA7, voltaremos a considerar novo short'); stop MA7/EMA7 ou MA21/EMA21 (~59,9K). Fechar ACIMA de ~59.618 = bear trap na MA7. Long dele na Linha Branca (~57,3K) segue de pé. | (long desde 30/11 02:43) stop: fechamento ABAIXO da MA7 da próxima vela (14:09 < ~59.592). Baliza bullish de novo: RSI > 50 + ACIMA da MA21 (~59,95K). | (long desde 30/11 02:43) stop: fechamento ABAIXO da MA7 da próxima vela (08:26 < ~59.557). | (fora desde 29/11 19:52) long na recuperação CONFIRMADA ACIMA da MA7 (gatilho dele 28/11 14:09): 21:00 recuperou; 02:43 fechamento > ~59.437 (média dos últimos 6 fechamentos; EMA7 59.567) = confirmação → ABRIR LONG, stop = fechamento de volta ABAIXO da MA7; fechar ABAIXO antes = bull trap → fora. OU Linha Branca 343 (~57,3K, plano dele 29/11 08:26). Baliza: RSI > 50 + ACIMA da MA21 (60.029) = BULLISH. | (fora desde 29/11 19:52) long na recuperação confirmada ACIMA da MA7 (gatilho dele 28/11 14:09): 21:00 fechamento > ~59.334 (média dos últimos 6 fechamentos; EMA7 59.441) = recuperação, long na confirmação seguinte; OU Linha Branca 343 (~57,36K, plano dele 29/11 08:26) se mantido; short pelo método só com rejeição da MA7/EMA7 + RSI rejeitando 43,6 + Stoch virando para baixo. | (long desde 29/11 14:09, seguindo o Dollynho) 19:52 = candle de confirmação: fechar ACIMA da MA7/EMA7 confirma; fechar ABAIXO da MA7 (~59.381) = stop / bull trap na MA7. Baliza: RSI ACIMA de 50 + ACIMA da MA21 = bullish. | (fora desde 29/11 14:09) long na confirmação ACIMA da MA7 no 19:52 (fechamento > ~59.381 = média dos últimos 6 fechamentos; EMA7 59.505), stop = fechamento de volta ABAIXO da MA7; OU ordem na Linha Branca (~57,36K, plano do Dollynho 29/11 08:26); arrefecimento total do Stoch não vale nesta perna (K mín 7,61). Fechou ABAIXO da MA7 antes de confirmar = Bull trap na MA7 → fora. | (em short desde 27/11 14:09) stop: fechamento ACIMA da MA7 da vela (14:09 > ~59.249); long na confirmação ACIMA da MA7 OU no arrefecimento total do Stoch (K < ~1 e cruzando bullish; ainda não zerou: K 7,61). | (em short desde 27/11 14:09) stop: fechamento ACIMA da MA7 da vela (08:26 > ~59.418, colado no preço); long na confirmação ACIMA da MA7 OU no arrefecimento total do Stoch (K < ~1 e cruzando bullish; ainda não zerou: mín K 8,54). | (em short desde 27/11 14:09) stop: fechamento ACIMA da MA7 da vela (02:43 > ~59.494); long na confirmação ACIMA da MA7 OU no arrefecimento total do Stoch (K < ~1 e cruzando bullish → zera o short; long no fechamento seguinte). | (em short desde 27/11 14:09, trade nosso) stop: fechamento ACIMA da MA21/EMA21 (~60,52K na projeção p/ 19:52). Dollynho fora: short só com stop razoável / RSI perdendo o 43,6. | Dollynho 27/11 14:09: fora; short 'não racional' (stop longe), long 'cedo demais'; espera o Stoch arrefecer. Short só com stop razoável (reteste/rejeição da MA21/EMA21–MA7 ~60,3-60,8K) ou RSI perdendo o 43,6 (novo fundo); long só depois do Stoch arrefecido. | (em short desde 27/11 14:09) stop: fechamento ACIMA da MA21/EMA21; 686 confirma alinhamento se fechar ABAIXO da MA7 às 19:52 (gatilho dele no 686). | anterior: Dollynho 27/11 08:26: LONG possível no recuo à MA7/MA49 do 343 (60.904/60.949 no fechamento 08:26). | 27/11 08:26: long no recuo com o 343 ACIMA da MA21 (60.410) e RSI > 50 quando o Stoch sair da Máxima (reteste MA7/EMA7/MA49 ~60,9K); 686 A",
+    "proxima_entrada": "(short desde 30/11 19:52, 59.058, junto com ele) stop: fechamento ACIMA da MA21 (~59.762 no 21:00); 🎯 Linha Verde Tracejada (~54,8K). | (short desde 30/11 19:52, 59.058) stop: fechamento ACIMA da MA7 da próxima vela (~59.461) = bear trap na MA7 → zerar. Toque na Linha Branca (~57,3K) → zerar short e entrar long com ele. | (fora desde 30/11 14:09) short se o 19:52 CONFIRMAR ABAIXO da MA7 (fechamento < ~59.618; EMA7 59.466) — gatilho dele 30/11 08:26 ('Confirmando perda da MA7, voltaremos a considerar novo short'); stop MA7/EMA7 ou MA21/EMA21 (~59,9K). Fechar ACIMA de ~59.618 = bear trap na MA7. Long dele na Linha Branca (~57,3K) segue de pé. | (long desde 30/11 02:43) stop: fechamento ABAIXO da MA7 da próxima vela (14:09 < ~59.592). Baliza bullish de novo: RSI > 50 + ACIMA da MA21 (~59,95K). | (long desde 30/11 02:43) stop: fechamento ABAIXO da MA7 da próxima vela (08:26 < ~59.557). | (fora desde 29/11 19:52) long na recuperação CONFIRMADA ACIMA da MA7 (gatilho dele 28/11 14:09): 21:00 recuperou; 02:43 fechamento > ~59.437 (média dos últimos 6 fechamentos; EMA7 59.567) = confirmação → ABRIR LONG, stop = fechamento de volta ABAIXO da MA7; fechar ABAIXO antes = bull trap → fora. OU Linha Branca 343 (~57,3K, plano dele 29/11 08:26). Baliza: RSI > 50 + ACIMA da MA21 (60.029) = BULLISH. | (fora desde 29/11 19:52) long na recuperação confirmada ACIMA da MA7 (gatilho dele 28/11 14:09): 21:00 fechamento > ~59.334 (média dos últimos 6 fechamentos; EMA7 59.441) = recuperação, long na confirmação seguinte; OU Linha Branca 343 (~57,36K, plano dele 29/11 08:26) se mantido; short pelo método só com rejeição da MA7/EMA7 + RSI rejeitando 43,6 + Stoch virando para baixo. | (long desde 29/11 14:09, seguindo o Dollynho) 19:52 = candle de confirmação: fechar ACIMA da MA7/EMA7 confirma; fechar ABAIXO da MA7 (~59.381) = stop / bull trap na MA7. Baliza: RSI ACIMA de 50 + ACIMA da MA21 = bullish. | (fora desde 29/11 14:09) long na confirmação ACIMA da MA7 no 19:52 (fechamento > ~59.381 = média dos últimos 6 fechamentos; EMA7 59.505), stop = fechamento de volta ABAIXO da MA7; OU ordem na Linha Branca (~57,36K, plano do Dollynho 29/11 08:26); arrefecimento total do Stoch não vale nesta perna (K mín 7,61). Fechou ABAIXO da MA7 antes de confirmar = Bull trap na MA7 → fora. | (em short desde 27/11 14:09) stop: fechamento ACIMA da MA7 da vela (14:09 > ~59.249); long na confirmação ACIMA da MA7 OU no arrefecimento total do Stoch (K < ~1 e cruzando bullish; ainda não zerou: K 7,61). | (em short desde 27/11 14:09) stop: fechamento ACIMA da MA7 da vela (08:26 > ~59.418, colado no preço); long na confirmação ACIMA da MA7 OU no arrefecimento total do Stoch (K < ~1 e cruzando bullish; ainda não zerou: mín K 8,54). | (em short desde 27/11 14:09) stop: fechamento ACIMA da MA7 da vela (02:43 > ~59.494); long na confirmação ACIMA da MA7 OU no arrefecimento total do Stoch (K < ~1 e cruzando bullish → zera o short; long no fechamento seguinte). | (em short desde 27/11 14:09, trade nosso) stop: fechamento ACIMA da MA21/EMA21 (~60,52K na projeção p/ 19:52). Dollynho fora: short só com stop razoável / RSI perdendo o 43,6. | Dollynho 27/11 14:09: fora; short 'não racional' (stop longe), long 'cedo demais'; espera o Stoch arrefecer. Short só com stop razoável (reteste/rejeição da MA21/EMA21–MA7 ~60,3-60,8K) ou RSI perdendo o 43,6 (novo fundo); long só depois do Stoch arrefecido. | (em short desde 27/11 14:09) stop: fechamento ACIMA da MA21/EMA21; 686 confirma alinhamento se fechar ABAIXO da MA7 às 19:52 (gatilho dele no 686). | anterior: Dollynho 27/11 08:26: LONG possível no recuo à MA7/MA49 do 343 (60.904/60.949 no fechamento 08:26). | 27/11 08:26: long no recuo com o 343 ACIMA da MA21 (60.410) e RSI > 50 quando o Stoch sair da Máxima (reteste MA7/EMA7/MA49 ~60,9K); 686 A",
     "observacao": "30/11 19:52: 58.856→59.058 (+0,34%), máx 59.384, mín 57.794; CONFIRMOU ABAIXO MA7 59.538, ABAIXO EMA7 59.364 (máx tocou a EMA7 final; não tocou a EMA7 intracandle ~59.445); tocou Linha Vinho ~57,8K e voltou; RSI 43,96 > 43,6 (anulou a perda), < Média 44,40; Stoch 52,96 < 67,44. ABRIR SHORT (confirmação). | 30/11 14:09: 59.628→58.856 (−1,29%), máx 59.844, mín 58.366; PERDEU MA7 59.487/EMA7 59.466; CONFIRMOU ABAIXO MA21 59.871/MA49 59.950; RSI 42,22 < Média 44,47, < 43,6; Stoch 70,17 < 71,42 cruzou bearish. ZERAR LONG (stop), FICAR DE FORA. | 30/11 08:26: 60.048→59.628 (−0,68%), máx 60.133, mín 59.180; ACIMA da MA7 59.567, ABAIXO da EMA7 59.670 (zona dúbia); ANULOU MA21 59.955/MA49 59.952; RSI 47,46 > Média 44,61, ANULOU o 50; Stoch 79,19 > 65,15. MANTER LONG. | 30/11 02:43: 59.927→60.034 (+0,15%), máx 60.566, mín 59.580; CONFIRMOU ACIMA da MA7 59.522/EMA7 59.684; ROMPEU MA21 60.012/MA49 59.947; RSI 50,53 > Média 44,42, ROMPEU o 50; Stoch 64,91 > 49,02. ABRIR LONG (confirmação). | 29/11 21:00: 59.250→59.942 (+1,17%), máx 59.991, mín 58.711; ACIMA de MA7 59.421/EMA7 59.567/EMA21 59.822 (ANULOU); ABAIXO de MA49 59.982/MA21 60.029; RSI 49,85 > Média 44,90; Stoch 51,36 > 35,57. FICAR DE FORA. | 29/11 19:52: 59.993→59.250 (−1,25%), máx 60.925, mín 59.146; ABAIXO de MA7 59.362/EMA7 59.441 (ANULOU); rejeição EMA49 60.879; RSI 44,50 < Média 45,49; Stoch 30,79 > 20,99. ZERAR LONG (stop), FICAR DE FORA. | 29/11 14:09: 58.698→59.998 (+2,22%), máx 60.130, mín 58.655; ACIMA de MA7 59.356/EMA7 59.505/EMA21 59.866; rejeição MA21 60.036/MA49 60.071; RSI 49,84 > Média 45,85; Stoch 24,57 > 14,24. ZERAR SHORT (stop). | 29/11 08:26: 59.417→58.698 (−1,21%), máx 59.591, mín 58.194; rejeição da MA7 59.315/EMA7 59.341; 🎯 Linha Laranja 686 atingido; RSI 37,81 < Média 45,89 (perdeu 40,54); Stoch 7,61 < 9,83 (cruzou bearish, não zerou). MANTER SHORT. | 29/11 02:43: 59.318→59.417 (+0,17%), máx 59.481, mín 59.084; rejeição da MA7 59.483/EMA7 59.555; ABAIXO de MA21 59.985/EMA21 59.968; RSI 43,11 < Média 46,74; Stoch 10,54 > 10,14 (cruzamento bullish confirmado, não zerou). MANTER SHORT. | 28/11 21:00: 59.326→59.318 (−0,01%), máx 59.410, mín 59.298; ABAIXO de MA7 59.533/EMA7 59.602/MA21 60.001/EMA21 60.023; RSI 42,08 < Média 47,28; Stoch 11,35 > 10,24 (cruzou bullish < 20). MANTER SHORT. | 28/11 19:52: 59.529→59.326 (−0,34%), máx 59.651, mín 59.115; rejeição da MA7 59.611/EMA7 59.696; ABAIXO de MA21 60.030/EMA21 60.093; RSI 42,13 < Média 47,99; Stoch 8,54 < 12,46. MANTER SHORT. | 28/11 14:09: 59.205→59.529 (+0,55%), máx 59.621, mín 58.895; ABAIXO de todas as médias; MA7 x MA21 cruzou bearish; RSI 43,54 < Média 48,49; Stoch 10,84 < 19,42. MANTER SHORT. | 28/11 08:26: 59.712→59.205 (−0,85%), máx 59.843, mín 59.003; rejeição da EMA7 59.916; ABAIXO de MA21 60.055/EMA21 60.234/MA7 60.242; RSI 40,60 < Média 48,75 (perdeu 43,6); Stoch 17,99 < 27,99 (perdeu 20). MANTER SHORT. | 28/11 02:43: 59.865→59.713 (−0,27%), máx 60.200, mín 59.637; rejeição da MA21 60.123/EMA7 60.153; ABAIXO de EMA21 60.337/MA7 60.426/MA49 60.559; RSI 43,93 < Média 48,80 (> 43,6 por 0,3); Stoch 29,43 < 40,64. MANTER SHORT. | 27/11 21:00: 59.767→59.872 (+0,18%), máx 59.873, mín 59.677; ABAIXO de MA21 60.194/EMA7 60.300/EMA21 60.400/MA7 60.551/MA49 60.650; RSI 45,01 < Média 48,30 (> 43,6); Stoch 36,55 < 56,77 perdeu o 50. MANTER SHORT. | 27/11 19:52: 59.863→59.767 (−0,16%), máx 59.992, mín 59.450; ABAIXO de MA21 60.250/EMA7 60.443/EMA21 60.452/MA7 60.642/MA49 60.747; RSI 44,18 < Média 47,80 (> 43,6); Stoch 55,93 < 75,72. MANTER SHORT. | 27/11 14:09: 61.595→59.863 (−2,81%), máx 61.749, mín 58.718 (Linha Laranja 686); ABAIXO de MA21 60.343/EMA21 60.521/EMA7 60.668/MA7 60.764/MA49 60.851; RSI 44,75 < Média 47,66; Stoch 77,82 < 87,32. ABRIR SHORT. | 27/11 08:26: 61.681→61.595 (−0,14%), máx 62.125, mín 61.413; ACIMA de MA7/EMA7/MA49 (60.904/60.936/60.949), MA21 60.410; Linha Vermelha ~61.875 rejeitada 2x; RSI 57,32 > Média 47,53; Stoch 93,39 > 89,98. FICAR DE FORA. | 27/11 02:43: 60.492→61.681 (+1,97%), máx 61.875 (Linha Vermelha a 0,03%, EMA49 61.774 rejeitada), mín 60.393 (MA21 60.408 segurou); RSI 58,08 > Média 46,38; Stoch 90,75 > 88,16. FICAR DE FORA. | 26/11 19:52: 60.515→60.582 (+0,11%), máx 60.915, mín 60.321 (toque na MA7 60.327); MA49 61.138 resistência; RSI 50,30 > Média 44,93, de volta ACIMA do 50; Stoch 87,94 < 90,43 cruzou be",
     "atualizado": "2026-11-30 19:52",
     "baliza_long": {
@@ -156,7 +156,8 @@
       "aprovado": "29/11 ~08:50 (Augustus: 'acompanhar ele')",
       "acao": "mínima do 343 tocando a Linha Branca (alvos.py, ~57,38K em 29/11 08:26) → zera o short no nível e abre long no nível junto com o Dollynho",
       "stop_long": "ele não deu ('stop justinho' na mensagem); referência interna: fechamento do 343 ABAIXO da Linha Branca",
-      "alvos_long": "MA7/EMA7 do 343 → MA21/EMA21"
+      "alvos_long": "MA7/EMA7 do 343 → MA21/EMA21",
+      "status_3011_1952": "SUSPENSO: ele entrou short com 🎯 Linha Verde Tracejada (abaixo da Branca). Linha Branca vira suporte no caminho; long lá só se ele voltar a dizer."
     },
     "dollynho_29_11_1409": "343 29/11 14:09: 'Finalmente, ACIMA da MA7/EMA7;' 'Fechamos logo abaixo da MA21;' '👀 Atenção na Resistência Inferior no RSI;' 'StochRSI ganhou o Suporte Inferior.' 'Entramos no toque na MA7/EMA7. Estamos no candle de confirmação!!' 'Lembrem-se que teremos Fechamento Semanal!' 'Seguimos.' Print 14:48: ABAIXO da Linha Vermelha/MA21, ACIMA da Linha Branca; RSI na Resistência Inferior; Stoch ACIMA!! do 20. Ele LONG.",
     "dollynho_29_11_2100": "343 29/11 21:00: 'Fechamos imediatamente ABAIXO da MA21;' 'E imediatamente ABAIXO da Resistência Inferior no RSI;' 'Chegamos a entrar na MA7, mas fechamos por conta dessas Resistências.' 'Queremos ver uma confirmação ACIMA da MA7 para renovar a entrada.' 'Amanhã voltamos a avaliar.' Print: ABAIXO da Linha Vermelha/Ciano/MA21, ACIMA da Linha Branca (~57,3K); RSI ABAIXO da Resistência Inferior; Stoch ACIMA!! do 50. Ele FORA (igual a nós).",
@@ -180,8 +181,9 @@
       "onde": "fechamento do 343 CONFIRMANDO ABAIXO da MA7/EMA7 (59.538/59.364)",
       "quando": "30/11/2026 19:52",
       "preco": 59058.28,
-      "via": "confirmação ABAIXO da MA7 (gatilho do Dollynho 30/11 08:26; plano no toque não acionado: máx 59.384 < EMA7 intracandle ~59.445)"
-    }
+      "via": "confirmação ABAIXO da MA7 — IGUAL ao Dollynho ('Estamos shortados', 30/11 19:52); plano no toque não acionado"
+    },
+    "dollynho_30_11_1952": "343 30/11 19:52: 'Confirmamos ABAIXO da MA7;' 'Confirmamos ABAIXO da Média no RSI;' '👀 Mas ACIMA do Suporte Inferior!' 'StochRSI confirmou o cruzamento Bearish!' 'Estamos shortados.' '🎯 Alvo na Linha Verde Tracejada;' 'Stop na MA21.' 'Até logo mais no Fechamento do Mensal!' Print: ABAIXO da Linha Vermelha/Ciano/MA7, ACIMA da Linha Branca (~57,2K); 🎯 Linha Verde Tracejada ~54,7K. Ele SHORT (igual a nós, ~59.058)."
   },
   "686m": {
     "postura": "short; 🎯 MA539 CONFIRMADO ABAIXO 12/11 21:00 (sem novo alvo definido)",
@@ -260,7 +262,8 @@
     "obs_2611": "26/11 21:00: Log 340 CONFIRMADO pelo post dele = DOIS DIAS (2D abriu o lote; nós abrimos com TRÊS DIAS).",
     "obs_2711": "27/11 21:00: Log 341 CONFIRMADO pelo post dele = DIÁRIO (Diário abriu o lote; ele não postou o 2D). Nosso 341 abriu com DOIS DIAS aberto (número igual, título diferente).",
     "obs_2811": "28/11 21:00: Log 342 CONFIRMADO pelo post dele = DIÁRIO (Diário abriu o lote; ele não postou o 2D mesmo com o 2D fechando). Nosso 342 abriu com DOIS DIAS (número igual, título diferente).",
-    "obs_2911": "29/11 21:00: Log 343 CONFIRMADO pelo post dele (SEMANAL abriu o lote remetendo ao Raicher, depois Diário; não postou 3D/2D). Nosso Log 343 igual no número e na abertura."
+    "obs_2911": "29/11 21:00: Log 343 CONFIRMADO pelo post dele (SEMANAL abriu o lote remetendo ao Raicher, depois Diário; não postou 3D/2D). Nosso Log 343 igual no número e na abertura.",
+    "obs_3011": "30/11 21:00: fecha também o MENSAL (fim de novembro; ele 19:52: 'Até logo mais no Fechamento do Mensal!'). Próximo Log = 344."
   },
   "gatilho_long_343": {
     "regra": "BALIZA RSI 23.67 (Dollynho 13/11 08:26): RSI do 343 ABAIXO de 23.67 = não tem short (zona de long/realização); ACIMA de 23.67 = não tem long. Resposta de 12/11 ~13:36: long só se RSI < 23.67 OU 343 fechar ACIMA da MA7/EMA7.",
@@ -338,20 +341,19 @@
     "24/11 21:00 2D": "Rejeitamos a MA7 (2D); MA7 cruzando bearish a MA777 (2D); 'será que veremos o retorno do carro do ovo? Vai rolar uma rosquinha? Tenho ordens lá!' — rosquinha 53.375 no print (MA77 1M); RSI 2D colado no Bilau 25,78 ('Será que volta!?'); Stoch 2D chegando no 20,44; linhas abaixo ~48,7K/~47,2K (EMA1617/MA1372 2D)",
     "24/11 21:00 1D": "Rejeitamos a MA1617; MA7 confirmou cruzamento da MA1617; Média do RSI é o que segura (perdendo = queda acelera); Stoch na linha 50 ('Resistência Inferior'), onde foi rejeitado na última reação; suportes de ciclo: EMA2401 56.918 (print) → MA2401 ~52.700 (fundo do último ciclo) → MA2744 ~47K (nosso 47.253)",
     "24/11 21:00 686": "ABAIXO de todas as médias; só a Média do RSI segura; Stoch perdeu a Resistência Superior; '🍷 Espero que tenhamos uma visita à Linha Vinho nas próximas horas!!' — Linha Vinho IDENTIFICADA no print das 21:41 (🍷): linha ascendente roxa/vinho do 686, ~57,8-57,9K (sobe com o tempo), logo abaixo da amarela (~58,2K); confluência com a Linha Branca do 343 (~57,6K) = 🎯 1 do short",
-    "2026-11-29_0826": "29/11 08:26 (343): entrada LONG planejada na Linha Branca (~57,4K) — coincide com o fim do nosso 🎯 cluster ~57,7K–57,4K do short"
+    "2026-11-29_0826": "29/11 08:26 (343): entrada LONG planejada na Linha Branca (~57,4K) — coincide com o fim do nosso 🎯 cluster ~57,7K–57,4K do short",
+    "343_30_11_1952": "🎯 Linha Verde Tracejada (~54,8K às 19:52, descendente -81/dia) — short de 30/11 19:52"
   },
   "viés_pos_bilau": "ENCERRADO 26/11 ~21:15 (Augustus: 'esqueça o Bilau, ele já passou, foi apenas um ponto de compra que já foi'). Sem veto de short pelo Bilau daqui pra frente. | histórico: Dollynho 14/11 21:00: daqui pra baixo só long/sem short; 343: zerar short na Linha Vermelha ou stop MA7; 686: difícil manter short",
   "trade_dollynho": {
-    "lado": "long",
-    "onde": "toque na MA7 do 343, intracandle (vela 19:52→21:00)",
-    "quando": "29/11/2026 entre 19:52 e 21:00",
-    "preco": 59334,
-    "preco_obs": "estimado: MA7 da vela no toque = média dos 6 fechamentos anteriores (59.334); EMA7 anterior 59.441; mín da vela 58.711. Ele não deu preço.",
-    "saida": "29/11 21:00, fechamento 59.942 — 'fechamos por conta dessas Resistências' (MA21 60.029 + RSI 49,85 logo abaixo de 50)",
-    "resultado": "~+1% estimado (59.334 → 59.942)",
-    "status": "fechado",
-    "proxima": "'Queremos ver uma confirmação ACIMA da MA7 para renovar a entrada.'",
-    "fonte": "post 343 29/11 21:00 (print 21:25)"
+    "lado": "short",
+    "tf": "343",
+    "quando": "30/11/2026 19:52",
+    "preco_est": 59058.28,
+    "onde": "confirmação ABAIXO da MA7",
+    "stop": "MA21 (~59,8K)",
+    "alvo": "Linha Verde Tracejada (~54,8K)",
+    "fonte": "post 30/11 19:52 'Estamos shortados.'"
   },
   "compras_longo_prazo_dollynho": {
     "fonte": "Log 333 dele (Diário) + 686 e 343, 19/11 21:00",
@@ -365,13 +367,14 @@
   },
   "trade_dollynho_anterior": {
     "lado": "long",
-    "onde": "MA7 do 343, intracandle (ordem no recuo anunciada 26/11 08:26: 'considerando possível entrada na MA7')",
-    "quando": "26/11/2026 entre 08:26 e 14:09",
-    "preco": 60056,
-    "preco_obs": "MA7 do 343 no fechamento das 14:09 (mín do candle 59.844); ele não deu preço",
-    "saida": "26/11 14:09, fechamento 60.515 com RSI 49,80 ABAIXO de 50 (condição do trade: RSI sustentar a Resistência Inferior) — 'estamos de fora novamente'",
-    "resultado": "~+0,8% pelo fechamento se a ordem foi na MA7 (60.056 → 60.515); estimativa, ele não informou",
+    "onde": "toque na MA7 do 343, intracandle (vela 19:52→21:00)",
+    "quando": "29/11/2026 entre 19:52 e 21:00",
+    "preco": 59334,
+    "preco_obs": "estimado: MA7 da vela no toque = média dos 6 fechamentos anteriores (59.334); EMA7 anterior 59.441; mín da vela 58.711. Ele não deu preço.",
+    "saida": "29/11 21:00, fechamento 59.942 — 'fechamos por conta dessas Resistências' (MA21 60.029 + RSI 49,85 logo abaixo de 50)",
+    "resultado": "~+1% estimado (59.334 → 59.942)",
     "status": "fechado",
-    "fonte": "post 343 26/11 14:09"
+    "proxima": "'Queremos ver uma confirmação ACIMA da MA7 para renovar a entrada.'",
+    "fonte": "post 343 29/11 21:00 (print 21:25)"
   }
 }
