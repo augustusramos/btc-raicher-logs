@@ -1,0 +1,43 @@
+name: telegram
+# Envia cada Log novo (logs/*.md) e os prints dele para o Telegram do Augustus.
+# Precisa dos segredos TELEGRAM_TOKEN e TELEGRAM_CHAT_ID (Settings > Secrets and variables > Actions).
+on:
+  push:
+    branches: [main]
+    paths: ["logs/*.md"]
+  workflow_dispatch:
+    inputs:
+      log:
+        description: "Arquivo em logs/ para reenviar (ex.: 2026-12-01_0826_343m.md)"
+        required: false
+
+permissions:
+  contents: read
+
+jobs:
+  enviar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Enviar Logs novos
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          BEFORE: ${{ github.event.before }}
+          AFTER: ${{ github.sha }}
+          LOG_MANUAL: ${{ github.event.inputs.log }}
+        run: |
+          if [ -z "$TELEGRAM_TOKEN" ] || [ -z "$TELEGRAM_CHAT_ID" ]; then
+            echo "Segredos do Telegram ainda não configurados; nada a enviar."; exit 0
+          fi
+          if [ -n "$LOG_MANUAL" ]; then
+            arquivos="logs/$LOG_MANUAL"
+          elif [ -z "$BEFORE" ] || [ "$BEFORE" = "0000000000000000000000000000000000000000" ]; then
+            arquivos=$(git diff --name-only --diff-filter=A HEAD~1 HEAD -- 'logs/*.md')
+          else
+            arquivos=$(git diff --name-only --diff-filter=A "$BEFORE" "$AFTER" -- 'logs/*.md')
+          fi
+          [ -z "$arquivos" ] && { echo "Nenhum Log novo."; exit 0; }
+          python3 .github/scripts/telegram_envia.py $arquivos
