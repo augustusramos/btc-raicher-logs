@@ -1,6 +1,6 @@
 # Pendências para conversar com o Augustus
 
-## ABERTA — conversar em 02/12/2026 (adiado pelo Augustus em 01/12 09:21): divergências de ALVO e STOP (nossos Logs x Dollynho)
+## RESOLVIDO 01/12 09:28 (conversa antecipada; regras de stop e plano em teste, alvos em observação — ver calibracao/estudo_alvos_stops.md): divergências de ALVO e STOP (nossos Logs x Dollynho)
 Pedido do Augustus (30/11 ~20:30): "amanhã conversarmos sobre as divergências em relação aos alvos e stops seus em relação aos dele". Não muda nenhuma regra até essa conversa.
 
 ### Caso que motivou: short 343 de 30/11 19:52 (entrada igual, ~59.058)
