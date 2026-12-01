@@ -399,6 +399,24 @@ Base: Dollynho 30/11 14:09 "Possível entrada no toque da MA7/EMA7." (preço ABA
 - Stop na MA7: pode completar com o valor projetado: "❌ Stop na MA7 (~59.998 no próximo fechamento)" usando `ma7_proxima_vela`.
 - Não abre, não fecha e não muda trade por causa da projeção.
 
+## 📣 Versão X (Augustus aprovou, 01/12 09:56) — EM TESTE
+Depois do post (antes da 📌), para cada timeframe que fechou, acrescente um bloco "📣 Versão X" num bloco de código (```), pronto para o Augustus copiar e postar no X. Mesma leitura e mesmos números do Log; muda só a forma, para ser autoral (não imitar o estilo do Dollynho: sem ";" no fim das frases, sem "Seguimos, senhores", sem MAIÚSCULAS de ênfase).
+Formato:
+```
+₿ BTC <TF> | <dd/mm hh:mm> — <preço> (<variação>%)
+
+Viés: <veredito em uma frase curta>.
+• <dado 1 com número: preço x médias>
+• <dado 2 com número: RSI ou Stoch>
+• <dado 3: projeção das médias, cruz do Raicher Strategy 2 ou distância até stop/alvo em %, o que for mais relevante>
+
+Plano: <posição/plano em uma linha, com nível>.
+<stop e alvo, ou resistência/suporte principal, em uma linha>
+```
+- Sem placar, sem aviso de risco e sem hashtag no bloco (pedido do Augustus).
+- Envie também o gráfico do projeto (dados/charts/<tf>.png) desse timeframe com SendUserFile, para ele postar junto (é o mesmo gráfico do passo 10; não mande duplicado).
+- Se o trade mudou (entrada, stop, alvo), o "Plano" diz isso primeiro.
+
 ## Stop de entrada nova e plano do próximo trade (Augustus aprovou, 01/12 09:25) — EM TESTE
 Atualiza as regras anteriores sobre stop de entrada nova (inclusive as do toque na MA7 de 29/11 e 30/11) e sobre a linha de ação fora do trade. Estudo: calibracao/estudo_alvos_stops.md. Para desfazer: docs/mudancas_em_teste.md.
 1. Stop de entrada nova (long ou short, qualquer via): fechamento além da MA21/EMA21 do 343, do lado que protege. Se a MA21 estiver do lado errado (long abaixo dela, short acima dela), o stop é a MA7 (fechamento). Se o Dollynho declarar o stop, use o dele. No lucro (fechamento ≥ 0,5% a favor da entrada), o stop passa para a MA7/EMA7, candle a candle, e nunca volta ao prejuízo.
