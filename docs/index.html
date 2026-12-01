@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>BTC Logs</title>
+<script src="https://cdn.jsdelivr.net/npm/marked@12/marked.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/dompurify@3/dist/purify.min.js"></script>
+<style>
+  :root { --bg:#0e1116; --card:#161b22; --line:#262d36; --tx:#e6edf3; --mut:#8b949e; --up:#3fb950; --down:#f85149; --acc:#d29922; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--tx); font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; }
+  header { position:sticky; top:0; z-index:5; background:var(--bg); border-bottom:1px solid var(--line); padding:10px 14px 0; }
+  .top { display:flex; align-items:baseline; gap:10px; flex-wrap:wrap; }
+  .price { font-size:24px; font-weight:700; }
+  .chg.up { color:var(--up); } .chg.down { color:var(--down); }
+  .mut { color:var(--mut); font-size:13px; }
+  nav { display:flex; gap:4px; overflow-x:auto; margin-top:8px; }
+  nav button { background:none; border:0; color:var(--mut); padding:8px 10px; font-size:14px; border-bottom:2px solid transparent; white-space:nowrap; cursor:pointer; }
+  nav button.on { color:var(--tx); border-bottom-color:var(--acc); }
+  main { max-width:860px; margin:0 auto; padding:14px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:14px; margin-bottom:14px; overflow-x:auto; }
+  .pos { font-weight:700; font-size:17px; }
+  .pos.SHORT { color:var(--down); } .pos.LONG { color:var(--up); } .pos.FORA { color:var(--acc); }
+  .md h1,.md h2,.md h3 { font-size:17px; margin:14px 0 6px; }
+  .md p { margin:6px 0; }
+  .md table { border-collapse:collapse; font-size:13px; width:100%; }
+  .md th,.md td { border:1px solid var(--line); padding:5px 7px; text-align:left; vertical-align:top; }
+  .md code { background:#0b0f14; padding:1px 4px; border-radius:4px; font-size:12px; }
+  details summary { cursor:pointer; color:var(--mut); margin-top:10px; }
+  img.chart { width:100%; border-radius:8px; border:1px solid var(--line); }
+  .pills { display:flex; gap:6px; flex-wrap:wrap; margin-bottom:10px; }
+  .pills button { background:#0b0f14; color:var(--tx); border:1px solid var(--line); border-radius:999px; padding:5px 11px; font-size:13px; cursor:pointer; }
+  .pills button.on { border-color:var(--acc); color:var(--acc); }
+  select { background:#0b0f14; color:var(--tx); border:1px solid var(--line); border-radius:6px; padding:6px; font-size:14px; max-width:100%; }
+  .hide { display:none; }
+  .err { color:var(--down); }
+</style>
+</head>
+<body>
+<header>
+  <div class="top">
+    <span class="price" id="price">—</span>
+    <span class="chg" id="chg"></span>
+    <span class="mut" id="when"></span>
+  </div>
+  <nav id="nav">
+    <button data-tab="log" class="on">Log</button>
+    <button data-tab="graf">Gráficos</button>
+    <button data-tab="res">Resultados</button>
+    <button data-tab="placar">Placar</button>
+    <button data-tab="testes">Em teste</button>
+  </nav>
+</header>
+<main>
+  <section id="log">
+    <div class="card"><div class="mut">Posição no 343</div><div class="pos" id="pos">—</div><div class="mut" id="posdet"></div></div>
+    <div class="card">
+      <select id="logsel"></select>
+      <div class="md" id="logtxt">Carregando…</div>
+      <details><summary>Notas internas</summary><div class="md" id="lognotas"></div></details>
+      <div id="logimgs"></div>
+    </div>
+  </section>
+  <section id="graf" class="hide">
+    <div class="pills" id="tfs"></div>
+    <img class="chart" id="chartimg" alt="Gráfico">
+    <p class="mut" id="chartinfo"></p>
+  </section>
+  <section id="res" class="hide"><div class="card md" id="restxt">Carregando…</div></section>
+  <section id="placar" class="hide"><div class="card md" id="placartxt">Carregando…</div></section>
+  <section id="testes" class="hide"><div class="card md" id="testestxt">Carregando…</div></section>
+  <p class="mut">Estudo, não recomendação. Dados: Bitstamp BTCUSD. Atualiza a cada fechamento (recarregue a página).</p>
+</main>
+<script>
+const REPO = "augustusramos/btc-raicher-logs";
+const RAW = (branch, path) => `https://raw.githubusercontent.com/${REPO}/${branch}/${path}?t=${Date.now()}`;
+const fmt = n => n == null ? "—" : Number(n).toLocaleString("pt-BR", {maximumFractionDigits: 0});
+const brt = iso => new Date(iso).toLocaleString("pt-BR", {timeZone: "America/Sao_Paulo", day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit"});
+const md = (el, text) => { el.innerHTML = DOMPurify.sanitize(marked.parse(text)); };
+async function getText(branch, path) { const r = await fetch(RAW(branch, path)); if (!r.ok) throw new Error(path + " " + r.status); return r.text(); }
+async function getJSON(branch, path) { return JSON.parse(await getText(branch, path)); }
+
+// abas
+document.getElementById("nav").addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return;
+  document.querySelectorAll("nav button").forEach(x => x.classList.toggle("on", x === b));
+  document.querySelectorAll("main > section").forEach(s => s.classList.toggle("hide", s.id !== b.dataset.tab));
+});
+
+// preço e gráficos
+let latest = null;
+const TFS = ["343m", "686m", "1D", "2D", "3D", "1W", "2W", "1M"];
+function showTF(tf) {
+  document.querySelectorAll("#tfs button").forEach(x => x.classList.toggle("on", x.dataset.tf === tf));
+  document.getElementById("chartimg").src = RAW("dados", `charts/${tf}.png`);
+  const t = latest && latest.timeframes[tf];
+  document.getElementById("chartinfo").textContent = t ? `Fechamento ${brt(t.bar_close)} · ${fmt(t.close)} (${t.change_pct > 0 ? "+" : ""}${t.change_pct}%) · RSI ${t.rsi && t.rsi.value != null ? t.rsi.value.toFixed(1) : "—"}` : "";
+}
+(async () => {
+  const tfs = document.getElementById("tfs");
+  TFS.forEach(tf => { const b = document.createElement("button"); b.textContent = tf; b.dataset.tf = tf; b.onclick = () => showTF(tf); tfs.appendChild(b); });
+  try {
+    latest = await getJSON("dados", "latest.json");
+    const t = latest.timeframes["343m"];
+    document.getElementById("price").textContent = "$" + fmt(t.close);
+    const c = document.getElementById("chg");
+    c.textContent = (t.change_pct > 0 ? "+" : "") + t.change_pct + "% (343)";
+    c.className = "chg " + (t.change_pct >= 0 ? "up" : "down");
+    document.getElementById("when").textContent = "fechamento " + brt(t.bar_close);
+  } catch (e) { document.getElementById("when").textContent = "sem dados: " + e.message; }
+  showTF("343m");
+})();
+
+// posição
+(async () => {
+  try {
+    const e = await getJSON("main", "logs/estado.json");
+    const p = (e["343m"] && e["343m"].postura || "").split(" | ")[0];
+    const lado = (p.match(/^(SHORT|LONG|FORA)/) || ["—"])[0];
+    const el = document.getElementById("pos"); el.textContent = lado; el.className = "pos " + lado;
+    document.getElementById("posdet").textContent = p.replace(/^(SHORT|LONG|FORA)\s*/, "");
+  } catch (e) { document.getElementById("pos").textContent = "—"; }
+})();
+
+// logs
+let logs = [];
+async function showLog(name) {
+  const txt = document.getElementById("logtxt"), notas = document.getElementById("lognotas"), imgs = document.getElementById("logimgs");
+  txt.textContent = "Carregando…"; notas.innerHTML = ""; imgs.innerHTML = "";
+  try {
+    const t = await getText("main", "logs/" + name);
+    const i = t.indexOf("## Notas internas");
+    const pub = (i >= 0 ? t.slice(0, i) : t).replace(/\n---\s*$/, "");
+    md(txt, pub); if (i >= 0) md(notas, t.slice(i));
+    const base = name.replace(/\.md$/, "").replace(/_[^_]+$/, "");
+    logs.filter(f => f.startsWith(base) && f.endsWith(".png")).forEach(f => {
+      const im = document.createElement("img"); im.className = "chart"; im.loading = "lazy"; im.src = RAW("main", "logs/" + f); im.alt = f;
+      im.style.marginTop = "10px"; imgs.appendChild(im);
+    });
+  } catch (e) { txt.innerHTML = '<span class="err">Não consegui abrir o Log.</span>'; }
+}
+(async () => {
+  const sel = document.getElementById("logsel");
+  try {
+    const r = await fetch(`https://api.github.com/repos/${REPO}/contents/logs`);
+    if (!r.ok) throw new Error("API " + r.status);
+    logs = (await r.json()).map(f => f.name).sort();
+    const mds = logs.filter(f => f.endsWith(".md")).reverse().slice(0, 60);
+    mds.forEach(f => { const o = document.createElement("option"); o.value = f; o.textContent = f.replace(".md", "").replace(/_/g, " "); sel.appendChild(o); });
+    sel.onchange = () => showLog(sel.value);
+    if (mds.length) showLog(mds[0]);
+  } catch (e) { document.getElementById("logtxt").innerHTML = '<span class="err">Não consegui listar os Logs (limite da API do GitHub? tente em alguns minutos).</span>'; }
+})();
+
+// resultados, placar, testes
+(async () => { try { md(document.getElementById("restxt"), await getText("main", "calibracao/resultados.md")); } catch (e) { document.getElementById("restxt").textContent = "Não consegui abrir."; } })();
+(async () => {
+  try {
+    const t = await getText("main", "calibracao/placar.md");
+    const lines = t.split("\n"); const head = ["| Fechamento | TF | Posição e leitura | Diferenças | Ajuste |", "|---|---|---|---|---|"];
+    const rows = lines.filter(l => /^\| \d\d\/\d\d\/\d{4}/.test(l)).slice(-15).reverse();
+    md(document.getElementById("placartxt"), "### Últimos 15 fechamentos comparados com o Dollynho\n\n" + head.concat(rows).join("\n"));
+  } catch (e) { document.getElementById("placartxt").textContent = "Não consegui abrir."; }
+})();
+(async () => { try { md(document.getElementById("testestxt"), await getText("main", "docs/mudancas_em_teste.md")); } catch (e) { document.getElementById("testestxt").textContent = "Não consegui abrir."; } })();
+</script>
+</body>
+</html>
