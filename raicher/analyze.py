@@ -121,6 +121,39 @@ def tf_state(tf: str, df: pd.DataFrame, cfg: dict) -> dict:
                        "ultima": ultima})
     st["cruzes_rs2"] = cruzes
 
+    # Projeções das médias (modo "flat" do Raicher Strategy: preço parado no último fechamento).
+    closes = df["close"].dropna().to_numpy()
+    ult = float(closes[-1]) if len(closes) else None
+
+    def ma_proj(n, k, p):
+        # SMA n daqui a k velas, supondo as k velas novas fechando em p
+        if len(closes) < n:
+            return None
+        if k >= n:
+            return p
+        return (closes[len(closes) - (n - k):].sum() + k * p) / n
+
+    proj = {"base": "preço parado no último fechamento", "ma7_proxima_vela": _f(ma_proj(7, 1, ult)) if ult else None,
+            "cruzamentos": []}
+    for a, b in ((7, 21), (7, 77), (7, 343), (21, 77), (77, 231)):
+        if ult is None or len(closes) < b:
+            continue
+        agora = closes[-a:].mean() - closes[-b:].mean()
+        velas = None
+        for k in range(1, 11):
+            d = ma_proj(a, k, ult) - ma_proj(b, k, ult)
+            if d * agora < 0:
+                velas = k
+                break
+        sa, sb = closes[-(a - 1):].sum(), closes[-(b - 1):].sum()
+        preco = (sb / b - sa / a) / (1 / a - 1 / b)  # fechamento que faz o cruzamento já na próxima vela
+        proj["cruzamentos"].append({
+            "par": f"MA{a} x MA{b}", "MA_curta_esta": "ACIMA" if agora > 0 else "ABAIXO",
+            "velas_para_cruzar_preco_parado": velas,
+            "preco_para_cruzar_na_proxima": _f(preco) if preco > 0 else None,
+            "distancia_pct": _f((preco / ult - 1) * 100) if preco > 0 else None})
+    st["projecoes"] = proj
+
     # RSI
     r = df["rsi"]
     rnow = float(r.iloc[-1])
