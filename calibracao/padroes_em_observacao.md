@@ -6,7 +6,7 @@ Regra (30/11): acumular ocorrências e só perguntar ao Augustus quando estiver 
 |---|---|---|---|---|
 | Short no toque da MA7/EMA7 por baixo (espelho do long aprovado 29/11) | 30/11 14:09 343 (não tocou; entrou na confirmação 19:52) | — | a conferir | 1 |
 | Short na confirmação ABAIXO da MA7 com stop na MA21 (não na MA7) | 30/11 19:52 343 | — | a conferir | 1 |
-| Short planejado na CONFIRMAÇÃO da perda de uma média (1º fechamento abaixo → entra no 2º) | 30/11 08:26 343 ('Confirmando perda da MA7, voltaremos a considerar novo short' → entrou 19:52); 01/12 14:09 343 ('ou confirmando a perda da MA77') | — | 30/11: stopado (−2,44%); 01/12: a conferir | 2 |
+| Short planejado na CONFIRMAÇÃO da perda de uma média (1º fechamento abaixo → entra no 2º) | 30/11 08:26 343 ('Confirmando perda da MA7, voltaremos a considerar novo short' → entrou 19:52); 01/12 14:09 343 ('ou confirmando a perda da MA77') | — | 30/11: stopado (−2,44%); 01/12: entrou na confirmação 19:52 (~59.667), a conferir | 2 |
 | Gatilho fechado em candle grande com stop longe → ele não entra, espera reteste/Stoch arrefecer | 21/11 14:09 343 (long); 27/11 14:09 343; 27/11 21:00 686 | — | 27/11: nosso short entrou e parou no stop (−0,23%) | 3 |
 | Diário ACIMA da MA7 e ABAIXO da EMA7 = bull trap presumido | 26/11 21:00 1D; 27/11 21:00 1D | — | 27/11: confirmou bull trap | 2 |
 | Baliza do 686 na MA21 (não cita a EMA21) | 28/11 21:00 686; 29/11 21:00 686; 30/11 21:00 686 ("seguimos ABAIXO da MA21") | — | a conferir | 3 |
@@ -17,3 +17,5 @@ Regra (30/11): acumular ocorrências e só perguntar ao Augustus quando estiver 
 | Contagem de fechamentos da bandeira ABAIXO de média longa do Diário ("já deu") = espera rompimento | 30/11 21:00 1D (11º abaixo da MA1617) | — | a conferir | 1 |
 | Fora do trade, gatilho de long fechado com Stoch na Máxima → ele planeja SHORT na resistência acima (não long no recuo) | 01/12 08:26 343 ("Shortarei a EMA77, se chegarmos lá") | 26/11 08:26 e 27/11 08:26 (long no recuo à MA7) — explicado pela distância da resistência (<2% em 01/12, ~2,8% em 27/11) | a conferir | 1 → virou regra em teste 01/12 |
 | Alvo do short = linha desenhada mais distante, pulando a linha onde ele planeja comprar | 30/11 19:52 343 (Verde Tracejada, pulou a Branca) | 24/11 (alvo foi a Branca, a mais próxima) | 30/11: stopado antes | 1 |
+| Stop do short na média cuja perda confirmada deu a entrada (MA77), não na MA21 | 01/12 19:52 343 ('Nosso stop é a MA77') | 30/11 19:52 (entrada na perda da MA7, stop na MA21) | a conferir | 1 |
+| RSI do 343: chama a linha ~52 de 'Suporte Superior' (nós 50 = Resistência Inferior) | 01/12 14:09 343; 01/12 19:52 343 | 25/11–30/11 usou 'Resistência Inferior' (50) como baliza | — | 2 |
