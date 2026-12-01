@@ -14,3 +14,4 @@ Regra (30/11): acumular ocorrências e só perguntar ao Augustus quando estiver 
 | Stoch do Diário perdendo o 80 com preço ABAIXO da MA7/EMA7 = chance de novo fundo | 29/11 21:00 1D | — | a conferir | 1 |
 | Checklist do Bilau no 2D sem BBB formado ("das três indicações, temos X") + chance de BBB intracandle | 25/11 21:00 2D (intracandle); 30/11 21:00 2D (1 de 3) | regra 26/11 do Augustus: "esqueça o Bilau" | a conferir | 2 |
 | Contagem de fechamentos da bandeira ABAIXO de média longa do Diário ("já deu") = espera rompimento | 30/11 21:00 1D (11º abaixo da MA1617) | — | a conferir | 1 |
+| Fora do trade, gatilho de long fechado com Stoch na Máxima → ele planeja SHORT na resistência acima (não long no recuo) | 01/12 08:26 343 ("Shortarei a EMA77, se chegarmos lá") | 26/11 08:26 e 27/11 08:26 (long no recuo à MA7) | a conferir | 1 |
