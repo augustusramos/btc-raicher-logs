@@ -13,3 +13,4 @@ Regra (30/11): acumular ocorrências e só perguntar ao Augustus quando estiver 
 | Stoch "cruzando" com gap ~5 e K virando contra D no teto | 28/11 21:00 1D | — | a conferir | 1 |
 | Stoch do Diário perdendo o 80 com preço ABAIXO da MA7/EMA7 = chance de novo fundo | 29/11 21:00 1D | — | a conferir | 1 |
 | Checklist do Bilau no 2D sem BBB formado ("das três indicações, temos X") + chance de BBB intracandle | 25/11 21:00 2D (intracandle); 30/11 21:00 2D (1 de 3) | regra 26/11 do Augustus: "esqueça o Bilau" | a conferir | 2 |
+| Contagem de fechamentos da bandeira ABAIXO de média longa do Diário ("já deu") = espera rompimento | 30/11 21:00 1D (11º abaixo da MA1617) | — | a conferir | 1 |
