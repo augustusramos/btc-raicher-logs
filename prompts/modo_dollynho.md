@@ -398,3 +398,12 @@ Base: Dollynho 30/11 14:09 "Possível entrada no toque da MA7/EMA7." (preço ABA
 - Cite em UMA linha só quando relevante: `velas_para_cruzar_preco_parado` ≤ 3, ou `distancia_pct` do `preco_para_cruzar_na_proxima` até ±2%. Ex.: "👀 Se o preço ficar aqui, a MA7 cruza a MA77 em ~3 velas" / "👀 Fechando ACIMA de 61.400, a MA7 cruza a MA21 já no próximo candle".
 - Stop na MA7: pode completar com o valor projetado: "❌ Stop na MA7 (~59.998 no próximo fechamento)" usando `ma7_proxima_vela`.
 - Não abre, não fecha e não muda trade por causa da projeção.
+
+## Stop de entrada nova e plano do próximo trade (Augustus aprovou, 01/12 09:25) — EM TESTE
+Atualiza as regras anteriores sobre stop de entrada nova (inclusive as do toque na MA7 de 29/11 e 30/11) e sobre a linha de ação fora do trade. Estudo: calibracao/estudo_alvos_stops.md. Para desfazer: docs/mudancas_em_teste.md.
+1. Stop de entrada nova (long ou short, qualquer via): fechamento além da MA21/EMA21 do 343, do lado que protege. Se a MA21 estiver do lado errado (long abaixo dela, short acima dela), o stop é a MA7 (fechamento). Se o Dollynho declarar o stop, use o dele. No lucro (fechamento ≥ 0,5% a favor da entrada), o stop passa para a MA7/EMA7, candle a candle, e nunca volta ao prejuízo.
+2. Plano do próximo trade (fora do trade): seguir o lado do 686 e do Diário.
+   - 686 e Diário bearish + resistência forte (EMA77/MA77/MA343 ou linha desenhada) a até ~2% acima do preço → "Seguimos fora. Short na <resistência> (valor), se chegarmos lá." (mesmo com o 343 bullish e o Stoch na Máxima).
+   - Long no recuo à MA7/MA49 só quando a próxima resistência estiver a mais de ~2% ou o 686/Diário estiverem bullish.
+   - Com Bilau 2D ativo, plano de long numa linha desenhada de suporte (ex.: Linha Branca) continua valendo.
+3. Alvos: sem mudança por enquanto (em observação).
