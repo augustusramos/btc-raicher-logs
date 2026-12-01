@@ -393,7 +393,7 @@ Base: Dollynho 30/11 14:09 "Possível entrada no toque da MA7/EMA7." (preço ABA
 - **Mensagem antes do toque (fora do trade):** "Seguimos fora. Short no toque da MA7/EMA7 (59,3K), junto com ele." (1 número = nível da mais baixa).
 - Se ele anunciar long na Linha Branca com o short aberto, vale o plano de 29/11 (zera o short no nível e entra long). Se ele desistir ou mudar o nível, seguimos o que ele disser.
 
-## Projeções das médias (Augustus aprovou, 01/12) — SÓ NARRAÇÃO
+## Projeções das médias (Augustus aprovou, 01/12) — SÓ NARRAÇÃO — EM TESTE (ele pode pedir para retirar; ver docs/mudancas_em_teste.md)
 - Campo `projecoes` de cada timeframe (modo "flat" do Raicher Strategy: supõe o preço parado no último fechamento).
 - Cite em UMA linha só quando relevante: `velas_para_cruzar_preco_parado` ≤ 3, ou `distancia_pct` do `preco_para_cruzar_na_proxima` até ±2%. Ex.: "👀 Se o preço ficar aqui, a MA7 cruza a MA77 em ~3 velas" / "👀 Fechando ACIMA de 61.400, a MA7 cruza a MA21 já no próximo candle".
 - Stop na MA7: pode completar com o valor projetado: "❌ Stop na MA7 (~59.998 no próximo fechamento)" usando `ma7_proxima_vela`.
