@@ -426,7 +426,8 @@ Atualiza as regras anteriores sobre stop de entrada nova (inclusive as do toque 
    - Com Bilau 2D ativo, plano de long numa linha desenhada de suporte (ex.: Linha Branca) continua valendo.
 3. Alvos: sem mudança por enquanto (em observação).
 
-## Stop que aperta candle a candle na média perdida (Augustus aprovou, 02/12 ~14:35) — EM TESTE
+## Stop que aperta candle a candle na média perdida (Augustus aprovou, 02/12 ~14:35) — SUSPENSA em 02/12 ~20:10
+**SUSPENSA (Augustus, 02/12 ~20:10: "pode manter o stop dele por enquanto").** Com trade aberto, o stop é o ÚLTIMO stop declarado pelo Dollynho (estado.json 343m.stop); não apertamos por conta própria quando ele não redeclara. O cálculo abaixo continua só nas Notas internas ("aperto pela regra suspensa: MAx (valor)"), para o placar comparar. Só volta a valer se o Augustus pedir.
 Base: 2 ocorrências dele no short de 01/12 19:52 (02/12 08:26 MA77 → "Stop na MA7", trade −0,18%; 02/12 14:09 MA7 → "Nosso stop passa a ser a MA21" depois de fechar de volta ABAIXO da MA21, trade +0,27%). Substitui, para trade ABERTO, a parte "no lucro (≥ 0,5%) o stop passa para a MA7/EMA7" da regra de 01/12 09:25 e a regra de 26/11 (sem lucro, stop segue largo). O stop de ENTRADA continua como está (o dele, ou a regra de 01/12 09:25). Para desfazer: docs/mudancas_em_teste.md.
 1. Com trade aberto, a cada fechamento do 343 (a partir do 2º fechamento depois da entrada; a vela de confirmação logo após a entrada não mexe no stop — 01/12 21:00 ele manteve a MA77), olhe a MA7 e a MA21 do 343 (médias simples, nível da PRÓXIMA vela: MA7 = média dos últimos 6 fechamentos, MA21 = média dos últimos 20).
 2. Short: se o fechamento está ABAIXO de uma delas e ela está ABAIXO do stop atual, o stop desce para ela; se as duas servem, vale a mais próxima do preço (a mais baixa). Long: espelho (fechamento ACIMA, sobe para a mais alta abaixo do preço).
