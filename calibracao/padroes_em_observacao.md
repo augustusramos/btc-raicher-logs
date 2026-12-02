@@ -10,9 +10,9 @@ Regra (30/11): acumular ocorrências e só perguntar ao Augustus quando estiver 
 | Gatilho fechado em candle grande com stop longe → ele não entra, espera reteste/Stoch arrefecer | 21/11 14:09 343 (long); 27/11 14:09 343; 27/11 21:00 686 | — | 27/11: nosso short entrou e parou no stop (−0,23%) | 3 |
 | Diário ACIMA da MA7 e ABAIXO da EMA7 = bull trap presumido | 26/11 21:00 1D; 27/11 21:00 1D | — | 27/11: confirmou bull trap | 2 |
 | Baliza do 686 na MA21 (não cita a EMA21) | 28/11 21:00 686; 29/11 21:00 686; 30/11 21:00 686 ("seguimos ABAIXO da MA21") | — | a conferir | 3 |
-| Não posta o bloco do 2D aberto | 27/11; 28/11; 29/11 | — | — | 3 |
+| Não posta o bloco do 2D aberto | 27/11; 28/11; 29/11; 01/12 | 25/11 (postou o 2D intracandle quando o BBB foi tocado durante o dia) | — | 4 → proposto ao Augustus 01/12 21:10 |
 | Stoch "cruzando" com gap ~5 e K virando contra D no teto | 28/11 21:00 1D | — | a conferir | 1 |
-| Stoch do Diário perdendo o 80 com preço ABAIXO da MA7/EMA7 = chance de novo fundo | 29/11 21:00 1D | — | a conferir | 1 |
+| Diário ABAIXO da MA7/EMA7 = chance real de testar o Fundo (55.081) (29/11: gatilho = Stoch perdendo o 80; 01/12: sem gatilho de Stoch, "não parece que vai demorar") | 29/11 21:00 1D; 01/12 21:00 1D | — | a conferir (fundo 55.081; preço 59.625 em 01/12) | 2 |
 | Checklist do Bilau no 2D sem BBB formado ("das três indicações, temos X") + chance de BBB intracandle | 25/11 21:00 2D (intracandle); 30/11 21:00 2D (1 de 3) | regra 26/11 do Augustus: "esqueça o Bilau" | a conferir | 2 |
 | Contagem de fechamentos da bandeira ABAIXO de média longa do Diário ("já deu") = espera rompimento | 30/11 21:00 1D (11º abaixo da MA1617) | — | a conferir | 1 |
 | Fora do trade, gatilho de long fechado com Stoch na Máxima → ele planeja SHORT na resistência acima (não long no recuo) | 01/12 08:26 343 ("Shortarei a EMA77, se chegarmos lá") | 26/11 08:26 e 27/11 08:26 (long no recuo à MA7) — explicado pela distância da resistência (<2% em 01/12, ~2,8% em 27/11) | a conferir | 1 → virou regra em teste 01/12 |
