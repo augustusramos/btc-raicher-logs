@@ -20,3 +20,5 @@ Regra (30/11): acumular ocorrências e só perguntar ao Augustus quando estiver 
 | Stop do short na média cuja perda confirmada deu a entrada (MA77), não na MA21 | 01/12 19:52 343 ('Nosso stop é a MA77') | 30/11 19:52 (entrada na perda da MA7, stop na MA21) | a conferir | 1 |
 | RSI do 343: chama a linha ~52 de 'Suporte Superior' (nós 50 = Resistência Inferior) | 01/12 14:09 343; 01/12 19:52 343 | 25/11–30/11 usou 'Resistência Inferior' (50) como baliza | — | 2 |
 | Candle de engolfo de baixa na média = "candle claro de rejeição" (narra o engolfo do candle anterior) | 01/12 21:00 686 (engolfo 19:52 após falhar a MA49) | — | a conferir | 1 |
+| Stop do short apertado para a MA7 SEM lucro (depois de rejeição perfeita na média de stop anterior, preço ACIMA da MA21) | 02/12 08:26 343 ('Stop na MA7', trade −0,18%) | estudo 26/11: 5 de 5 manteve o stop largo sem lucro | a conferir (14:09) | 1 |
+| Médias do 343 "se harmonizando para uma possível Agulhada" (MA7/MA21/MA49/EMA7/EMA21 convergindo) | 02/12 08:26 343 | — | a conferir | 1 |
