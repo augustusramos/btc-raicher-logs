@@ -425,3 +425,12 @@ Atualiza as regras anteriores sobre stop de entrada nova (inclusive as do toque 
    - Long no recuo à MA7/MA49 só quando a próxima resistência estiver a mais de ~2% ou o 686/Diário estiverem bullish.
    - Com Bilau 2D ativo, plano de long numa linha desenhada de suporte (ex.: Linha Branca) continua valendo.
 3. Alvos: sem mudança por enquanto (em observação).
+
+## Stop que aperta candle a candle na média perdida (Augustus aprovou, 02/12 ~14:35) — EM TESTE
+Base: 2 ocorrências dele no short de 01/12 19:52 (02/12 08:26 MA77 → "Stop na MA7", trade −0,18%; 02/12 14:09 MA7 → "Nosso stop passa a ser a MA21" depois de fechar de volta ABAIXO da MA21, trade +0,27%). Substitui, para trade ABERTO, a parte "no lucro (≥ 0,5%) o stop passa para a MA7/EMA7" da regra de 01/12 09:25 e a regra de 26/11 (sem lucro, stop segue largo). O stop de ENTRADA continua como está (o dele, ou a regra de 01/12 09:25). Para desfazer: docs/mudancas_em_teste.md.
+1. Com trade aberto, a cada fechamento do 343 (a partir do 2º fechamento depois da entrada; a vela de confirmação logo após a entrada não mexe no stop — 01/12 21:00 ele manteve a MA77), olhe a MA7 e a MA21 do 343 (médias simples, nível da PRÓXIMA vela: MA7 = média dos últimos 6 fechamentos, MA21 = média dos últimos 20).
+2. Short: se o fechamento está ABAIXO de uma delas e ela está ABAIXO do stop atual, o stop desce para ela; se as duas servem, vale a mais próxima do preço (a mais baixa). Long: espelho (fechamento ACIMA, sobe para a mais alta abaixo do preço).
+3. O stop só aperta, nunca afrouxa, mesmo que isso leve o stop para perto do empate ou para um pequeno prejuízo (ele aceitou isso nas 2 vezes).
+4. Se o Dollynho declarar outro stop, vale o dele (regra 18/11 ~22:10). Diferença entre o nosso aperto e o dele vai para o placar.
+5. Mensagem: quando o stop mudou neste fechamento, a linha de ação diz "❌ Nosso stop passa a ser a MA21 (valor)." (1 número); se não mudou, segue como antes ("Stop: fechamento ACIMA da MA21 (valor).").
+6. Notas internas: registre o stop anterior, o novo e o resultado se for acionado (empate/ganho/perda).
