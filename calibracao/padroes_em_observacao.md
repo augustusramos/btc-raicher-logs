@@ -19,3 +19,4 @@ Regra (30/11): acumular ocorrências e só perguntar ao Augustus quando estiver 
 | Alvo do short = linha desenhada mais distante, pulando a linha onde ele planeja comprar | 30/11 19:52 343 (Verde Tracejada, pulou a Branca) | 24/11 (alvo foi a Branca, a mais próxima) | 30/11: stopado antes | 1 |
 | Stop do short na média cuja perda confirmada deu a entrada (MA77), não na MA21 | 01/12 19:52 343 ('Nosso stop é a MA77') | 30/11 19:52 (entrada na perda da MA7, stop na MA21) | a conferir | 1 |
 | RSI do 343: chama a linha ~52 de 'Suporte Superior' (nós 50 = Resistência Inferior) | 01/12 14:09 343; 01/12 19:52 343 | 25/11–30/11 usou 'Resistência Inferior' (50) como baliza | — | 2 |
+| Candle de engolfo de baixa na média = "candle claro de rejeição" (narra o engolfo do candle anterior) | 01/12 21:00 686 (engolfo 19:52 após falhar a MA49) | — | a conferir | 1 |
