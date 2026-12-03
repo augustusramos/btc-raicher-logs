@@ -75,6 +75,7 @@
       }
     },
     "alvos": [
+      "Resistência imediata (print dele 19:52): Linha Verde Tracejada ~54,5K (máx 19:52 parou nela)",
       "🎯 MA7/EMA7 do 343 (próxima vela 55.666 / EMA7 55.836) — nosso, mais perto (03/12 19:52)",
       "🎯 Suporte Inferior no RSI (~43,6) — alvo imediato DELE (03/12 14:09) ≈ 57,0K numa vela só (+5,9% sobre 53.849) / ~56,8–56,9K se vier em 2–3 velas (cálculo RSI Wilder 14 no OHLC do 343)",
       "🎯 EMA2401 1D ~56,9K / Linha Branca ~57,1–57,2K (resistência)",
@@ -244,7 +245,8 @@
     "dollynho_03_12_0826": "343 03/12 08:26: 'QED!!' '🤑 Acordei com todas as minhas parciais executadas e a posição invertida lá na 🍩 Desejada Rosquinha!!' '🤑 Comprei mais ABAIXO da Amarela Tracejada!' '👀 Estamos ABAIXO do Suporte Histórico no RSI!!' '🚨 StochRSI absolutamente ZERADO!!' '⚠️ BTFD claríssimo!!' 'O resto é barulho e distração!' Print: QED Linha Branca e Verde Tracejada, ABAIXO da Amarela Tracejada, ACIMA DA AMARELA (sólida, ~52,0K, Mínimo 52.000). Ele LONG; sem stop/alvo.",
     "dollynho_03_12_0911": "Post intradiário 09:11 (Diário): '😱 Eis o DIÁRIO agora!! A primeira Downtrend de Agulhadas Clássica está sendo testada!' Print 09:10: Diário Abr 58.865 Máx 59.564 Mín 51.100 atual 51.257 (−12,92%); linha vermelha descendente pelas Agulhadas 7/21/77 de out/2025 e ago/2026, ~51,3–51,8K hoje. Preço intracandle ABAIXO da referência interna de stop (52.000), stop é por fechamento do 343 (14:09).",
     "dollynho_03_12_1121": "Post 11:21 (cita o de 09:11 da Downtrend de Agulhadas): 'Ver que coisa linda isso aqui:'. Ao vivo 11:22 (ao_vivo.json): mín do dia 50.713 (furou a Downtrend ~51,8K intracandle) e voltou a 52.715; 343 em formação RSI 19,86, Stoch K 0,00 < D 1,56 (ainda sem cruzar). Leitura: linha segurou até aqui (não confirmado; 343 fecha 14:09, Diário 21:00).",
-    "dollynho_03_12_1409": "343 03/12 14:09: 'E aí, BTFDeu!?' 'Fechamos ACIMA da Linha Amarela!' 'Fechamos ACIMA da Amarela Tracejada!' 'Estamos ACIMA do Suporte Histórico no RSI!' 'StochRSI cruzou desde a Mínima!' '🎯 Nosso Alvo imediato é o Suporte Inferior no RSI.' 'Sem suporte, daqui pra baixo a gente só compra más!'. Ele LONG mantido; 🎯 RSI Suporte Inferior (~43,6); sem stop (compra mais abaixo)."
+    "dollynho_03_12_1409": "343 03/12 14:09: 'E aí, BTFDeu!?' 'Fechamos ACIMA da Linha Amarela!' 'Fechamos ACIMA da Amarela Tracejada!' 'Estamos ACIMA do Suporte Histórico no RSI!' 'StochRSI cruzou desde a Mínima!' '🎯 Nosso Alvo imediato é o Suporte Inferior no RSI.' 'Sem suporte, daqui pra baixo a gente só compra más!'. Ele LONG mantido; 🎯 RSI Suporte Inferior (~43,6); sem stop (compra mais abaixo).",
+    "dollynho_03_12_1952": "343 03/12 19:52: 'Oportunidade tá tendo! rsrs' 'Mais um candle deixando um pavio gigante, com mais uma oportunidade na casa dos 51k;' 'RSI confirmou ACIMA do Suporte Histórico;' 'E o StochRSI confirmou o cruzamento!' 'Queremos ver o StochRSI ACIMA do Suporte Inferior!' 'A MA7 vem se aproximando, fiquemos atentos a ela.' 'Até logo mais.' Ele LONG mantido, sem stop (compra no pavio ~51K); próxima referência: MA7 (~55,7K). Print: Verde Tracejada como resistência imediata (~54,5K)."
   },
   "686m": {
     "postura": "short; 🎯 MA539 CONFIRMADO ABAIXO 12/11 21:00 (sem novo alvo definido)",
