@@ -240,6 +240,22 @@
    "visto_em": "2026-11-26",
    "fonte": "prints Diário 23/11 e 24/11/2026 medidos por pixel (batem em $1); aparece também em 25/11 e 26/11",
    "papel": "descendente abaixo da EMA2401; ~52,8K no fim de nov, cruzando EMA2744/MA2401 (região de fundo)"
+  },
+  {
+   "nome": "Downtrend de Agulhadas Clássicas (Diário)",
+   "autor": "dollynho",
+   "tf": "1D",
+   "p1": [
+    "2025-10-01 21:00",
+    115100
+   ],
+   "p2": [
+    "2026-08-09 21:00",
+    64300
+   ],
+   "visto_em": "2026-12-03",
+   "fonte": "print Diário 03/12/2026 09:10 (calibracao/dollynho/2026-12-03_0910_1D_print.png); medida por pixel, escala log; passa pelas Agulhadas 7/21/77 do Diário de out/2025 e ago/2026; ~51,3–51,8K em 03/12 (erro ~±1%)",
+   "papel": "'A primeira Downtrend de Agulhadas Clássica está sendo testada!' (03/12 09:11) — suporte do fundo de 03/12 (mín 51.100)"
   }
  ]
 }
