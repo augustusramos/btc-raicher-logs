@@ -435,3 +435,6 @@ Base: 2 ocorrências dele no short de 01/12 19:52 (02/12 08:26 MA77 → "Stop na
 4. Se o Dollynho declarar outro stop, vale o dele (regra 18/11 ~22:10). Diferença entre o nosso aperto e o dele vai para o placar.
 5. Mensagem: quando o stop mudou neste fechamento, a linha de ação diz "❌ Nosso stop passa a ser a MA21 (valor)." (1 número); se não mudou, segue como antes ("Stop: fechamento ACIMA da MA21 (valor).").
 6. Notas internas: registre o stop anterior, o novo e o resultado se for acionado (empate/ganho/perda).
+
+## Long de 03/12 SEM STOP (Augustus, 03/12 ~14:25: "Seguir ele: sem stop")
+Dollynho 03/12 14:09: "Sem suporte, daqui pra baixo a gente só compra más". O long aberto em 03/12 08:26 (~53.900 est., Rosquinha) fica SEM stop enquanto ele não declarar um. Fechamento abaixo de 52.000 / da Amarela não fecha o trade. Mensagem: "Mantemos o long, sem stop: daqui pra baixo, compra." (nunca tamanho de posição). Alvos: 🎯 Suporte Inferior no RSI (dele, primeiro) e MA7/EMA7 do 343. Quando o 343 fechar ACIMA da MA7 (ou MA21) com o trade no lucro, a regra de aperto candle a candle volta a valer e cria o stop nessa média (nunca volta ao prejuízo). Se ele declarar stop ou saída, vale o dele. Vale só para este trade.
