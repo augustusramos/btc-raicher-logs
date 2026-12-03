@@ -29,6 +29,8 @@ Sem o trade 1: +2,3% em 7 trades. Perda média −1,04%; maior perda −2,44%.
 | long | 18/11 | a confirmar (19/11 14:16 "ajustem os stops") | a confirmar | posts |
 | short | 24/11 21:00 ("Estamos de volta ao short") | 25/11 14:09 tocou 🎯 Linha Branca; manteve parte | a confirmar | posts |
 | long | 26/11, toque na MA7 ~60.056 | 26/11 14:09, 60.515 (RSI < 50) | ~+0,8% (est.) | estado.json |
+| short | 01/12 19:52, ~59.667 | 03/12 02:43–08:26, parciais Linha Branca ~57,2K / Verde Tracejada ~54,6K / Rosquinha ~53,9K | ~+7,6% (est.) | post 03/12 08:26 |
+| long | 03/12 08:26, Rosquinha ~53,9K (est.) + reforço ~53,0K | aberto | — | post 03/12 08:26 |
 | long | 29/11 14:09, toque na MA7 ~59.295 | a confirmar (reentrou depois) | a confirmar | posts |
 | long | 29/11 19:52→21:00, toque na MA7 ~59.334 | 29/11 21:00, 59.942 (MA21 + RSI 50) | ~+1,0% (est.) | estado.json |
 | short | 30/11 19:52, ~59.058 (confirmação ABAIXO da MA7; stop MA21, 🎯 Linha Verde Tracejada) | 01/12 02:43, ~60.500 (fechou ACIMA da MA21, stop dele) — confirmado no post 01/12 08:26 ("Estamos fora novamente") | −2,4% (est.) | post 30/11 19:52 |
