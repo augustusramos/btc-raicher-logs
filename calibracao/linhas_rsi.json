@@ -33,5 +33,12 @@
    "13.51": 32460
   },
   "uso": "No bloco 3D/2D: dizer onde o RSI 3D está entre 21,65 / 17,55 / 13,51; só no fechamento do 3D (próximo: 05/12 21:00 BRT)."
+ },
+ "niveis_2W": {
+  "fonte": "Dollynho 04/12/2026 16:27 (print 2W, calibracao/dollynho/2026-12-04_1627_2W_print.png)",
+  "horizontais": {
+   "33.59": "'ATL' dele = fundo do RSI 2W de fev/2026 (nosso 33,56 em 16/02/2026)"
+  },
+  "uso": "No Semanal/2W: RSI 2W ACIMA/ABAIXO da linha 33,59; só no fechamento do 2W (próximo 06/12 21:00 BRT)."
  }
 }
