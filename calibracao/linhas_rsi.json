@@ -12,5 +12,26 @@
    "fonte": "Raicher, posts de 06/09, 13/09 e 27/09/2026 (print Semanal HRknfzzaQAAP1Tk)",
    "valor_30_11_2026": 54.7
   }
- ]
+ ],
+ "niveis_3D": {
+  "fonte": "Raicher 04/12/2026 16:21 (print RSI 3D, calibracao/raicher/2026-12-04_1618_3D_rsi_print.png)",
+  "horizontais": {
+   "72.86": "Região dos Traps (sup.)",
+   "70": "Range Superior",
+   "50": "Linha 50",
+   "43.83": "Range Inferior",
+   "40.54": "Região dos Traps (inf.)",
+   "21.65": "fundos 2014-2018",
+   "17.55": "2018 LOW",
+   "13.51": "ATL out/2011"
+  },
+  "rsi_dele_04_12": 19.95,
+  "equivalente_preco_04_12": {
+   "21.65": 52335,
+   "19.95": 49524,
+   "17.55": 44629,
+   "13.51": 32460
+  },
+  "uso": "No bloco 3D/2D: dizer onde o RSI 3D está entre 21,65 / 17,55 / 13,51; só no fechamento do 3D (próximo: 05/12 21:00 BRT)."
+ }
 }
