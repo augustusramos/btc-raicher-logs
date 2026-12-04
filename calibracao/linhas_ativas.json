@@ -256,6 +256,22 @@
    "visto_em": "2026-12-03",
    "fonte": "print Diário 03/12/2026 09:10 (calibracao/dollynho/2026-12-03_0910_1D_print.png); medida por pixel, escala log; passa pelas Agulhadas 7/21/77 do Diário de out/2025 e ago/2026; ~51,3–51,8K em 03/12 (erro ~±1%)",
    "papel": "'A primeira Downtrend de Agulhadas Clássica está sendo testada!' (03/12 09:11) — suporte do fundo de 03/12 (mín 51.100)"
+  },
+  {
+   "nome": "Linha Pontilhada ~45K (343)",
+   "autor": "dollynho",
+   "tf": "343m",
+   "p1": [
+    "2026-11-26 10:30",
+    45900
+   ],
+   "p2": [
+    "2026-12-04 15:50",
+    45162
+   ],
+   "visto_em": "2026-12-04",
+   "fonte": "print 343 de 04/12/2026 14:11 (calibracao/dollynho/2026-12-04_1409_343m_print.png); medida por pixel (borda esquerda ~45,9K em 26/11 ~10:30; rótulo dele 45.162 em ~04/12 15:50); ~−85 a −90/dia; erro ~±1%",
+   "papel": "'Nosso suporte mais próximo aqui é os ~45k' (04/12 14:09), abaixo dos 50K (MA42 2M) e dos 47k"
   }
  ]
 }

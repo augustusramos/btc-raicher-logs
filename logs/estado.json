@@ -248,7 +248,8 @@
     "dollynho_03_12_1409": "343 03/12 14:09: 'E aí, BTFDeu!?' 'Fechamos ACIMA da Linha Amarela!' 'Fechamos ACIMA da Amarela Tracejada!' 'Estamos ACIMA do Suporte Histórico no RSI!' 'StochRSI cruzou desde a Mínima!' '🎯 Nosso Alvo imediato é o Suporte Inferior no RSI.' 'Sem suporte, daqui pra baixo a gente só compra más!'. Ele LONG mantido; 🎯 RSI Suporte Inferior (~43,6); sem stop (compra mais abaixo).",
     "dollynho_03_12_1952": "343 03/12 19:52: 'Oportunidade tá tendo! rsrs' 'Mais um candle deixando um pavio gigante, com mais uma oportunidade na casa dos 51k;' 'RSI confirmou ACIMA do Suporte Histórico;' 'E o StochRSI confirmou o cruzamento!' 'Queremos ver o StochRSI ACIMA do Suporte Inferior!' 'A MA7 vem se aproximando, fiquemos atentos a ela.' 'Até logo mais.' Ele LONG mantido, sem stop (compra no pavio ~51K); próxima referência: MA7 (~55,7K). Print: Verde Tracejada como resistência imediata (~54,5K).",
     "dollynho_03_12_2100": "343 03/12 21:00 (print 21:02): '👀 Fechamos ABAIXO da Amarela Tracejada;' '👀 Fechamos imediatamente ACIMA do Suporte Histórico no RSI! Queremos ver um bounce a partir daqui.' 'StochRSI está tentando a Média, queremos ver um breakout do Suporte Inferior.' 'Seguimos, pois. Qualquer possível nova tentativa de fazer um fundo será oportunidade.' 'Não se alavanquem aqui... o Mercado pode capitular para exaurir os alavancados' 'O fim do Bear está próximo.' 'Daqui pra frente, é só long!' Ele LONG mantido, sem stop (compra em nova tentativa de fundo). Print: Amarela sólida ~51,6K (BTFD), Verde Tracejada ~54,3K, Linha Branca ~57,2K; linhas de RSI 2022 13,53 / ATL 6,23–4,85.",
-    "dollynho_04_12_0826": "343 04/12 08:26 (print 08:26): 'Bom dia, senhores!' 'Marcamos uma nova mínima nos 50k!' 'Confirmamos ABAIXO da Linha Amarela;' '🚨 Confirmamos ABAIXO do Suporte Histórico no RSI;' 'Voltamos ao Zero no StochRSI;' 'Aqui o que nos resta é melhorar a Média.' 'Baja más, compramos más!' Ele LONG, sem stop, AUMENTANDO abaixo (média de preço). Nós FORA desde 02:43 (stop do Augustus < 52.000). Não postou no 02:43."
+    "dollynho_04_12_0826": "343 04/12 08:26 (print 08:26): 'Bom dia, senhores!' 'Marcamos uma nova mínima nos 50k!' 'Confirmamos ABAIXO da Linha Amarela;' '🚨 Confirmamos ABAIXO do Suporte Histórico no RSI;' 'Voltamos ao Zero no StochRSI;' 'Aqui o que nos resta é melhorar a Média.' 'Baja más, compramos más!' Ele LONG, sem stop, AUMENTANDO abaixo (média de preço). Nós FORA desde 02:43 (stop do Augustus < 52.000). Não postou no 02:43.",
+    "dollynho_04_12_1409": "343 04/12 14:09 (print 14:11): 'Mais um Fechamento ABAIXO da Linha Amarela;' '👀 Vejam a Rejeição da MA7!' 'StochRSI volta a ZERAR!' 'Devemos ver um novo teste aos 50K, antes de qualquer reação.' 'Se romper os 50K, muito provavelmente vai pelo menos buscar os 47k. Nosso suporte mais próximo aqui é os ~45k.' 'Mas ABAIXO do Suporte Histórico não vendemos, é manutenção da posição ou aumento da posição com melhora do preço Médio.' 'Seguimos.' Ele LONG, sem stop, mantém/aumenta. Nós FORA (stop do Augustus 02:43)."
   },
   "686m": {
     "postura": "03/12 21:00: 686 fechou 52.759 ABAIXO de todas (EMA7 55.789, MA7 56.703, baliza EMA21 58.158); RSI 26,06 < Média 40,95 com DIVERGÊNCIA de alta vs 08:26 (52.980/RSI 23,92); Stoch 6,78 < 15,08 CONFIRMOU ABAIXO do 20; BEARISH (sinais de fundo) | short; 🎯 MA539 CONFIRMADO ABAIXO 12/11 21:00 (sem novo alvo definido)",
@@ -423,7 +424,8 @@
     "2026-11-29_0826": "29/11 08:26 (343): entrada LONG planejada na Linha Branca (~57,4K) — coincide com o fim do nosso 🎯 cluster ~57,7K–57,4K do short",
     "343_30_11_1952": "🎯 Linha Verde Tracejada (~54,8K às 19:52, descendente -81/dia) — short de 30/11 19:52",
     "03/12 14:09": "343 long: 🎯 Suporte Inferior no RSI (~43,6) ('alvo imediato'); sem stop: 'daqui pra baixo a gente só compra más'",
-    "03/12 21:00 1D": "Diário: confirmando ABAIXO da MA2401 (52.939) → MA2744 (47.423); suporte = Linha Vermelha/Downtrend de Agulhadas (~51,9K), 'importante manter ACIMA'"
+    "03/12 21:00 1D": "Diário: confirmando ABAIXO da MA2401 (52.939) → MA2744 (47.423); suporte = Linha Vermelha/Downtrend de Agulhadas (~51,9K), 'importante manter ACIMA'",
+    "suportes_04_12_1409": "343: novo teste aos 50K antes da reação; rompendo, pelo menos 47k; suporte mais próximo ~45k (Linha Pontilhada 45.162 em 04/12)"
   },
   "viés_pos_bilau": "ENCERRADO 26/11 ~21:15 (Augustus: 'esqueça o Bilau, ele já passou, foi apenas um ponto de compra que já foi'). Sem veto de short pelo Bilau daqui pra frente. | histórico: Dollynho 14/11 21:00: daqui pra baixo só long/sem short; 343: zerar short na Linha Vermelha ou stop MA7; 686: difícil manter short",
   "trade_dollynho": {
@@ -436,7 +438,8 @@
     "alvo": "não declarado",
     "fonte": "post 03/12 08:26 'posição invertida lá na Desejada Rosquinha' / 'BTFD claríssimo'",
     "viés_03_12_2100": "'O fim do Bear está próximo.' / 'Daqui pra frente, é só long!' (343, 03/12 21:00) — sem stop; compra em nova tentativa de fundo. Não adotado como veto de short nos Logs (princípio 25/11: 1 ocorrência desde o fim do Bilau; padroes_em_observacao.md).",
-    "aumento_04_12_0826": "'Aqui o que nos resta é melhorar a Média. Baja más, compramos más!' — compra adicional na mínima 50.000 / ~51K (sem tamanho nem preço; média dele cai abaixo de 53.900 est.). Segue sem stop."
+    "aumento_04_12_0826": "'Aqui o que nos resta é melhorar a Média. Baja más, compramos más!' — compra adicional na mínima 50.000 / ~51K (sem tamanho nem preço; média dele cai abaixo de 53.900 est.). Segue sem stop.",
+    "manutencao_04_12_1409": "'ABAIXO do Suporte Histórico não vendemos, é manutenção da posição ou aumento com melhora do preço Médio'; espera novo teste dos 50K antes da reação; rompendo, ~47k, suporte ~45k (Linha Pontilhada). Segue sem stop. 53.900 est. → 50.558 = −6,2% antes das compras adicionais."
   },
   "compras_longo_prazo_dollynho": {
     "fonte": "Log 333 dele (Diário) + 686 e 343, 19/11 21:00",
