@@ -306,7 +306,14 @@
     "dollynho_30_11": "DIÁRIO 30/11 21:00: 'Mais um candle ABAIXO da MA7;' 'A Média do RSI está praticamente uma reta! rs' 'StochRSI segue ACIMA da Resistência Inferior.' (print: ACIMA do 80) '11º candle a formar a bandeira ABAIXO da MA1617, acho que já deu' (dado: 11 fechamentos seguidos abaixo, MA1617 61.827) 'Queremos ver um novo reset no StochRSI!' Print: ACIMA da EMA2401 56.918; RSI ACIMA da Média.",
     "dollynho_01_12": "DIÁRIO 01/12 21:00 (Log 345): 'Impressionante como o DIÁRIO tem se negado a fechar acima da MA7' — de novo fechou na última hora ABAIXO da MA7/EMA7; 'Seguimos ACIMA da Média no RSI;' 'StochRSI segue ACIMA da Resistência Superior, até quando, não sabemos. Mas a posição não estimula longs.' 'Enquanto estivermos ABAIXO da MA7/EMA7, a possibilidade de irmos testar o Fundo é real! E, se for, não parece que vai demorar.' Print: ABAIXO da MA7/MA1617, ACIMA da EMA2401 56.944; Mínimo 55.081; RSI ACIMA da Média; Stoch ACIMA do 80.",
     "dollynho_02_12": "DIÁRIO 02/12 21:00 (Log 346): '🚨 StochRSI cruzou bearish! CUIDADO!!' 'Mais um candle ABAIXO da MA7!' 'Mas o RSI segue ACIMA da média, é o que está sustentando o preço. Muito provavelmente, perdendo esse Suporte, vamos acelerar a queda.' 'Seguimos.' Print 21:04: ABAIXO da Agulhada 2024/Linha Laranja/MA1617/MA7, ACIMA da EMA2401 56.931; Mínimo 55.081 marcado; RSI ACIMA DA MÉDIA; Stoch CRUZOU!! no teto. Gatilho de aceleração dele: Diário fechar com RSI ABAIXO da Média.",
-    "dollynho_03_12": "Log 347 DIÁRIO 21:00 (print 21:09): 'QED, tocamos na MA2401, foi quem marcou o fundo de 2022' / 'Fechamos ABAIXO dela!' mas 'coladinho' → espera recuperação no fechamento de 04/12; 'Se confirmarmos ABAIXO, busquemos a MA2744 (47.423)' / Linha Vermelha = única Downtrend de Agulhadas Clássicas do Diário: fechou ACIMA com sombra pra baixo, 'importante nos mantermos ACIMA' / RSI ABAIXO da Média / Stoch perdeu a Resistência Superior, 'pertinho do Suporte Inferior' (vela em formação). Sem posição/veredito. Print: EMA2744 ~53,4K (não temos nos dados), ATL do RSI 9,63."
+    "dollynho_03_12": "Log 347 DIÁRIO 21:00 (print 21:09): 'QED, tocamos na MA2401, foi quem marcou o fundo de 2022' / 'Fechamos ABAIXO dela!' mas 'coladinho' → espera recuperação no fechamento de 04/12; 'Se confirmarmos ABAIXO, busquemos a MA2744 (47.423)' / Linha Vermelha = única Downtrend de Agulhadas Clássicas do Diário: fechou ACIMA com sombra pra baixo, 'importante nos mantermos ACIMA' / RSI ABAIXO da Média / Stoch perdeu a Resistência Superior, 'pertinho do Suporte Inferior' (vela em formação). Sem posição/veredito. Print: EMA2744 ~53,4K (não temos nos dados), ATL do RSI 9,63.",
+    "dollynho_04_12_2100": "Log 348 DIÁRIO (print 05/12 01:15): 'QED, tocamos na MA2744!' 'Estamos ABAIXO de TODAS as Médias do indicador do Raicher! É a primeira vez que isso acontece no Diário!!' 'RSI prestes a bater o ATL!' (linha ATL do RSI Diário 9,63) 'StochRSI ZERADO!!' (vela de 05/12 em formação) 'Principal preocupação: ABAIXO da Downtrend Vermelha (~51,9K); acredito que teremos força para voltar ACIMA da Linha Vermelha nos próximos dias.' 'Aproveitem a promoção.' Ele LONG (longo prazo).",
+    "rsi_atl_diario": {
+      "valor": 9.63,
+      "fonte": "print Diário do Dollynho 05/12 01:15 (linha 'ATL' no RSI)",
+      "obs": "RSI Diário fechou 12,67 em 04/12; 'prestes a bater o ATL'"
+    },
+    "resistencia_dollynho": "Downtrend Vermelha do Diário (= 'Linha Vermelha do Diário' em linhas_ativas.json, ~51,9K em 04/12, −100/dia): ele espera retorno ACIMA dela 'nos próximos dias' (04/12 21:00)."
   },
   "1W": {
     "postura": "sem trade",
@@ -343,7 +350,8 @@
     "obs_3011_2100": "30/11 21:00: nosso Log 344 (MENSAL abre o lote, com DOIS DIAS fechado e DIÁRIO; '686 e 343' em seguida); estimativa, corrigir se ele postar outro número/título.",
     "obs_0112_2100": "01/12 21:00: Log 345 CONFIRMADO pelo post dele = DIÁRIO (Diário abriu o lote; ele não postou o 2D aberto). Nosso 345 abriu com DOIS DIAS aberto (número igual, título diferente).",
     "obs_0212_2100": "02/12 21:00: Log 346 CONFIRMADO pelo post dele = DIÁRIO (Diário abriu o lote; não postou 3D/2D fechados). Nosso 346 abriu com TRÊS DIAS (número igual, título diferente).",
-    "obs_0312_2100": "03/12 21:00: Log 347 CONFIRMADO pelo post dele = DIÁRIO (Diário abriu o lote; não postou o 2D aberto). Nosso 347 abriu com DOIS DIAS aberto (número igual, título diferente)."
+    "obs_0312_2100": "03/12 21:00: Log 347 CONFIRMADO pelo post dele = DIÁRIO (Diário abriu o lote; não postou o 2D aberto). Nosso 347 abriu com DOIS DIAS aberto (número igual, título diferente).",
+    "obs_0412_2100": "04/12 21:00: Log 348 CONFIRMADO pelo post dele = DIÁRIO (post de madrugada, print 05/12 01:15; não postou o 2D com BBB nem '686 e 343'). Nosso 348 abriu com DOIS DIAS - BILAU (número igual, título diferente). Próximo Log = 349."
   },
   "gatilho_long_343": {
     "regra": "BALIZA RSI 23.67 (Dollynho 13/11 08:26): RSI do 343 ABAIXO de 23.67 = não tem short (zona de long/realização); ACIMA de 23.67 = não tem long. Resposta de 12/11 ~13:36: long só se RSI < 23.67 OU 343 fechar ACIMA da MA7/EMA7.",
@@ -440,7 +448,8 @@
     "fonte": "post 03/12 08:26 'posição invertida lá na Desejada Rosquinha' / 'BTFD claríssimo'",
     "viés_03_12_2100": "'O fim do Bear está próximo.' / 'Daqui pra frente, é só long!' (343, 03/12 21:00) — sem stop; compra em nova tentativa de fundo. Não adotado como veto de short nos Logs (princípio 25/11: 1 ocorrência desde o fim do Bilau; padroes_em_observacao.md).",
     "aumento_04_12_0826": "'Aqui o que nos resta é melhorar a Média. Baja más, compramos más!' — compra adicional na mínima 50.000 / ~51K (sem tamanho nem preço; média dele cai abaixo de 53.900 est.). Segue sem stop.",
-    "manutencao_04_12_1409": "'ABAIXO do Suporte Histórico não vendemos, é manutenção da posição ou aumento com melhora do preço Médio'; espera novo teste dos 50K antes da reação; rompendo, ~47k, suporte ~45k (Linha Pontilhada). Segue sem stop. 53.900 est. → 50.558 = −6,2% antes das compras adicionais."
+    "manutencao_04_12_1409": "'ABAIXO do Suporte Histórico não vendemos, é manutenção da posição ou aumento com melhora do preço Médio'; espera novo teste dos 50K antes da reação; rompendo, ~47k, suporte ~45k (Linha Pontilhada). Segue sem stop. 53.900 est. → 50.558 = −6,2% antes das compras adicionais.",
+    "promocao_04_12_2100": "Diário 04/12 21:00: 'Aproveitem a promoção.' — segue LONG/comprando (longo prazo); sem stop."
   },
   "compras_longo_prazo_dollynho": {
     "fonte": "Log 333 dele (Diário) + 686 e 343, 19/11 21:00",
