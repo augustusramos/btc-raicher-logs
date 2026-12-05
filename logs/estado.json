@@ -339,7 +339,9 @@
       "onde": "EMA539 do Semanal",
       "valor": 43199,
       "quando": "05/12/2026 10:28",
-      "obs": "fundo de ciclo 2026 marcado por ele; ciclos anteriores: 2018 MA231, 2020 EMA343, 2022 MA343. EMA539 adicionada ao config em 05/12."
+      "obs": "fundo de ciclo 2026 marcado por ele; ciclos anteriores: 2018 MA231, 2020 EMA343, 2022 MA343. EMA539 adicionada ao config em 05/12.",
+      "valor_dollynho_05_12_1248": 43122,
+      "confirmado": "print aproximado 05/12 12:48: a seta é a EMA539 (43.122 no rótulo dele, preço 42.701); nossa ~43.197 (+0,17%). Toque já aconteceu (mín 40.782)."
     }
   },
   "2D": {
