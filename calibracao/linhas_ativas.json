@@ -261,7 +261,7 @@
       "papel": "'A primeira Downtrend de Agulhadas Clássica está sendo testada!' (03/12 09:11) — suporte do fundo de 03/12 (mín 51.100)"
     },
     {
-      "nome": "Linha Pontilhada ~45K (343)",
+      "nome": "Dourada Pontilhada (343)",
       "autor": "dollynho",
       "tf": "343m",
       "p1": [
@@ -272,9 +272,13 @@
         "2026-12-04 15:50",
         45162
       ],
-      "visto_em": "2026-12-04",
-      "fonte": "print 343 de 04/12/2026 14:11 (calibracao/dollynho/2026-12-04_1409_343m_print.png); medida por pixel (borda esquerda ~45,9K em 26/11 ~10:30; rótulo dele 45.162 em ~04/12 15:50); ~−85 a −90/dia; erro ~±1%",
-      "papel": "'Nosso suporte mais próximo aqui é os ~45k' (04/12 14:09), abaixo dos 50K (MA42 2M) e dos 47k"
+      "visto_em": "2026-12-05",
+      "fonte": "print 343 de 04/12/2026 14:11 (calibracao/dollynho/2026-12-04_1409_343m_print.png); medida por pixel (borda esquerda ~45,9K em 26/11 ~10:30; rótulo dele 45.162 em ~04/12 15:50); ~−85 a −90/dia; erro ~±1% | conferida no print 343 de 05/12/2026 01:13 (~45,0–45,1K no candle; sem ajuste)",
+      "papel": "'Nosso suporte mais próximo aqui é os ~45k' (04/12 14:09), abaixo dos 50K (MA42 2M) e dos 47k | nome dele (04/12 21:00): 'Dourada Pontilhada', 'uma linha de Agulhadas Clássicas'; 'QED, Fechamos ACIMA da Dourada Pontilhada'",
+      "aliases": [
+        "Linha Pontilhada ~45K (343)",
+        "Linha Pontilhada"
+      ]
     }
   ]
 }
