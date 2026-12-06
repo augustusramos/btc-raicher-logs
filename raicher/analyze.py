@@ -44,6 +44,54 @@ def bars_since(mask: pd.Series):
     return None if len(idx) == 0 else int(len(mask) - 1 - idx[-1])
 
 
+def long_divergence(df: pd.DataFrame, lookback: int = 150, recent: int = 10,
+                    rsi_low: float = 35.0, rsi_high: float = 65.0) -> dict | None:
+    """Divergência entre o extremo recente (últimas `recent` velas) e o extremo de RSI
+    mais forte do trecho anterior (até `lookback` velas atrás).
+
+    Alta: RSI de referência < rsi_low, RSI recente ainda < rsi_low, mínima recente do
+    preço ABAIXO da mínima da referência e fundo recente do RSI ACIMA do da referência.
+    Como a referência é o RSI mais baixo do trecho anterior, nenhum fundo de RSI no meio
+    a "desfez". Baixa: espelho com máximas e RSI > rsi_high.
+    """
+    if len(df) < lookback or not {"low", "high", "rsi"} <= set(df.columns):
+        return None
+    win = df.iloc[-lookback:]
+    old, new = win.iloc[:-recent], win.iloc[-recent:]
+    r_old, r_new = old["rsi"].dropna(), new["rsi"].dropna()
+    if r_old.empty or r_new.empty:
+        return None
+
+    def _when(ix):
+        if "time" in df.columns:
+            return str(df.loc[ix, "time"])
+        return str(ix)
+
+    def _ref_price(ix, col, fn):
+        pos = df.index.get_loc(ix)
+        return float(getattr(df[col].iloc[max(0, pos - 2): pos + 3], fn)())
+
+    # alta
+    ix = r_old.idxmin()
+    ref_rsi, now_rsi = float(r_old.loc[ix]), float(r_new.min())
+    ref_px, now_px = _ref_price(ix, "low", "min"), float(new["low"].min())
+    if ref_rsi < rsi_low and now_rsi < rsi_low and now_px < ref_px and now_rsi > ref_rsi:
+        return {"tipo": "bullish",
+                "referencia": {"quando": _when(ix), "preco": _f(ref_px), "rsi": _f(ref_rsi)},
+                "atual": {"preco": _f(now_px), "rsi": _f(now_rsi)},
+                "velas_entre": int(len(df) - 1 - df.index.get_loc(ix))}
+    # baixa
+    ix = r_old.idxmax()
+    ref_rsi, now_rsi = float(r_old.loc[ix]), float(r_new.max())
+    ref_px, now_px = _ref_price(ix, "high", "max"), float(new["high"].max())
+    if ref_rsi > rsi_high and now_rsi > rsi_high and now_px > ref_px and now_rsi < ref_rsi:
+        return {"tipo": "bearish",
+                "referencia": {"quando": _when(ix), "preco": _f(ref_px), "rsi": _f(ref_rsi)},
+                "atual": {"preco": _f(now_px), "rsi": _f(now_rsi)},
+                "velas_entre": int(len(df) - 1 - df.index.get_loc(ix))}
+    return None
+
+
 def tf_state(tf: str, df: pd.DataFrame, cfg: dict) -> dict:
     last = df.iloc[-1]
     prev = df.iloc[-2]
@@ -185,6 +233,10 @@ def tf_state(tf: str, df: pd.DataFrame, cfg: dict) -> dict:
         bull = b["low"].min() < a["low"].min() and b["rsi"].min() > a["rsi"].min()
         bear = b["high"].max() > a["high"].max() and b["rsi"].max() < a["rsi"].max()
         st["rsi"]["divergence"] = "bullish" if bull else "bearish" if bear else None
+    # Divergência de longo alcance (05/12/2026): compara o fundo/topo atual do RSI com o
+    # fundo/topo de RSI mais extremo das últimas ~150 velas (Dollynho 05/12 21:00 no 686:
+    # fundo de RSI de 14/11 x fundo atual, que a janela de 30 velas não enxergava).
+    st["rsi"]["divergencia_longa"] = long_divergence(df)
 
     # StochRSI
     k, d = df["stoch_k"], df["stoch_d"]
