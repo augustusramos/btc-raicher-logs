@@ -444,3 +444,10 @@ Origem: Dollynho 05/12 21:00 no 686 ("Vejam o tamanho da Divergência no RSI!!":
 - Cada timeframe agora traz `rsi.divergencia_longa` (raicher/analyze.py, long_divergence): compara o fundo/topo das últimas 10 velas com o RSI mais extremo das ~150 velas anteriores. Alta = preço com mínima MENOR e RSI com fundo MAIOR, os dois fundos de RSI abaixo de 35 e nenhum fundo de RSI mais baixo no meio; baixa = espelho com máximas e RSI acima de 65. Traz a referência (data, preço, RSI) e o atual.
 - Antes de escrever a linha do RSI de qualquer timeframe, leia `divergence` E `divergencia_longa`. Se qualquer um vier preenchido, a linha do RSI abre com a divergência (regra de 18/11): "👀 Vejam a DIVERGÊNCIA no RSI!" ⬆️ (alta) / ⬇️ (baixa). Não repetir em todo fechamento seguido se nada mudou; volte a citar quando o RSI renovar o fundo mantendo a divergência ou quando ela for desfeita ("RSI renovou a mínima e desfez a DIVERGÊNCIA" quando o campo sumir porque o RSI furou o fundo de referência).
 - Só narração: não abre, não fecha e não muda stop/alvo/veredito.
+
+## Long de 05/12: seguir EXATAMENTE o Dollynho (Augustus, 07/12 ~08:45)
+Dollynho 07/12 08:26: "Precisamos nos manter ACIMA da Resistência Superior no Stoch e ACIMA da MA7!". Augustus: "pode seguir exatamente o que ele está fazendo". Para o long aberto em 05/12 19:52 (43.292):
+- Stop = fechamento do 343 ABAIXO da MA7 da PRÓXIMA vela (média dos últimos 6 fechamentos). Isso SUBSTITUI o aperto para a MA21 desta posição (o aperto de 02/12 não leva o stop acima da MA7 enquanto valer a condição dele). MA7 candle a candle, nunca abaixo da entrada.
+- Stoch do 343 fechando ABAIXO de 80 = condição dele quebrada: linha "🚨 Perdemos a Resistência Superior no Stoch! CUIDADO!!" ⬇️; o trade só fecha no fechamento ABAIXO da MA7 ou quando ele anunciar saída.
+- Linha de ação: "Mantemos o trade, 🎯 EMA49. ❌ Stop: fechamento ABAIXO da MA7 (valor)." (1 número). No RSI, próxima referência dele = Resistência Inferior (50).
+- Se ele declarar outro stop, alvo ou saída, seguimos o que ele disser.
