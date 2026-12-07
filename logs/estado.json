@@ -87,9 +87,9 @@
     },
     "alvos": [
       "✅ 🎯 DELE MA21 343 TOCADO 07/12 08:26 — QED; 14:09 CONFIRMOU ACIMA da MA21 (47.324)",
-      "🎯 DELE: EMA49 343 (52.422 no fechamento 14:09) — próximo alvo, vem PRIMEIRO na mensagem",
-      "👀 RSI: próxima referência dele = Resistência Inferior (50); Suporte Inferior ~43,6 logo acima (RSI 41,97)",
-      "resistência imediata: EMA21 343 48.234",
+      "🎯 DELE (14:09): rompimento da EMA21 343 (48.234) — 1º objetivo",
+      "🎯 DELE: EMA49 343 (52.422 no fechamento 14:09) — alvo principal",
+      "👀 RSI: objetivo dele (14:09) = breakout do Suporte Inferior (~43,6; RSI 41,97); depois Resistência Inferior (50)",
       "suportes: MA21 47.324, EMA7 46.773, MA7 46.675 (stop próx. vela 46.952), Azul das EMAs ~43,5K, fundo 40.782"
     ],
     "stop": "LONG desde 05/12 19:52 — SEGUINDO O DOLLYNHO (Augustus 07/12 ~08:45: 'pode seguir exatamente o que ele está fazendo'): condição dele 07/12 08:26 'Precisamos nos manter ACIMA da Resistência Superior no Stoch e ACIMA da MA7!'. Stop = fechamento do 343 ABAIXO da MA7 da próxima vela (~46.952 para o 19:52 = média dos últimos 6 fechamentos; +8,46% garantido sobre a entrada 43.292; era ~46.529 no 14:09). Stoch fechando ABAIXO de 80 (perdeu a Resistência Superior) = condição dele quebrada: 🚨 alerta na mensagem, trade fecha só se ele disser ou se o 343 fechar ABAIXO da MA7. O aperto para a MA21 (47.312) de 08:26 foi DESFEITO (vale o dele). Depois, MA7 candle a candle (nunca abaixo da entrada); se ele declarar outro stop, vale o dele.",
@@ -279,6 +279,12 @@
       "posicao": "LONG (desde 03/12), sem stop declarado; condição: ACIMA da MA7 e Stoch ACIMA de 80",
       "alvo": "EMA49 343 (~52,6K)",
       "rsi_proxima_referencia": "Resistência Inferior (50)"
+    },
+    "dollynho_07_12_1409": {
+      "post": "343: Confirmamos ACIMA da MA21; Deixamos um pavio após irmos abaixo da MA7; Seguimos na Região dos Traps; StochRSI agora com a Média, no MÁXIMO!!; Queremos ver um rompimento da EMA21 e uma visita a EMA49; No RSI, queremos ver o breakout do Suporte Inferior!; Seguimos.",
+      "posicao": "LONG (desde 03/12), sem stop declarado; condição de 08:26 (ACIMA da MA7 e Stoch ACIMA de 80) não repetida, segue valendo",
+      "alvo": "rompimento da EMA21 343 (48.234) → EMA49 343 (52.422)",
+      "rsi_proxima_referencia": "breakout do Suporte Inferior (~43,6)"
     }
   },
   "686m": {
