@@ -383,6 +383,13 @@
       "valor": 41236,
       "quando": "06/12/2026 21:00",
       "obs": "Raicher 06/12: o Semanal 'acabou encontrando a MA462' (mínima 40.782, fechamento 46.406). MA462 adicionada ao config em 06/12 ~22:00. A EMA539 (43.211, Dollynho 05/12) também foi furada e o preço fechou acima das duas."
+    },
+    "dollynho_06_12_2100": "SEMANAL 06/12 21:00 (print 21:41): 'Perdemos a EMA343; Perdemos a MA343; Tocamos na EMA539; RSI bastante sobrevendido, próximo ao nível do fundo de 2022; StochRSI zerado junto com a Média'. Objetivo: recuperar a MA343 (53.104). 'Estamos em níveis históricos de sobrevenda, nessa região, portanto, se compra!' — pode tentar novo fundo, ele não tenta acertar o fundo. Print: 35.905 (MA539 1W) e 34.249 (EMA686 1W) abaixo; RSI 2018 29,04 / 2015 27,54 / 2022 25,72 / ATL 21,32.",
+    "objetivo_dollynho": {
+      "onde": "MA343 1W",
+      "valor": 53104,
+      "quando": "06/12/2026 21:00",
+      "frase": "Daqui queremos ver uma recuperação da MA343"
     }
   },
   "2D": {
@@ -414,7 +421,8 @@
     "obs_0312_2100": "03/12 21:00: Log 347 CONFIRMADO pelo post dele = DIÁRIO (Diário abriu o lote; não postou o 2D aberto). Nosso 347 abriu com DOIS DIAS aberto (número igual, título diferente).",
     "obs_0412_2100": "04/12 21:00: Log 348 CONFIRMADO pelo post dele = DIÁRIO (post de madrugada, print 05/12 01:15; não postou o 2D com BBB nem '686 e 343'). Nosso 348 abriu com DOIS DIAS - BILAU (número igual, título diferente). Próximo Log = 349.",
     "obs_0512_2100": "05/12 21:00: Log 349 CONFIRMADO pelo post dele (DIÁRIO abriu o lote; ele não postou o 3D fechado nem o 2D aberto). Nosso lote: TRÊS DIAS + DOIS DIAS + DIÁRIO; '686 e 343' em seguida.",
-    "obs_0612_2100": "06/12 21:00: nosso Log 350 (SEMANAL abre o lote, com DOIS DIAS fechado e DIÁRIO; '686 e 343' em seguida); estimativa, corrigir se ele postar outro número/título."
+    "obs_0612_2100": "06/12 21:00: nosso Log 350 (SEMANAL abre o lote, com DOIS DIAS fechado e DIÁRIO; '686 e 343' em seguida); estimativa, corrigir se ele postar outro número/título.",
+    "obs_0612_2100_dollynho": "06/12 21:00: post SEMANAL dele recebido (print sem o número do Log visível); nosso 350 mantido até confirmar."
   },
   "gatilho_long_343": {
     "regra": "BALIZA RSI 23.67 (Dollynho 13/11 08:26): RSI do 343 ABAIXO de 23.67 = não tem short (zona de long/realização); ACIMA de 23.67 = não tem long. Resposta de 12/11 ~13:36: long só se RSI < 23.67 OU 343 fechar ACIMA da MA7/EMA7.",
@@ -527,7 +535,8 @@
     "nosso_tratamento": "linha à parte no Log (não muda a ⚖️ do trade 343/686, que segue FORA)",
     "previsao_dele": "intracandle 'tenebroso' nas 24h seguintes; 'candle belíssimo' no 2D que fecha 20/11 21:00",
     "atualizado": "2026-11-24 21:17",
-    "obs_2611": "26/11 21:00 (Log 340, 2D): 'considero uma boa entrada qualquer ponto abaixo da MA7 [2D, ~61,7K] a partir de então; para longo prazo uma oportunidade e tanto'; nova visita à região de entrada (BBB) 'cada vez mais improvável'."
+    "obs_2611": "26/11 21:00 (Log 340, 2D): 'considero uma boa entrada qualquer ponto abaixo da MA7 [2D, ~61,7K] a partir de então; para longo prazo uma oportunidade e tanto'; nova visita à região de entrada (BBB) 'cada vez mais improvável'.",
+    "semanal_06_12_2100": "06/12 21:00 (Semanal): 'nessa região, portanto, se compra!' (níveis históricos de sobrevenda; preço ~46,4K; sem tamanho/stop)."
   },
   "trade_dollynho_anterior": {
     "lado": "short",
