@@ -273,7 +273,13 @@
     },
     "dollynho_06_12_0826": "343 06/12 08:26 (print 08:27): '🥰 Finalmente, candles verdes!! rs' 'Fechamos ACIMA da EMA7;' 'Estamos CONFIRMADOS acima da MA7;' 'Confirmamos ACIMA da Linha Azul das EMAs;' 'RSI ACIMA do Suporte Histórico!!' 'StochRSI testando a Resistência Superior!!' (vela em formação; fechamento K 49,3) '🎯 Alvo próximo no Suporte Inferior do RSI;' 'Hoje, domingo, lembrem-se!! Teremos fechamento SEMANAL.' 'Queremos ver, até o fim do dia, o Biticoin acima dos 53k. 🤑' 'Feliz e Santo Domingo, senhores!' Ele LONG (sem stop). Nós LONG (stop < MA7 ~43.718).",
     "dollynho_06_12_1409": "343 06/12 14:09 (print 14:15): 'Confirmamos ACIMA da EMA7;' '🚨 Estamos ACIMA da Resistência Superior no StochRSI;' '🎯 Alvo imediato na MA21;' '🎯 Mas queremos a EMA49;' '👀 De olho no Suporte Inferior no RSI, logo acima. Deve oferecer alguma Resistência.' 'Seguimos.' Ele LONG (sem stop). Nós LONG (stop < MA7 próx. vela 44.205).",
-    "dollynho_06_12_2100": "343 06/12 21:00 (print 21:37): 'Estamos nos consolidando ACIMA da MA7/EMA7; 👀 De olho na MA21 logo acima; StochRSI em ponto crítico! Queremos nos manter ACIMA da Resistência Superior! Mantemos os Alvos: 🎯 MA21; 🎯 EMA49; 🎯 Atento ao Suporte Inferior no RSI!' Print: 🎯 MA21 ~48,0K, 🎯 EMA49 ~52,7K. Sem stop."
+    "dollynho_06_12_2100": "343 06/12 21:00 (print 21:37): 'Estamos nos consolidando ACIMA da MA7/EMA7; 👀 De olho na MA21 logo acima; StochRSI em ponto crítico! Queremos nos manter ACIMA da Resistência Superior! Mantemos os Alvos: 🎯 MA21; 🎯 EMA49; 🎯 Atento ao Suporte Inferior no RSI!' Print: 🎯 MA21 ~48,0K, 🎯 EMA49 ~52,7K. Sem stop.",
+    "dollynho_07_12_0826": {
+      "post": "343: QED tocamos na EMA21; QED tocamos no Suporte Inferior no RSI; Fechamos ACIMA da MA21; Região dos Traps; Stoch nas Máximas; MA7 prestes a cruzar bullish a MA21; precisamos nos manter ACIMA da Resistência Superior no Stoch e ACIMA da MA7; 🎯 queremos a EMA49; no RSI atentos à Resistência Inferior; Seguimos.",
+      "posicao": "LONG (desde 03/12), sem stop declarado; condição: ACIMA da MA7 e Stoch ACIMA de 80",
+      "alvo": "EMA49 343 (~52,6K)",
+      "rsi_proxima_referencia": "Resistência Inferior (50)"
+    }
   },
   "686m": {
     "postura": "BEARISH pela baliza, fora (06/12 21:00: 46.406; RECUPEROU MA7/EMA7 (MA7 44.669 CONFIRMOU ACIMA, EMA7 46.090 ROMPEU ACIMA); ABAIXO da baliza EMA21 50.792; RSI 30,36 CONFIRMOU ACIMA da Média 24,54, rompeu 30; Stoch K 41,88 > D 25,21 CONFIRMOU ACIMA do 20; divergencia_longa bullish segue) | BEARISH, fora (05/12 21:00: 43.025, ABAIXO de todas; baliza EMA21 52.461; RSI 13,87 < Média 28,66; Stoch 0/0 zerado = perto do fundo) | 05/12 08:26: 686 fechou 43.838 (−3,47%) ABAIXO de todas (EMA7 48.999, MA7 49.416, baliza EMA21 54.416); RSI 14,57 < Média 33,74, sem divergência; Stoch K 0,00 < D 0,77 ZERADO; BEARISH (Stoch zerado, perto do fundo) | 04/12 21:00: 686 fechou 45.414 (−1,43%) ABAIXO de todas (EMA7 50.720, MA7 51.562, baliza EMA21 55.474); RSI 15,99 < Média 35,61, sem divergência; Stoch K 0,00 < D 3,03 ZERADO; BEARISH (Stoch zerado, perto do fundo) | 03/12 21:00: 686 fechou 52.759 ABAIXO de todas (EMA7 55.789, MA7 56.703, baliza EMA21 58.158); RSI 26,06 < Média 40,95 com DIVERGÊNCIA de alta vs 08:26 (52.980/RSI 23,92); Stoch 6,78 < 15,08 CONFIRMOU ABAIXO do 20; BEARISH (sinais de fundo) | short; 🎯 MA539 CONFIRMADO ABAIXO 12/11 21:00 (sem novo alvo definido)",
@@ -510,7 +516,8 @@
     "suporte_2W_04_12_1627": "04/12 16:27 2W (intracandle): 'RSI em ATL' (linha 33,59 = fundo RSI 2W fev/2026) + 'Toque na EMA231!' (EMA231 2W 48.740; mín 48.803 = confluência com EMA1617 2D 48.810). Próximos no 2W: MA200 2W 46.555, MA231 2W 41.176. Vela 2W fecha 06/12 21:00.",
     "06/12 08:26": "343: '🎯 Alvo próximo no Suporte Inferior do RSI' (~43,6 ≈ 48,7K no próximo fechamento) — 2ª vez (03/12 14:09); nosso 🎯 EMA21 343 49.154 a ~1%. Projeção 'BTC acima dos 53k até o fim do dia' (3ª vez).",
     "06/12 14:09": "343 long: 🎯 imediato MA21 (~49,3K, próx. vela 49.362) e 🎯 'queremos' EMA49 (~53,6K); Suporte Inferior do RSI (~43,6 ≈ 48,5K) rebaixado de alvo (08:26) para 'deve oferecer alguma Resistência'. EMA49 ≈ projeção 53K (4ª vez).",
-    "343_06_12_2100": "Mantidos: 🎯 MA21 (~48,0K no print; nossa próx. vela 48.064), 🎯 EMA49 (~52,7K; nossa 53.048), 🎯 Suporte Inferior no RSI."
+    "343_06_12_2100": "Mantidos: 🎯 MA21 (~48,0K no print; nossa próx. vela 48.064), 🎯 EMA49 (~52,7K; nossa 53.048), 🎯 Suporte Inferior no RSI.",
+    "343_07_12_0826": "✅ EMA21 tocada (QED) e Suporte Inferior do RSI tocado (QED); 🎯 EMA49 343; RSI: atenção à Resistência Inferior (50)"
   },
   "viés_pos_bilau": "ENCERRADO 26/11 ~21:15 (Augustus: 'esqueça o Bilau, ele já passou, foi apenas um ponto de compra que já foi'). Sem veto de short pelo Bilau daqui pra frente. | histórico: Dollynho 14/11 21:00: daqui pra baixo só long/sem short; 343: zerar short na Linha Vermelha ou stop MA7; 686: difícil manter short",
   "trade_dollynho": {
