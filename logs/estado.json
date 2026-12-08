@@ -318,7 +318,8 @@
       "posicao": "LONG (desde 03/12), sem stop no texto; último suporte declarado = MA21 (igual ao nosso: fechamento < MA21 da próxima vela 45.918)",
       "objetivo": "breakout da EMA21 343 (47.846) e da 'Resistência Superior no RSI' (70 no print dele; RSI 44,62 — a conferir se quis dizer 50)",
       "stoch": "'resiliente ACIMA da Resistência Superior' (condição, 6ª vez); K 93,43",
-      "print": "🎯 na linha laranja ~55,5K pela 2ª vez seguida (provável MA77 343 55.400); 'ACIMA DA DOURADA'; 👉 no bounce do RSI na Média"
+      "print": "🎯 na linha laranja ~55,5K pela 2ª vez seguida (provável MA77 343 55.400); 'ACIMA DA DOURADA'; 👉 no bounce do RSI na Média",
+      "resposta_2008": "Ao Augustus (por que seguir no trade após a 6ª rejeição da EMA21): 'Tecnicamente, pq ele não perdeu o suporte, que é a MA21. E pq o StochRSI ainda está em região bullish. É comum ele acumular numa região antes de romper. Para cima ou para baixo.' = critérios do long confirmados: stop MA21 + Stoch > 80."
     }
   },
   "686m": {
