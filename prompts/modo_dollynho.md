@@ -451,3 +451,11 @@ Dollynho 07/12 08:26: "Precisamos nos manter ACIMA da Resistência Superior no S
 - Stoch do 343 fechando ABAIXO de 80 = condição dele quebrada: linha "🚨 Perdemos a Resistência Superior no Stoch! CUIDADO!!" ⬇️; o trade só fecha no fechamento ABAIXO da MA7 ou quando ele anunciar saída.
 - Linha de ação: "Mantemos o trade, 🎯 EMA49. ❌ Stop: fechamento ABAIXO da MA7 (valor)." (1 número). No RSI, próxima referência dele = Resistência Inferior (50).
 - Se ele declarar outro stop, alvo ou saída, seguimos o que ele disser.
+
+## Long de 05/12: stop na MA21 (Augustus, 07/12 ~21:15: "siga ele") — substitui o stop na MA7 da seção acima
+Dollynho 07/12 21:00 (343): "Suporte na MA21." e "Queremos nos manter ACIMA da Resistência Superior" (não repetiu "ACIMA da MA7"). Para o long aberto em 05/12 19:52 (43.292):
+- Stop = fechamento do 343 ABAIXO da MA21 da PRÓXIMA vela (média dos últimos 20 fechamentos; ~46.438 para o 02:43 de 08/12). Fechar ABAIXO da MA7 NÃO fecha o trade: linha "🚨 Perdemos a MA7! Nosso suporte é a MA21 (valor)." ⬇️.
+- Stoch fechando ABAIXO de 80 segue como alerta ("🚨 Perdemos a Resistência Superior no Stoch! CUIDADO!!"), não fecha o trade.
+- Linha de ação: "Mantemos o trade, 🎯 EMA49. ❌ Stop: fechamento ABAIXO da MA21 (valor)." (1 número). Aperto candle a candle só se ele indicar outro nível.
+- Para quem está fora, a entrada dele é "breakout do Suporte Inferior no RSI e da EMA21" (registrar; não muda nosso trade).
+- Se ele declarar outro stop, alvo ou saída, seguimos o que ele disser.

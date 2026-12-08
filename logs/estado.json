@@ -92,8 +92,9 @@
       "👀 RSI: breakout do Suporte Inferior (~43,6) ANULADO 21:00 (41,74, Região dos Traps); depois Resistência Inferior (50)",
       "suportes: MA7 47.176 (stop próx. vela 47.423), EMA7 47.138, MA21 46.739 (próx. vela 46.438), Azul das EMAs ~43,5K, fundo 40.782"
     ],
-    "stop": "LONG desde 05/12 19:52 — SEGUINDO O DOLLYNHO (Augustus 07/12 ~08:45): condição dele 07/12 08:26 'ACIMA da Resistência Superior no Stoch e ACIMA da MA7'. Stop = fechamento do 343 ABAIXO da MA7 da próxima vela (~47.423 para o 02:43 de 08/12 = média dos últimos 6 fechamentos; +9,54% garantido sobre a entrada 43.292; era ~47.138 no 21:00 de 07/12). Preço 47.408 já está abaixo do nível: com o preço parado, o próximo fechamento stopa. Stoch fechando ABAIXO de 80 = condição dele quebrada (🚨); trade só fecha no fechamento ABAIXO da MA7 ou quando ele anunciar saída.",
+    "stop": "LONG desde 05/12 19:52 — SEGUINDO O DOLLYNHO. 07/12 21:00 ele escreveu 'Suporte na MA21' (sem repetir 'ACIMA da MA7'); Augustus 07/12 ~21:15: 'siga ele'. Stop = fechamento do 343 ABAIXO da MA21 da próxima vela (~46.438 para o 02:43 de 08/12 = média dos últimos 20 fechamentos; +7,27% garantido sobre a entrada 43.292; era a MA7 da próxima vela 47.423). Fechar ABAIXO da MA7 (47.423) NÃO fecha o trade: só alerta. Stoch fechando ABAIXO de 80 = condição dele quebrada (🚨), não fecha sozinho. Se ele declarar outro stop/saída, seguimos ele.",
     "historico_stop": [
+      "07/12 ~21:15: MA7 próx. vela 47.423 → MA21 próx. vela 46.438 ('Suporte na MA21' do Dollynho; Augustus 'siga ele')",
       "MA7/EMA7 (09/11 08:26)",
       "EMA21 (09/11 14:09, após o pavio tocar a MA21)",
       "MA21/EMA21 (09/11 19:52, post dele: fechou ACIMA da MA7/EMA7, stop segue MA21/EMA21)",
@@ -290,7 +291,7 @@
       "post": "343: Até aqui a EMA21 não deixou passar ninguém!; mas confirmamos o cruzamento da MA7 com a MA21; seguimos ACIMA da MA7; Região dos Traps no RSI; 🚨 StochRSI cruzou, queremos nos manter ACIMA da Resistência Superior; se você está fora, aguarde o breakout do Suporte Inferior e da EMA21; Suporte na MA21; Seguimos.",
       "posicao": "LONG (desde 03/12), sem stop numérico; 'Suporte na MA21' (46.739; 46.438 na próxima vela); condição do Stoch ACIMA de 80 repetida; 'ACIMA da MA7' não repetida",
       "entrada_para_quem_esta_fora": "breakout do Suporte Inferior no RSI (~43,6) + EMA21 343 (48.129)",
-      "pendente": "Augustus decidir se o stop segue na MA7 da próxima vela (47.423) ou passa para a MA21 (46.438)"
+      "pendente": "RESOLVIDO 07/12 ~21:15 (Augustus 'siga ele'): stop passa para a MA21 da próxima vela (46.438)"
     }
   },
   "686m": {
