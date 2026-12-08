@@ -285,6 +285,12 @@
       "posicao": "LONG (desde 03/12), sem stop declarado; condição de 08:26 (ACIMA da MA7 e Stoch ACIMA de 80) não repetida, segue valendo",
       "alvo": "rompimento da EMA21 343 (48.234) → EMA49 343 (52.422)",
       "rsi_proxima_referencia": "breakout do Suporte Inferior (~43,6)"
+    },
+    "dollynho_07_12_2100": {
+      "post": "343: Até aqui a EMA21 não deixou passar ninguém!; mas confirmamos o cruzamento da MA7 com a MA21; seguimos ACIMA da MA7; Região dos Traps no RSI; 🚨 StochRSI cruzou, queremos nos manter ACIMA da Resistência Superior; se você está fora, aguarde o breakout do Suporte Inferior e da EMA21; Suporte na MA21; Seguimos.",
+      "posicao": "LONG (desde 03/12), sem stop numérico; 'Suporte na MA21' (46.739; 46.438 na próxima vela); condição do Stoch ACIMA de 80 repetida; 'ACIMA da MA7' não repetida",
+      "entrada_para_quem_esta_fora": "breakout do Suporte Inferior no RSI (~43,6) + EMA21 343 (48.129)",
+      "pendente": "Augustus decidir se o stop segue na MA7 da próxima vela (47.423) ou passa para a MA21 (46.438)"
     }
   },
   "686m": {
@@ -320,7 +326,11 @@
       "leitura": "Stoch ZERADO com a Média ('não costumamos demorar aqui'); MA7 logo ACIMA; DIVERGÊNCIA no RSI (fundo de RSI 14/11 11,13 a 63.310 x agora 13,87 a 43.025)",
       "posicao": "LONG (desde 03/12)"
     },
-    "dollynho_06_12_2100": "686 06/12 21:00 (print 21:38): 'Fechamos ACIMA da MA7/EMA7; Estamos no candle de confirmação! Fechamos ACIMA da Média no RSI; Stoch testando a Resistência Inferior.' Print: DIVERGÊNCIA (preço x RSI), ACIMA DA MA7, RSI ACIMA DA MÉDIA. Confirmação = fechamento 08:26 de 07/12 ACIMA da MA7/EMA7 (nossa MA7 próx. vela 44.545; EMA7 46.090)."
+    "dollynho_06_12_2100": "686 06/12 21:00 (print 21:38): 'Fechamos ACIMA da MA7/EMA7; Estamos no candle de confirmação! Fechamos ACIMA da Média no RSI; Stoch testando a Resistência Inferior.' Print: DIVERGÊNCIA (preço x RSI), ACIMA DA MA7, RSI ACIMA DA MÉDIA. Confirmação = fechamento 08:26 de 07/12 ACIMA da MA7/EMA7 (nossa MA7 próx. vela 44.545; EMA7 46.090).",
+    "dollynho_07_12_2100": {
+      "post": "686: Seguimos ACIMA da MA7/EMA7; RSI segue ACIMA da Média; StochRSI fechou ACIMA da Resistência Superior!; de olho na MA7 logo acima e no Suporte Inferior no RSI; Seguimos.",
+      "obs": "não citou a EMA21 (nossa baliza)"
+    }
   },
   "1D": {
     "postura": "BEARISH, fora (07/12: 46.385→47.408 +2,16%, máx 48.730 passou da MA2744 47.473 e fechou ABAIXO (rejeição, 2º dia); ABAIXO da EMA7 49.732/MA7 50.500; RSI 25,66 ROMPEU ACIMA da Média 24,02 e do 23,67 (confirma/anula 08/12); Stoch K 48,33 > D 23,86 CONFIRMOU ACIMA do 20) | BEARISH, fora (06/12: 43.025→46.406 +7,86%, máx 47.278 rejeitada a 0,38% da MA2744 47.458; ABAIXO da EMA7 50.507/MA7 52.233; RSI 22,66 < Média 24,11 (indo testar), < 23,67; Stoch K 21,31 > D 17,60 cruzou bullish, voltou ACIMA do 20) | BEARISH, fora (05/12: 43.025 −5,26%, mín 40.782; CONFIRMOU ABAIXO da MA2744 47.445; ABAIXO da MA7/EMA7 54.167/51.874; RSI 11,47 < Média 24,41 nova mínima sem divergência; Stoch K 1,94 < D 31,12 perdeu o 20; perto do fundo) | 04/12: 52.760→45.414 (−13,92%), máx 53.530, mín 41.666; CONFIRMOU ABAIXO da EMA2401 56.936/MA2401 52.954; PERDEU a MA2744 47.432 (confirma/anula 05/12) = QED do Dollynho 03/12 ('confirmando ABAIXO, MA2744'); RSI 12,67 CONFIRMOU ABAIXO da Média 25,20, divergência vs 20/11 DESFEITA; Stoch 29,55 < 60,79 confirmou ABAIXO do 80 e PERDEU o 50; fora; resistência MA2744 47,4K, parâmetro MA7/EMA7 56.494/54.824 | 03/12: 58.865→52.759 (−10,37%), máx 59.564 = rejeição da MA7/EMA7 (58.560/57.960), mín 50.713 furou a Downtrend de Agulhadas (~51,8K) e voltou; PERDEU EMA2401 56.946 e MA2401 52.939 (confirma/anula 04/12); RSI 18,09 PERDEU a Média 25,53 e o 23,67, DIVERGÊNCIA de alta vs 20/11 (58.814/RSI 17,42); Stoch 61,88 < 83,17 PERDEU o 80; fora; suporte Downtrend ~51,8K, depois MA2744 47.419 | 25/11: martelo 59.743→60.382 (+1,07%), mín 57.209 (furou Linha Vinho/Linha Branca e voltou), máx 60.481 = rejeição na MA7 (60.473; fechou 0,15% ABAIXO); RSI 27,47 > Média 23,93 (Média segurou); Stoch 58,9 > 49,1 rompendo o 50. | tendência de baixa: 24/11 rejeição na MA7/EMA7 (60.844/61.465; máx 61.590), fechou 59.743 (−2,39%); mín 59.197 = toque na Linha Laranja (~59,2K); MA7 x MA1617 CONFIRMOU ABAIXO (bearish); RSI 24,81 ACIMA da Média 24,48 (por um fio) e do 23,67; Stoch 46,9 > 37,3 subindo, ACIMA de 20",
@@ -363,7 +373,12 @@
       "posicao": "LONG (desde 03/12, sem stop)",
       "linhas": "ABAIXO da MA7, da Downtrend Vermelha (~51,8K) e da MA2744 (~47,4K)"
     },
-    "dollynho_06_12_2100": "DIÁRIO 06/12 21:00 (print 21:39): 'Mais um candle ABAIXO da MA2744; Isso nunca ocorreu antes na história do bitcoin!' / 'Seguimos ABAIXO da Média no RSI;' / '👀 Mas o StochRSI está nos dando a dica!' / 'Seguimos!'. Print: ABAIXO da MA2744, da MA7 e da Downtrend Vermelha; Stoch ACIMA DO SUPORTE INFERIOR."
+    "dollynho_06_12_2100": "DIÁRIO 06/12 21:00 (print 21:39): 'Mais um candle ABAIXO da MA2744; Isso nunca ocorreu antes na história do bitcoin!' / 'Seguimos ABAIXO da Média no RSI;' / '👀 Mas o StochRSI está nos dando a dica!' / 'Seguimos!'. Print: ABAIXO da MA2744, da MA7 e da Downtrend Vermelha; Stoch ACIMA DO SUPORTE INFERIOR.",
+    "dollynho_07_12_2100": {
+      "post": "Log 351. DIÁRIO: Fechamos ACIMA da MA2744, nos últimos 30 segundos 😅; mas ganhamos a Média no RSI; confirmamos o Stoch acima do Suporte Inferior; a MA7 já chegou e está logo acima; queremos evitar o cruzamento da MA7 com a MA2744, seria bom o candle de 08/12 fechar acima da MA7; Seguimos.",
+      "divergencia_dado": "MA2744: nossa 47.473 (fechamento 47.408 abaixo) x dele abaixo de ~47.425 (fechamento acima) — conferir histórico 1D",
+      "objetivo": "08/12 fechar ACIMA da MA7 1D (~48,8K com preço parado)"
+    }
   },
   "1W": {
     "postura": "BEARISH (06/12 21:00 Semanal 30/11–06/12: 59.927→46.406 −22,58%, mín 40.782 tocou EMA539 1W 43.211 e voltou; PERDEU MA343 1W 52.998 e EMA343 1W 56.861 (confirma/anula 13/12); MA7 x MA200 1W perdendo (gap −2,8%); RSI 26,33 perdeu 30, < Média 50,22; Stoch 0/4,1 zerado; suporte EMA539 → MA539 1W 35.862) | sem trade",
@@ -421,7 +436,7 @@
   },
   "numeracao": {
     "ultimo_log_dollynho_conhecido": 351,
-    "obs": "07/12 21:00: nosso Log 351 (DOIS DIAS com candle aberto abre o lote, com DIÁRIO; '686 e 343' em seguida); estimativa, corrigir se ele postar outro número. | 04/12 21:00: nosso Log 348 (DOIS DIAS - BILAU abre o lote, com DIÁRIO; '686 e 343' em seguida); estimativa, corrigir se ele postar outro número. | 23/11 21:00: Log 337 CONFIRMADO pelo post dele (DIÁRIO abriu o lote; ele não postou o 3D). | 23/11 21:00: nosso Log 337 (TRÊS DIAS abre o lote, com DIÁRIO; '686 e 343' em seguida); estimativa, corrigir se ele postar outro número. | 22/11 21:00: Log 336 CONFIRMADO pelo post dele (SEMANAL abriu o lote). | 22/11 21:00: nosso Log 336 (Semanal abre o lote, com 2D e Diário; '686 e 343' em seguida); estimativa, corrigir se ele postar outro número. | 21/11 21:00: Log 335 CONFIRMADO pelo post dele (Diário abriu o lote; '686 e 343' em seguida). | 20/11 21:00: Log 334 CONFIRMADO pelo post dele = TRÊS DIAS (3D abriu o lote; 2D e 3D fecharam juntos). | 20/11 21:00: nosso Log 334 (2D abre o lote; estimativa, corrigir se ele postar outro número). | 19/11 21:00: Log 333 CONFIRMADO pelo post dele ('Log 333 (Cabalístico!)'). 19/11 21:00: nosso Log 333 (Diário abre o lote; sem 2D). Post dele 18/11: Log 332. Ele NAO numera todo dia; sempre usar o número dele quando conhecido. Post dele 18/11: Log 332 = lote 18/11 (2D abre). Ele NAO numera todo dia (entre 14/11 e 17/11 houve um lote sem número). Sempre usar o número dele quando conhecido; próximo provável = 333 no próximo lote com Log.",
+    "obs": "07/12 21:00: Log 351 CONFIRMADO pelo post dele (DIÁRIO abriu o lote; ele não postou o 2D aberto; 686 e 343 em posts separados). | 07/12 21:00: nosso Log 351 (DOIS DIAS com candle aberto abre o lote, com DIÁRIO; '686 e 343' em seguida); estimativa, corrigir se ele postar outro número. | 04/12 21:00: nosso Log 348 (DOIS DIAS - BILAU abre o lote, com DIÁRIO; '686 e 343' em seguida); estimativa, corrigir se ele postar outro número. | 23/11 21:00: Log 337 CONFIRMADO pelo post dele (DIÁRIO abriu o lote; ele não postou o 3D). | 23/11 21:00: nosso Log 337 (TRÊS DIAS abre o lote, com DIÁRIO; '686 e 343' em seguida); estimativa, corrigir se ele postar outro número. | 22/11 21:00: Log 336 CONFIRMADO pelo post dele (SEMANAL abriu o lote). | 22/11 21:00: nosso Log 336 (Semanal abre o lote, com 2D e Diário; '686 e 343' em seguida); estimativa, corrigir se ele postar outro número. | 21/11 21:00: Log 335 CONFIRMADO pelo post dele (Diário abriu o lote; '686 e 343' em seguida). | 20/11 21:00: Log 334 CONFIRMADO pelo post dele = TRÊS DIAS (3D abriu o lote; 2D e 3D fecharam juntos). | 20/11 21:00: nosso Log 334 (2D abre o lote; estimativa, corrigir se ele postar outro número). | 19/11 21:00: Log 333 CONFIRMADO pelo post dele ('Log 333 (Cabalístico!)'). 19/11 21:00: nosso Log 333 (Diário abre o lote; sem 2D). Post dele 18/11: Log 332. Ele NAO numera todo dia; sempre usar o número dele quando conhecido. Post dele 18/11: Log 332 = lote 18/11 (2D abre). Ele NAO numera todo dia (entre 14/11 e 17/11 houve um lote sem número). Sempre usar o número dele quando conhecido; próximo provável = 333 no próximo lote com Log.",
     "obs_2411": "Log 338 = DOIS DIAS de 24/11 21:00 (confirmado no post dele; nossa estimativa igual)",
     "obs_2511": "Log 339 CONFIRMADO pelo post dele = DOIS DIAS intracandle (2D aberto, fecha 26/11); nosso 339 saiu como DIÁRIO (número igual, título diferente)",
     "obs_2611": "26/11 21:00: Log 340 CONFIRMADO pelo post dele = DOIS DIAS (2D abriu o lote; nós abrimos com TRÊS DIAS).",
