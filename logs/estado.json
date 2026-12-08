@@ -88,6 +88,7 @@
     "alvos": [
       "✅ 🎯 DELE MA21 343 TOCADO 07/12 08:26 — QED; MA7 x MA21 bullish CONFIRMADO 07/12 21:00",
       "🎯 DELE (14:09 07/12): rompimento da EMA21 343 (47.846 em 08/12 19:52; rejeitada 6x, máx 47.840)",
+      "🎯 DELE (08/12 19:52): 'Queremos ver um breakout da EMA21 e da Resistência Superior no RSI' (EMA21 47.846; Resistência Superior do RSI = 70 no print — a conferir); print com 🎯 ~55,5K (MA77?) pela 2ª vez",
       "🎯 DELE (08/12 08:26): EMA49/MA49 343 (51.323/52.691 em 19:52) — alvo principal",
       "🎯 DELE condicional (08/12 08:26): ganhando a Resistência Superior → EMA77/MA77 343 (54.146/55.400); print 14:09 com 🎯 ~55,5K",
       "👀 RSI 44,62: de volta ACIMA do Suporte Inferior (confirma/anula 21:00); Média 37,76",
@@ -311,6 +312,13 @@
       "stoch": "condição 'manter ACIMA da Resistência Superior' repetida (5ª vez); K 91,25 > 80",
       "print": "🎯 na linha laranja ~55,5K (provável MA77 343 55.579; às 08:26 era EMA49 ~51,5K) — a conferir; 'ACIMA DA DOURADA'",
       "para_quem_esta_fora": "'a entrada aqui é mais arriscada. Cuidado!'"
+    },
+    "dollynho_08_12_1952": {
+      "post": "343: EMA21 mais uma vez atuando como Resistência perfeita; Mas recuperamos a MA7/EMA7; Vejam o bounce na Média do RSI. Fechamos de volta ACIMA do Suporte Inferior!!; StochRSI resiliente ACIMA da Resistência Superior; Queremos ver um breakout da EMA21 e da Resistência Superior no RSI; Seguimos.",
+      "posicao": "LONG (desde 03/12), sem stop no texto; último suporte declarado = MA21 (igual ao nosso: fechamento < MA21 da próxima vela 45.918)",
+      "objetivo": "breakout da EMA21 343 (47.846) e da 'Resistência Superior no RSI' (70 no print dele; RSI 44,62 — a conferir se quis dizer 50)",
+      "stoch": "'resiliente ACIMA da Resistência Superior' (condição, 6ª vez); K 93,43",
+      "print": "🎯 na linha laranja ~55,5K pela 2ª vez seguida (provável MA77 343 55.400); 'ACIMA DA DOURADA'; 👉 no bounce do RSI na Média"
     }
   },
   "686m": {
