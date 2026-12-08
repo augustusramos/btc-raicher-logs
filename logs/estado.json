@@ -87,10 +87,11 @@
     },
     "alvos": [
       "✅ 🎯 DELE MA21 343 TOCADO 07/12 08:26 — QED; MA7 x MA21 bullish CONFIRMADO 07/12 21:00",
-      "🎯 DELE (14:09): rompimento da EMA21 343 (48.040 em 08/12 08:26; rejeitada 4x) — 1º objetivo",
-      "🎯 DELE: EMA49 343 (51.699 no fechamento 08:26) — alvo principal",
-      "👀 RSI: rompeu o Suporte Inferior (44,68, a confirmar 14:09); Resistência Inferior (50) acima",
-      "suportes: MA7 47.620 (próx. vela 47.627), EMA7 47.359, MA21 46.302 (stop próx. vela 46.060), Azul das EMAs ~43,5K, fundo 40.782"
+      "🎯 DELE (14:09 07/12): rompimento da EMA21 343 (48.040 em 08/12 08:26; rejeitada 4x, 'não deu chance')",
+      "🎯 DELE (08/12 08:26): EMA49/MA49 343 (51.699/53.198) — alvo principal",
+      "🎯 DELE condicional (08/12 08:26): ganhando a Resistência Superior (RSI?) → EMA77/MA77 343 (54.532/55.777)",
+      "👀 RSI: fechou ACIMA do Suporte Inferior (44,68; ele confirma, nós 'a confirmar' 14:09); Resistência Inferior (50) acima",
+      "suportes: MA7 47.620 (próx. vela 47.627), EMA7 47.359, MA21 46.302 (stop próx. vela 46.060; 'Nosso Suporte segue sendo a MA21'), Azul das EMAs ~43,5K, fundo 40.782"
     ],
     "stop": "LONG desde 05/12 19:52 — SEGUINDO O DOLLYNHO ('Suporte na MA21', 07/12 21:00; Augustus 07/12 ~21:15: 'siga ele'). Stop = fechamento do 343 ABAIXO da MA21 da próxima vela (~46.060 para o 14:09 de 08/12 = média dos últimos 20 fechamentos; +6,39% garantido sobre a entrada 43.292; era 46.223 no 08:26, 46.438 no 02:43). Fechar ABAIXO da MA7 NÃO fecha o trade (08/12 02:43 perdeu a MA7 47.409, EMA7 segurou): só alerta. Stoch fechando ABAIXO de 80 = condição dele quebrada (🚨), não fecha sozinho. Se ele declarar outro stop/saída, seguimos ele.",
     "historico_stop": [
@@ -292,6 +293,15 @@
       "posicao": "LONG (desde 03/12), sem stop numérico; 'Suporte na MA21' (46.739; 46.438 na próxima vela); condição do Stoch ACIMA de 80 repetida; 'ACIMA da MA7' não repetida",
       "entrada_para_quem_esta_fora": "breakout do Suporte Inferior no RSI (~43,6) + EMA21 343 (48.129)",
       "pendente": "RESOLVIDO 07/12 ~21:15 (Augustus 'siga ele'): stop passa para a MA21 da próxima vela (46.438)"
+    },
+    "dollynho_08_12_0826": {
+      "post": "343: 🥰 Vejam o Suporte perfeito na MA21; Enquanto isso a EMA21 até aqui não deu chance!; Mas vejam que Fechamos ACIMA do Suporte Inferior no RSI!!; StochRSI segue firme e forte ACIMA da Resistência Superior. Enquanto estivermos nessa Região está a nosso favor.; Seguimos: 🎯 EMA49/MA49; 🎯 Ganhando a Resistência Superior, podemos considerar a EMA77/MA77; Nosso Suporte segue sendo a MA21.; Salve Maria!",
+      "posicao": "LONG (desde 03/12), suporte/stop MA21 (igual ao nosso: fechamento < MA21 da próxima vela 46.060)",
+      "alvos": [
+        "EMA49/MA49 343 (51.699/53.198)",
+        "condicional: ganhando a Resistência Superior (provavelmente do RSI; Stoch já está acima) → EMA77/MA77 343 (54.532/55.777)"
+      ],
+      "stoch": "ACIMA de 80 = a favor do long (condição repetida, 4ª vez)"
     }
   },
   "686m": {
@@ -539,7 +549,8 @@
     "06/12 08:26": "343: '🎯 Alvo próximo no Suporte Inferior do RSI' (~43,6 ≈ 48,7K no próximo fechamento) — 2ª vez (03/12 14:09); nosso 🎯 EMA21 343 49.154 a ~1%. Projeção 'BTC acima dos 53k até o fim do dia' (3ª vez).",
     "06/12 14:09": "343 long: 🎯 imediato MA21 (~49,3K, próx. vela 49.362) e 🎯 'queremos' EMA49 (~53,6K); Suporte Inferior do RSI (~43,6 ≈ 48,5K) rebaixado de alvo (08:26) para 'deve oferecer alguma Resistência'. EMA49 ≈ projeção 53K (4ª vez).",
     "343_06_12_2100": "Mantidos: 🎯 MA21 (~48,0K no print; nossa próx. vela 48.064), 🎯 EMA49 (~52,7K; nossa 53.048), 🎯 Suporte Inferior no RSI.",
-    "343_07_12_0826": "✅ EMA21 tocada (QED) e Suporte Inferior do RSI tocado (QED); 🎯 EMA49 343; RSI: atenção à Resistência Inferior (50)"
+    "343_07_12_0826": "✅ EMA21 tocada (QED) e Suporte Inferior do RSI tocado (QED); 🎯 EMA49 343; RSI: atenção à Resistência Inferior (50)",
+    "343_08_12_0826": "🎯 EMA49/MA49 (51.699/53.198); 🎯 ganhando a Resistência Superior → EMA77/MA77 (54.532/55.777)"
   },
   "viés_pos_bilau": "ENCERRADO 26/11 ~21:15 (Augustus: 'esqueça o Bilau, ele já passou, foi apenas um ponto de compra que já foi'). Sem veto de short pelo Bilau daqui pra frente. | histórico: Dollynho 14/11 21:00: daqui pra baixo só long/sem short; 343: zerar short na Linha Vermelha ou stop MA7; 686: difícil manter short",
   "trade_dollynho": {
