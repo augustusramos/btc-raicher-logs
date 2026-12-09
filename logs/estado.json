@@ -320,6 +320,14 @@
       "stoch": "'resiliente ACIMA da Resistência Superior' (condição, 6ª vez); K 93,43",
       "print": "🎯 na linha laranja ~55,5K pela 2ª vez seguida (provável MA77 343 55.400); 'ACIMA DA DOURADA'; 👉 no bounce do RSI na Média",
       "resposta_2008": "Ao Augustus (por que seguir no trade após a 6ª rejeição da EMA21): 'Tecnicamente, pq ele não perdeu o suporte, que é a MA21. E pq o StochRSI ainda está em região bullish. É comum ele acumular numa região antes de romper. Para cima ou para baixo.' = critérios do long confirmados: stop MA21 + Stoch > 80."
+    },
+    "dollynho_08_12_2100": {
+      "post": "343: Também aqui, ABAIXO da [MA7], mas ACIMA da EMA7; RSI fechou imediatamente ABAIXO do Suporte Inferior, portanto, na Região dos Traps!; StochRSI segue ACIMA da Resistência Superior!; Cheiro de beartrap!; Suporte na MA21.; Seguimos.",
+      "posicao": "LONG, 'Suporte na MA21' (igual ao nosso stop: fechamento < MA21 da próxima vela 46.011)",
+      "rsi": "RSI 43,82 < 43,83 (Suporte Inferior no print dele) — nós usamos 43,6 'aprox' e escrevemos ACIMA; pendente Augustus: corrigir nível para 43,83",
+      "print": "🎯 ~55K (MA77 343) 3ª vez; ACIMA da Dourada (~45K); ABAIXO da EMA21 e da Linha Vermelha ⚓ (~61K)",
+      "tom": "'Cheiro de beartrap!' na 2ª perda da MA7",
+      "arquivo": "calibracao/dollynho/2026-12-08_2100_686m-343m.md"
     }
   },
   "686m": {
@@ -359,6 +367,11 @@
     "dollynho_07_12_2100": {
       "post": "686: Seguimos ACIMA da MA7/EMA7; RSI segue ACIMA da Média; StochRSI fechou ACIMA da Resistência Superior!; de olho na MA7 logo acima e no Suporte Inferior no RSI; Seguimos.",
       "obs": "não citou a EMA21 (nossa baliza)"
+    },
+    "dollynho_08_12_2100": {
+      "post": "686: Fechamos ABAIXO da MA7, mas ACIMA da EMA7.; 👀 A MA21 já está logo ACIMA;; RSI segue ACIMA da Média;; StochRSI ensaiando cruzar! CUIDADO!!",
+      "conferencia": "MA7 47.436 > 47.287 > EMA7 47.278; MA21 49.183 (próx. vela 48.653); Stoch K 96,04 < D 97,0 (nós 'cruzou', ele 'ensaiando'); print: Suporte Inferior do RSI rotulado 43,83",
+      "arquivo": "calibracao/dollynho/2026-12-08_2100_686m-343m.md"
     }
   },
   "1D": {
@@ -627,7 +640,7 @@
     "saida": "parciais nos alvos (Linha Branca ~57,2K 03/12 02:43; Verde Tracejada ~54,6K e Rosquinha ~53,9K na vela 08:26) — 'todas as minhas parciais executadas'",
     "resultado": "ganho est. ~+7,6% (média das parciais ~55,2K sobre 59,7K; tamanhos não informados)"
   },
-  "pendencia_conversa": "ABERTA (conversar em 01/12): divergências de alvo e stop nossos x Dollynho — ver calibracao/pendencias_conversa.md. Lembrar o Augustus no primeiro Log de 01/12, numa linha fora da mensagem do post.",
+  "pendencia_conversa": "ABERTA (08/12 ~21:15): nível do Suporte Inferior do RSI — Dollynho e Raicher usam 43,83 nos prints; raicher/config.json usa 43.6 'aprox'. Proposto ao Augustus trocar para 43.83. | ABERTA (conversar em 01/12): divergências de alvo e stop nossos x Dollynho — ver calibracao/pendencias_conversa.md. Lembrar o Augustus no primeiro Log de 01/12, numa linha fora da mensagem do post.",
   "1M": {
     "nov_2026": "Mensal nov/2026: 77.425→59.539 (−23,1%), máx 81.105, mín 55.081; PERDEU MA7/EMA7 70.574/71.936 e MA49 65.098; mín furou a EMA77 57.122 e fechou ACIMA; MA77 (rosquinha) 53.900; RSI 42,68 perdeu 50 e 43,6, < Média 49,11; Stoch 28,5 < 31,1 cruzou bearish.",
     "dollynho_30_11": "Log 344 MENSAL 30/11 21:00: 13 meses ATH (out/2025, 126.272) → novo fundo (por enquanto, 55.081; −56,38%) x ~12 meses nos 2 ciclos anteriores; tocou a EMA77 (fundo do Covid Crash); fechou ACIMA do fundo anterior (jun/jul-2026); RSI perdeu o Suporte Inferior; Stoch cruzou bearish, ensaiando perder o 20; MA77 ~na altura do fundo; 'se o fundo já não foi marcado, está bem próximo!'"
