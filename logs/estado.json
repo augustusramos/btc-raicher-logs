@@ -407,6 +407,13 @@
       "post": "Log 351. DIÁRIO: Fechamos ACIMA da MA2744, nos últimos 30 segundos 😅; mas ganhamos a Média no RSI; confirmamos o Stoch acima do Suporte Inferior; a MA7 já chegou e está logo acima; queremos evitar o cruzamento da MA7 com a MA2744, seria bom o candle de 08/12 fechar acima da MA7; Seguimos.",
       "divergencia_dado": "MA2744: nossa 47.473 (fechamento 47.408 abaixo) x dele abaixo de ~47.425 (fechamento acima) — conferir histórico 1D",
       "objetivo": "08/12 fechar ACIMA da MA7 1D (~48,8K com preço parado)"
+    },
+    "dollynho_08_12_2100": {
+      "post": "DIÁRIO: Seguimos ABAIXO da MA2744, e, mais uma vez, foi nos últimos minutos! 😅 / A MA7 já chegou, e está ensaiando cruzar a MA2744, apenas um candle verde gigante impediria isso. É o que queremos! / 👀 StochRSI está indo testar a Resistência Superior! / Seguimos!",
+      "conferencia": "MA7 próx. vela 47.084 < MA2744 47.502 (preço parado) → cruzamento bearish em 09/12 salvo fechamento > ~50.250 (+6,3%); RSI 25,53 > Média 24,07; Stoch K 75,1 rumo ao 80",
+      "print": "ABAIXO da MA2744, da MA7 e da Downtrend Vermelha (~51,5K = Linha Vermelha do Diário); 🎯 RSI no Suporte Inferior 41,86; ATL do RSI 9,63",
+      "proximo_log": "09/12 21:00: se o Diário fechar < ~50,25K, 'Confirmamos o cruzamento bearish da MA7 com a MA2744' (regra do 1º fechamento após cruzar)",
+      "arquivo": "calibracao/dollynho/2026-12-08_2100_1D.md"
     }
   },
   "1W": {

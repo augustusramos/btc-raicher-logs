@@ -237,8 +237,8 @@
         "2026-12-06 09:10",
         51700
       ],
-      "visto_em": "2026-12-05",
-      "fonte": "prints Diário 23/11 e 24/11/2026 medidos por pixel (batem em $1); aparece também em 25/11 e 26/11 | conferida no print Diário 05/12/2026 01:15 (Log 348; 'Downtrend Vermelha'): ~51,9K em 04/12 e ~50,2K em ~21/12, bate com p1/p2 (sem ajuste) | conferida de novo no print Diário 05/12/2026 22:15 (Log 349): ~51,8K em 05/12 e ~50,4K em ~19/12, bate com p1/p2 (sem ajuste)",
+      "visto_em": "2026-12-08",
+      "fonte": "prints Diário 23/11 e 24/11/2026 medidos por pixel (batem em $1); aparece também em 25/11 e 26/11 | conferida no print Diário 05/12/2026 01:15 (Log 348; 'Downtrend Vermelha'): ~51,9K em 04/12 e ~50,2K em ~21/12, bate com p1/p2 (sem ajuste) | conferida de novo no print Diário 05/12/2026 22:15 (Log 349): ~51,8K em 05/12 e ~50,4K em ~19/12, bate com p1/p2 (sem ajuste) | conferida no print Diário 08/12/2026 21:02 (\"ABAIXO DA DOWNTREND VERMELHA\", ~51,5K)",
       "papel": "descendente abaixo da EMA2401; ~52,8K no fim de nov, cruzando EMA2744/MA2401 (região de fundo)",
       "aliases": [
         "Downtrend Vermelha"
