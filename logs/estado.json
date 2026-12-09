@@ -343,6 +343,13 @@
       ],
       "stop": "Suporte na MA21 (= nosso stop: fechamento < MA21 da próxima vela 46.393)",
       "posicao": "LONG mantido"
+    },
+    "dollynho_09_12_1952": {
+      "post": "343: A EMA49 está Resistindo; Quiseram te assustar, 😅 mas seguimos ACIMA da EMA7; Vejam o pavio deixado, com toque na EMA7; RSI ainda tem bastante espaço; 👀 StochRSI segue favorável!; Até logo mais, no Fechamento Diário.",
+      "print": "👇 EMA49; ACIMA DA EMA7; ACIMA DA DOURADA; ABAIXO DA LINHA VERMELHA; 🎯 MA77 ~54,6K; Stoch 'SEGUIMOS ACIMA!!'",
+      "posicao": "LONG mantido (sem novo stop/alvo no texto)",
+      "conferencia": "fechamento 50.311 igual; EMA49 50.891 rejeitada (máx 51.086); EMA7 48.887 abaixo; mín 49.103 não toca a EMA7 intracandle (~48.585) nos nossos dados; Stoch K 96,01 < D 98,18, > 80",
+      "fonte": "calibracao/dollynho/2026-12-09_1952_343m.md"
     }
   },
   "686m": {
