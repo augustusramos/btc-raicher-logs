@@ -86,6 +86,7 @@
       }
     },
     "alvos": [
+      "🎯 DELE (09/12 08:26): MA49 e MA77 do 343 (51.983 / 54.873 no fechamento 08:26) — substitui o 🎯 EMA49 nas mensagens; 'Suporte segue sendo a MA21'",
       "✅ 🎯 DELE 'breakout da EMA21' (08/12 19:52): 343 fechou ACIMA da EMA21 47.844 em 09/12 08:26 (48.515; confirma/anula 14:09); RSI 50,37 rompeu 50. Próximo 🎯 dele: EMA49 343 50.919 / MA49 51.983",
       "✅ 🎯 DELE MA21 343 TOCADO 07/12 08:26 — QED; MA7 x MA21 bullish CONFIRMADO 07/12 21:00",
       "🎯 DELE (14:09 07/12): rompimento da EMA21 343 (47.846 em 08/12 19:52; rejeitada 6x, máx 47.840)",
@@ -330,6 +331,15 @@
       "print": "🎯 ~55K (MA77 343) 3ª vez; ACIMA da Dourada (~45K); ABAIXO da EMA21 e da Linha Vermelha ⚓ (~61K)",
       "tom": "'Cheiro de beartrap!' na 2ª perda da MA7",
       "arquivo": "calibracao/dollynho/2026-12-08_2100_686m-343m.md"
+    },
+    "dollynho_09_12_0826": {
+      "texto": "🚨 Finalmente, ACIMA da EMA21; No RSI, rompemos a Resistência Inferior! StochRSI segue acima da Resistência Superior. 🎯 MA49 e MA77. Suporte segue sendo a MA21. Seguimos, amiguinhos!",
+      "alvos": [
+        "MA49 343 (51.983)",
+        "MA77 343 (54.873)"
+      ],
+      "stop": "Suporte na MA21 (= nosso stop: fechamento < MA21 da próxima vela 46.393)",
+      "posicao": "LONG mantido"
     }
   },
   "686m": {
