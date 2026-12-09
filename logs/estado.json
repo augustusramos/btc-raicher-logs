@@ -456,7 +456,13 @@
     "dollynho_22_11": "DOIS DIAS 22/11 21:00: 'Quem ficou sonhando com a rosquinha, parece que vai ficar só desejando!!'; candle gigante; 'Finalmente saímos da Zona do Bilau no RSI!! você acha que ainda volta? rs'; 'Stoch cruzou, sinalizando que não mais. A conferir.' Print: ABAIXO DA EMA777, 'QUEM PEGOU PEGOU!', 'O CARRO DO OVO PASSOU', rosquinha 53.375. = viés: fundo provavelmente feito (rosquinha deixou de ser destino 'quase inevitável' de 20/11).",
     "dollynho_25_11": "Log 339 DOIS DIAS (intracandle, 25/11 21:05): 'temos 24 horas para fechar esse candle'; salvo nova visita ao fundo, 'arriscaria dizer que o fundo já foi feito'; BBB comprável durante o dia ('durou pouco, talvez a última oportunidade do ano'); 'Amanhã o dia será decisivo!'. Print: RSI 2D furou o 25,78 e voltou; Stoch 2D chegando no 20,44; rosquinha 53.318; 🦵/🦶 ~48,7K/~47,2K.",
     "dollynho_30_11": "DOIS DIAS 30/11 21:00: 'Atualização no Gráfico do Bilau': só 1 de 3 (✅ ABAIXO da MA200; ❌ ACIMA do RSI 25,78; ❌ ACIMA do StochRSI 20,44); 'até aqui, nenhum fechamento ACIMA da MA7'; não duvida de nova compra de Bilau intracandle; 🍩 rosquinha 53.318 no print; 'O ovo tá barato' (ABAIXO da EMA777).",
-    "dollynho_06_12_2100": "DOIS DIAS 06/12 21:00 (print 21:39): 'Estamos, mais uma vez, por dois dias seguidos dando indicação de compra no BBB!' / 'Fechamos o candle deixando um belo pavio ACIMA da MA2401; Mas fechamos ABAIXO da MA1372;' / 'Não costumamos ficar muito tempo nessa Região!'. A 'MA2401' dele (~41K no print) = nossa MA1617 2D 41.286 (nossa MA2401 2D = 28.312): rótulo a conferir."
+    "dollynho_06_12_2100": "DOIS DIAS 06/12 21:00 (print 21:39): 'Estamos, mais uma vez, por dois dias seguidos dando indicação de compra no BBB!' / 'Fechamos o candle deixando um belo pavio ACIMA da MA2401; Mas fechamos ABAIXO da MA1372;' / 'Não costumamos ficar muito tempo nessa Região!'. A 'MA2401' dele (~41K no print) = nossa MA1617 2D 41.286 (nossa MA2401 2D = 28.312): rótulo a conferir.",
+    "dollynho_08_12_2100": {
+      "post": "Log 352. DOIS DIAS: Atualizando o Gráfico de DOIS DIAS: Vejam a Média na Região de compra deste tempo gráfico! Essa é a segunda vez na história que isso acontece! E vejam também o StochRSI, saindo da Região! A promoção parece estar acabando!",
+      "leitura": "Média do RSI 2D 25,74 < Bilau 25,78 (confere; antes só dez/2018 — fundo do bear — e out/2011); Stoch 'saindo da Região' = vela nova intracandle (fechado: K 12,79 < 20,44)",
+      "tom": "janela de compra de longo prazo fechando ('a promoção parece estar acabando')",
+      "arquivo": "calibracao/dollynho/2026-12-08_2100_2D.md"
+    }
   },
   "3D": {
     "postura": "BEARISH (08/12 21:00, 3D 06–08/12: 43.025→47.287 +9,91%, mín 42.892, máx 48.730; CONFIRMOU ABAIXO da MA777 54.390/EMA777 57.701; MA7 x MA686 PERDEU (gap −3,74%, confirma/anula próxima vela 3D); Cruz Amarela MA21 x MA77 bearish nova; RSI 25,02 < Média 32,35; Stoch K 12,75 > D 10,58 cruzou bullish < 20 = esgotamento; suporte EMA1372 3D 40.398) | BEARISH (05/12 21:00 fechado: 43.025 −26,91%, mín 40.782; PERDEU MA686/EMA777 3D 57,8K (confirma/anula 08/12); MA7 x MA539 CONFIRMOU bearish; MA7 cruzando MA686; RSI 16,88 < Média 34,44; Stoch cruzou bearish < 20; próximo suporte EMA1372 3D 40.388) | martelo 23/11 (+4,07%, mín 55.081 tocou MA686/EMA777 3D ~57,8K); EMA686 (60.962) recuperada; MA539 (61.713) rejeitada = resistência; RSI 29,26 < Média 43,97; Stoch 6,66 > 3,45 acordando; 🎯 MA777 3D (54.103) não tocado",
@@ -481,7 +487,8 @@
     "obs_0512_2100": "05/12 21:00: Log 349 CONFIRMADO pelo post dele (DIÁRIO abriu o lote; ele não postou o 3D fechado nem o 2D aberto). Nosso lote: TRÊS DIAS + DOIS DIAS + DIÁRIO; '686 e 343' em seguida.",
     "obs_0612_2100": "06/12 21:00: nosso Log 350 (SEMANAL abre o lote, com DOIS DIAS fechado e DIÁRIO; '686 e 343' em seguida); estimativa, corrigir se ele postar outro número/título.",
     "obs_0612_2100_dollynho": "06/12 21:00: post SEMANAL dele recebido (print sem o número do Log visível); nosso 350 mantido até confirmar.",
-    "obs_0812_2100": "08/12 21:00: nosso Log 352 (TRÊS DIAS abre o lote, com DOIS DIAS fechado e DIÁRIO; '686 e 343' em seguida); estimativa, corrigir se ele postar outro número/título."
+    "obs_0812_2100": "08/12 21:00: nosso Log 352 (TRÊS DIAS abre o lote, com DOIS DIAS fechado e DIÁRIO; '686 e 343' em seguida); estimativa, corrigir se ele postar outro número/título.",
+    "obs_0812_2100_dollynho": "08/12 21:00: Log 352 CONFIRMADO pelo post dele = DOIS DIAS (2D abriu o lote; não postou o 3D). Nosso 352 abriu com TRÊS DIAS (número igual, título diferente)."
   },
   "gatilho_long_343": {
     "regra": "BALIZA RSI 23.67 (Dollynho 13/11 08:26): RSI do 343 ABAIXO de 23.67 = não tem short (zona de long/realização); ACIMA de 23.67 = não tem long. Resposta de 12/11 ~13:36: long só se RSI < 23.67 OU 343 fechar ACIMA da MA7/EMA7.",
