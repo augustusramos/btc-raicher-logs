@@ -431,7 +431,7 @@
       "fonte": "print Diário do Dollynho 05/12 01:15 (linha 'ATL' no RSI)",
       "obs": "RSI Diário fechou 12,67 em 04/12; 'prestes a bater o ATL'"
     },
-    "resistencia_dollynho": "Downtrend Vermelha do Diário (= 'Linha Vermelha do Diário' em linhas_ativas.json, ~51,9K em 04/12, −100/dia): ele espera retorno ACIMA dela 'nos próximos dias' (04/12 21:00).",
+    "resistencia_dollynho": "Linha Vermelha do Diário = Downtrend de Agulhadas Clássicas (ele 09/12 21:00: 'Atenção a Linha Vermelha logo acima, da Downtrend de Agulhadas Clássicas... Queremos recuperá-la o mais rápido possível!'); ~51,2–51,4K em 09/12, descendo ~−100/dia; máx 09/12 51.086 parou abaixo. | antes: Downtrend Vermelha do Diário (= 'Linha Vermelha do Diário' em linhas_ativas.json, ~51,9K em 04/12, −100/dia): ele espera retorno ACIMA dela 'nos próximos dias' (04/12 21:00).",
     "dollynho_05_12_2100": {
       "fonte": "calibracao/dollynho/2026-12-05_2100_1D.md (post + print 22:15)",
       "leitura": "novo fundo ~40,7K; Confirmamos ABAIXO da MA2744 (1ª vez no Diário); RSI 11,47 bem próximo do ATL (9,63); StochRSI ZERADO (vela em formação); quer ver bounce a partir daqui",
@@ -450,7 +450,13 @@
       "print": "ABAIXO da MA2744, da MA7 e da Downtrend Vermelha (~51,5K = Linha Vermelha do Diário); 🎯 RSI no Suporte Inferior 41,86; ATL do RSI 9,63",
       "proximo_log": "09/12 21:00: se o Diário fechar < ~50,25K, 'Confirmamos o cruzamento bearish da MA7 com a MA2744' (regra do 1º fechamento após cruzar)",
       "arquivo": "calibracao/dollynho/2026-12-08_2100_1D.md"
-    }
+    },
+    "dollynho_09_12_2100": {
+      "post": "DIÁRIO: 🤩 Recuperamos a MA2744; 🚨 Fechamos ACIMA da MA7/EMA7; 🚨 Fechamos ACIMA da Resistência Superior no StochRSI; 👀 Ainda temos espaço até o Suporte Inferior no RSI; QED (candle verde grande evitou o cruzamento MA7 x MA2744; precisa de outro); Atenção à Linha Vermelha logo acima, da Downtrend de Agulhadas Clássicas, queremos recuperá-la o mais rápido possível; 🎯 Alvo imediato na EMA21; Suporte na MA7. Seguimos.",
+      "conferencia": "fechou 50.431; EMA21 1D 55.488 (+10,0%); MA21 55.890; MA2401 53.033 no caminho; Linha Vermelha ~51,2–51,4K (máx 51.086 parou abaixo); MA7 47.533 (próx. vela ~46,7K)",
+      "print": "calibracao/dollynho/2026-12-09_2100_1D_print.png"
+    },
+    "alvos_dollynho": "🎯 DELE (09/12 21:00): 'Alvo imediato na EMA21' do Diário (55.488 no fechamento 09/12). Resistência a recuperar antes: Linha Vermelha / Downtrend de Agulhadas Clássicas (~51,2–51,4K, descendente). Suporte: MA7 do Diário. Augustus 09/12 ~21:20: usar nos Logs."
   },
   "1W": {
     "postura": "BEARISH (06/12 21:00 Semanal 30/11–06/12: 59.927→46.406 −22,58%, mín 40.782 tocou EMA539 1W 43.211 e voltou; PERDEU MA343 1W 52.998 e EMA343 1W 56.861 (confirma/anula 13/12); MA7 x MA200 1W perdendo (gap −2,8%); RSI 26,33 perdeu 30, < Média 50,22; Stoch 0/4,1 zerado; suporte EMA539 → MA539 1W 35.862) | sem trade",
@@ -669,5 +675,5 @@
     "nov_2026": "Mensal nov/2026: 77.425→59.539 (−23,1%), máx 81.105, mín 55.081; PERDEU MA7/EMA7 70.574/71.936 e MA49 65.098; mín furou a EMA77 57.122 e fechou ACIMA; MA77 (rosquinha) 53.900; RSI 42,68 perdeu 50 e 43,6, < Média 49,11; Stoch 28,5 < 31,1 cruzou bearish.",
     "dollynho_30_11": "Log 344 MENSAL 30/11 21:00: 13 meses ATH (out/2025, 126.272) → novo fundo (por enquanto, 55.081; −56,38%) x ~12 meses nos 2 ciclos anteriores; tocou a EMA77 (fundo do Covid Crash); fechou ACIMA do fundo anterior (jun/jul-2026); RSI perdeu o Suporte Inferior; Stoch cruzou bearish, ensaiando perder o 20; MA77 ~na altura do fundo; 'se o fundo já não foi marcado, está bem próximo!'"
   },
-  "atualizado": "2026-12-09 21:00 (Log 353)"
+  "atualizado": "2026-12-09 21:20 (Log 353 + post Diário do Dollynho)"
 }

@@ -459,3 +459,11 @@ Dollynho 07/12 21:00 (343): "Suporte na MA21." e "Queremos nos manter ACIMA da R
 - Linha de ação: "Mantemos o trade, 🎯 EMA49. ❌ Stop: fechamento ABAIXO da MA21 (valor)." (1 número). Aperto candle a candle só se ele indicar outro nível.
 - Para quem está fora, a entrada dele é "breakout do Suporte Inferior no RSI e da EMA21" (registrar; não muda nosso trade).
 - Se ele declarar outro stop, alvo ou saída, seguimos o que ele disser.
+
+## Diário: 🎯 EMA21 e Linha Vermelha (Augustus, 09/12 ~21:20: "sim")
+Dollynho 09/12 21:00 (Diário): "🎯 Alvo imediato na EMA21;" / "Suporte na MA7." / "Atenção a Linha Vermelha logo acima, da Downtrend de Agulhadas Clássicas. Abaixo dela a vida tende a ficar difícil... Queremos recuperá-la o mais rápido possível!".
+- No bloco DIÁRIO, enquanto o Diário estiver ACIMA da MA7/EMA7 e ABAIXO da EMA21: a linha de ação traz o alvo dele com 1 número, "🎯 Alvo imediato na EMA21 (valor do JSON 1D, ~55,5K em 09/12). Suporte na MA7." (substitui "principal Resistência aqui, a MA2401"; a MA2401 só aparece se o preço tocar/rejeitar nela).
+- Linha Vermelha do Diário = Downtrend de Agulhadas Clássicas (mesma linha; valor pelo raicher/alvos.py no horário do Log, ~51,2–51,4K em 09/12, descendo ~100/dia). Enquanto o Diário fechar ABAIXO dela: uma linha de leitura "👀 Seguimos ABAIXO da Linha Vermelha, precisamos recuperá-la!" ⬇️ (ou "Rejeitamos a Linha Vermelha;" ⬇️ se a máxima chegar a até ~0,3% dela e fechar abaixo). Fechou ACIMA = "🚨 Recuperamos a Linha Vermelha!" ⬆️ (a confirmar no Diário seguinte). Não repetir todo dia se nada mudou.
+- No 343/686 (dentro do dia), a Linha Vermelha pode ser citada como a resistência acima quando a máxima chegar perto dela (≤ ~0,5%).
+- 🎯 EMA21 tocado (máxima ≥ EMA21 do Diário) = "QED, tocamos na EMA21!"; o próximo 🎯 é o que ele disser (sem ele, MA21 1D e o próximo cluster do alvos.py).
+- Se ele declarar outro alvo/suporte no Diário, vale o dele (estado.json 1D.alvos_dollynho).
