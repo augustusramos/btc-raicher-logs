@@ -358,6 +358,11 @@
       "post": "343: A EMA49 segue imbatível! Mas seguimos ACIMA da MA7 e da EMA7; Devemos um toque na Resistência Superior no RSI, portanto, temos espaço para buscar pelo menos a MA77; Mas o perigo está no StochRSI cruzando bearish a partir do topo. 🎯 MA77; Suporte na MA21. Seguimos!",
       "conferencia": "fechou 50.431; máx 50.635 < EMA49 50.872; ACIMA da MA7 48.919/EMA7 49.273; RSI 57,82 (Resistência Superior 70 como destino); Stoch K 92,75 < D 96,25 cruzou bearish > 80; 🎯 MA77 54.503; suporte MA21 (próx. vela 47.497)",
       "print": "calibracao/dollynho/2026-12-09_2100_343m_print.png"
+    },
+    "dollynho_10_12_0826": {
+      "post": "343: Perdemos a MA7/EMA7; Perdemos a EMA21; Mas nos seguramos no Suporte, ACIMA da MA21; No RSI, fechamos ABAIXO da Média (nos últimos segundos 😅); StochRSI perdeu a Resistência Superior!! Nos mantemos para evitar o beartrap; Mantemos o Suporte na MA21; Seguimos.",
+      "conferencia": "fechou 48.181; ABAIXO da MA7 49.201/EMA7 48.866 e da EMA21 48.481; ACIMA da MA21 47.748 (mín 47.485); RSI 47,15 < Média 47,50 (0,35 pt); Stoch K 59,96 < 80; LONG mantido, suporte MA21 (próx. vela 47.884) = nosso stop; 🎯 MA77 só no print",
+      "print": "calibracao/dollynho/2026-12-10_0826_343m_print.png"
     }
   },
   "686m": {
