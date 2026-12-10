@@ -86,6 +86,7 @@
       }
     },
     "alvos": [
+      "🎯 DELE (09/12 21:00): MA77 do 343 (54.503) — só a MA77 ('temos espaço para buscar pelo menos a MA77'; 'Devemos um toque na Resistência Superior no RSI'). MA49 não repetida: nas mensagens usar só 🎯 MA77. EMA49 (50.872) = resistência ('segue imbatível'). Suporte segue a MA21.",
       "✅ 🎯 próprio EMA49 343 (50.915) TOCADO intracandle em 09/12 14:09 (máx 50.965; fechou 50.813, 0,2% abaixo) — sem parcial (regra 12/11). Seguem os 🎯 DELE: MA49 (51.811) e MA77 (54.745) do 343.",
       "🎯 DELE (09/12 08:26): MA49 e MA77 do 343 (51.983 / 54.873 no fechamento 08:26) — substitui o 🎯 EMA49 nas mensagens; 'Suporte segue sendo a MA21'",
       "✅ 🎯 DELE 'breakout da EMA21' (08/12 19:52): 343 fechou ACIMA da EMA21 47.844 em 09/12 08:26 (48.515; confirma/anula 14:09); RSI 50,37 rompeu 50. Próximo 🎯 dele: EMA49 343 50.919 / MA49 51.983",
@@ -351,6 +352,11 @@
       "posicao": "LONG mantido (sem novo stop/alvo no texto)",
       "conferencia": "fechamento 50.311 igual; EMA49 50.891 rejeitada (máx 51.086); EMA7 48.887 abaixo; mín 49.103 não toca a EMA7 intracandle (~48.585) nos nossos dados; Stoch K 96,01 < D 98,18, > 80",
       "fonte": "calibracao/dollynho/2026-12-09_1952_343m.md"
+    },
+    "dollynho_09_12_2100": {
+      "post": "343: A EMA49 segue imbatível! Mas seguimos ACIMA da MA7 e da EMA7; Devemos um toque na Resistência Superior no RSI, portanto, temos espaço para buscar pelo menos a MA77; Mas o perigo está no StochRSI cruzando bearish a partir do topo. 🎯 MA77; Suporte na MA21. Seguimos!",
+      "conferencia": "fechou 50.431; máx 50.635 < EMA49 50.872; ACIMA da MA7 48.919/EMA7 49.273; RSI 57,82 (Resistência Superior 70 como destino); Stoch K 92,75 < D 96,25 cruzou bearish > 80; 🎯 MA77 54.503; suporte MA21 (próx. vela 47.497)",
+      "print": "calibracao/dollynho/2026-12-09_2100_343m_print.png"
     }
   },
   "686m": {
