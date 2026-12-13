@@ -18,9 +18,10 @@ Atualizar SEMPRE que um trade fechar (regra em prompts/modo_dollynho.md).
 | 8 | short | 01/12 19:52, 59.667 | 03/12 08:26, ~54.593 (alvo Linha Verde Tracejada; mín da vela 52.000) | +8,50% | junto com o Dollynho; pelo fechamento 52.980 seria +11,21% |
 | 9 | long | 03/12 08:26, ~53.900 (est., Rosquinha) | 04/12 02:43, 51.640 (stop: fechou ABAIXO de 52.000) | −4,19% | seguindo o Dollynho (inversão na Rosquinha); stop do Augustus, ele sem stop |
 | 10 | long | 05/12 19:52, 43.292 (arrefecimento total do Stoch) | 10/12 14:09, 47.564 (stop: fechou ABAIXO da MA21) | +9,87% | seguindo o Dollynho ("Suporte na MA21"); máx do trade 51.086 (09/12 19:52) |
+| 11 | long | 12/12 19:52, 48.040 (baliza: ACIMA da MA21 + RSI > 50) | 12/12 21:00, 47.606 (stop: fechou ABAIXO da MA21) | −0,90% | trade nosso; Dollynho sem entrada declarada |
 
-**Resumo (03/11–10/12):** 10 trades; 3 ganhos, 7 perdas. Soma ~+27,3% (est.), quase toda dos shorts de 03/11 e 01/12 e do long de 05/12.
-Sem o trade 1: +8,0% em 9 trades. Perda média −1,49%; maior perda −4,19% (long de 03/12).
+**Resumo (03/11–12/12):** 11 trades; 3 ganhos, 8 perdas. Soma ~+26,4% (est.), quase toda dos shorts de 03/11 e 01/12 e do long de 05/12.
+Sem o trade 1: +7,1% em 10 trades. Perda média −1,42%; maior perda −4,19% (long de 03/12).
 
 ## Trades do Dollynho (343, pelos posts)
 | Lado | Entrada | Saída | Resultado | Fonte |
