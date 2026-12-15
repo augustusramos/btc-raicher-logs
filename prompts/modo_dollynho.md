@@ -467,3 +467,9 @@ Dollynho 09/12 21:00 (Diário): "🎯 Alvo imediato na EMA21;" / "Suporte na MA7
 - No 343/686 (dentro do dia), a Linha Vermelha pode ser citada como a resistência acima quando a máxima chegar perto dela (≤ ~0,5%).
 - 🎯 EMA21 tocado (máxima ≥ EMA21 do Diário) = "QED, tocamos na EMA21!"; o próximo 🎯 é o que ele disser (sem ele, MA21 1D e o próximo cluster do alvos.py).
 - Se ele declarar outro alvo/suporte no Diário, vale o dele (estado.json 1D.alvos_dollynho).
+
+## Long de 14/12 21:00: esperar o 686/343 dele (Augustus, 15/12 ~01:00)
+No Diário de 14/12 21:00 o Dollynho escreveu "A prudência pede para aguardar o arrefecimento do StochRSI ou a recuperação da MA7. É o que faremos!" (fora). O nosso long do 343 (arrefecimento total, 45.693, stop = fechamento ABAIXO de 45.030) CONTINUA ABERTO até ele postar o 686/343. Augustus: "espere os próximos logs, 686 e 343 dele para saber, se ainda assim ele manter o trade, mantenha o que ele achar".
+- Até ver o post dele do 686/343: o trade segue pela regra normal (só fecha no stop, 45.030).
+- Quando o post dele aparecer (em calibracao/historico/novos, em resposta do Augustus ou em print): se ele estiver fora / mandar aguardar, ⚖️ ZERAR LONG no próximo fechamento ("Fechamos o trade, seguindo a prudência dele."); se ele estiver comprado ou mantiver o plano de long, MANTER com o stop/alvo dele.
+- Diferença vai para o placar.
