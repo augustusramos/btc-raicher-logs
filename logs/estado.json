@@ -338,7 +338,8 @@
   "pendencia_seguir_dollynho": {
    "desde": "15/12 21:07",
    "decisao": "ZERAR LONG da Dourada (44.220) no fechamento do 343 de 16/12 02:43, seguindo ele (fora) — regra 18/11 ~22:10 e precedente 14/12 (Augustus 15/12 ~01:00). Se fechar ABAIXO da Dourada antes, é stop normal. Não abrir nada no mesmo fechamento.",
-   "reentrada_dele": "long no arrefecimento total do StochRSI do 343 (regra 28/11) ou na recuperação confirmada ACIMA da MA7 do 343 (próx. vela ~44,9K); ordem na Azul (~42,8K) não reafirmada."
+   "reentrada_dele": "long no arrefecimento total do StochRSI do 343 (regra 28/11) ou na recuperação confirmada ACIMA da MA7 do 343 (próx. vela ~44,9K); ordem na Azul (~42,8K) não reafirmada.",
+   "augustus": "CONFIRMADO (Augustus, 15/12 ~21:20: 'vamos seguir ele') — zerar no 02:43."
   }
  },
  "686m": {
