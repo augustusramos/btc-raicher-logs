@@ -47,7 +47,7 @@
    "👀 RSI 44,62: de volta ACIMA do Suporte Inferior (confirma/anula 21:00); Média 37,76",
    "suportes: MA7 47.405 (próx. vela 47.379), EMA7 47.192, MA21 45.925 (stop próx. vela 45.918), Azul das EMAs ~43,5K, fundo 40.782; resistências: EMA21 47.846"
   ],
-  "stop": "fechamento do 343 ABAIXO de 45.450 (fixado em 17/12 08:26 pela MA21 da próx. vela; em 14:09 a MA21 próx. vela caiu para 45.383, stop não afrouxa; aperto candle a candle, regra 02/12; +3,35% garantido sobre 43.976). Se o Dollynho declarar outro stop, vale o dele.",
+  "stop": "fechamento do 343 ABAIXO da MA7 da próxima vela (média dos últimos 6 fechamentos; ~44.611 para o 19:52 de 17/12), seguindo o Dollynho 17/12 14:09 'Suporte na MA7.' (Augustus 17/12 ~14:45: 'Seguir ele: MA7'; substitui o 45.450). MA7 candle a candle, nunca abaixo da entrada 43.976. Se ele declarar outro stop, vale o dele.",
   "historico_stop": [
    "17/12 02:43: vela de confirmação (+2,46%), stop mantido justinho (ref. < Azul ~42,7K); próximo fechamento aperta para a MA7 (próx. vela 44.083)",
    "16/12 21:00: entrada long 43.976 seguindo o Dollynho; stop justinho (ref.: fechamento < Azul ~42,7K)",
@@ -343,7 +343,7 @@
    "desde": "17/12 14:40",
    "fato": "Dollynho 14:09: 'Suporte na MA7.' (MA7 próx. vela ~44,6K); nosso stop = fechamento < 45.450 (MA21, aperto de 08:26), mais apertado.",
    "pergunta_ao_augustus": "stop passa para fechamento ABAIXO da MA7 (como ele, precedente 07/12 'siga ele') ou mantém 45.450 (regra: stop só aperta)?",
-   "status": "ABERTA — até a resposta, mantém 45.450"
+   "status": "RESOLVIDA 17/12 ~14:45: Augustus escolheu 'Seguir ele: MA7'."
   },
   "dollynho_16_12_2100": "343: 'Ainda ABAIXO da MA7; Confirmamos ACIMA da Média no RSI!! Vejam a Divergência formada com o último fundo! StochRSI está dando a dica. Mantemos a posição e seguimos!' → ELE ESTÁ POSICIONADO (provável long; entrada não vista — hipótese: Azul ~42,7K em 16/12 14:09 ou 19:52). Divergência dele: fundos de fechamento 05/12 x 16/12 (~43,0K) com RSI ~13 → ~30; nosso campo divergence/divergencia_longa do 343 = null (mín 42.456 não é menor que 40.782).",
   "entrada": {

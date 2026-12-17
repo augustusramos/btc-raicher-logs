@@ -477,3 +477,10 @@ No Diário de 14/12 21:00 o Dollynho escreveu "A prudência pede para aguardar o
 
 ## Long da Dourada de 15/12: ele está FORA (post 15/12 21:00, visto ~21:07) — CONFIRMADO pelo Augustus ("vamos seguir ele")
 Dollynho 15/12 21:00 (343): "Mas nos mantemos de fora, voltamos a aguardar o arrefecimento total do StochRSI ou a recuperação da MA7 que está logo acima." Pela regra 18/11 ~22:10 (seguimos a decisão dele) e o precedente de 14/12: no fechamento do 343 de 16/12 02:43, ⚖️ ZERAR LONG da Dourada (44.220): "Fechamos o trade, seguindo ele: aguardamos o arrefecimento total do Stoch ou a recuperação da MA7." (resultado em trade_anterior e calibracao/resultados.md). Se fechar ABAIXO da Dourada antes, é stop normal. Não abrir nada no mesmo fechamento. Depois: long só no arrefecimento total do Stoch do 343 (regra 28/11) ou na recuperação confirmada ACIMA da MA7 (regra 28/11 ~14:30). Se o Augustus disser para manter, vale o que ele disser (estado.json 343m.pendencia_seguir_dollynho).
+
+## Long de 16/12: stop na MA7 e 🎯 RSI 70 (Augustus, 17/12 ~14:45: "Seguir ele: MA7")
+Dollynho 17/12 14:09 (343): "Suporte na MA7." + "🎯 Resistência Superior no RSI; 🎯 Linha Vermelha!" + "StochRSI na Máxima!! Precisamos nos manter ACIMA da Resistência Superior." Para o long aberto em 16/12 21:00 (43.976):
+- Stop = fechamento do 343 ABAIXO da MA7 da PRÓXIMA vela (média dos últimos 6 fechamentos; ~44.611 para o 19:52 de 17/12). Substitui o 45.450 (MA21) e o aperto para a MA21 desta posição; MA7 candle a candle, nunca abaixo da entrada. Fechar ABAIXO da MA21 NÃO fecha o trade.
+- Stoch fechando ABAIXO de 80 = "🚨 Perdemos a Resistência Superior no Stoch! CUIDADO!!" ⬇️, alerta, não fecha o trade.
+- Linha de ação: "Mantemos o trade, 🎯 Resistência Superior no RSI e Linha Vermelha. ❌ Stop: fechamento ABAIXO da MA7 (valor)." (1 número). RSI fechando ≥ 70 = "QED, tocamos na Resistência Superior no RSI!" (sem parcial por conta própria).
+- Se ele declarar outro stop, alvo ou saída, seguimos o que ele disser.
