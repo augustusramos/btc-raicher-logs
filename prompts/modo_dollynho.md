@@ -491,3 +491,12 @@ Dollynho 17/12 21:00 (343, long de 16/12 com "Suporte na MA7"): "Perdemos a MA7/
 - O trade fecha: (a) no fechamento seguinte que CONFIRMAR ABAIXO da MA7 da vela (média dos últimos 6 fechamentos); (b) já no fechamento em que o 343 estiver ABAIXO da MA7 com o RSI ABAIXO de 43,6; (c) fechamento abaixo da entrada (no lucro o stop nunca volta ao prejuízo). Fechou de volta ACIMA da MA7 = "👀 Bear trap na MA7;" ⬆️ e o stop volta a ser a MA7 normal.
 - Short: espelho (perder… recuperar a MA7 com RSI ABAIXO do Suporte Inferior não fecha; já valia desde 09/11).
 - Se ele declarar saída/outro stop, vale o dele.
+
+## Reentrada long de 18/12 e baliza = Média do RSI (Augustus, 18/12 ~14:10)
+Dollynho 18/12 08:26 (343): "Nossa baliza aqui passa a ser a Média do RSI;" + "Mantemos a posição, e por Suporte imediato temos a Linha Azul." (ele segue no long de 16/12 21:00, 43.976; nós tínhamos saído às 02:43 a 44.800). Augustus: "Reentrar long já" e "Sim, trocar" a baliza.
+- Long reaberto no fechamento do 343 de 18/12 14:09 (45.220), estado.json 343m.entrada.
+- Stop: fechamento do 343 ABAIXO da Linha Azul (Azul das EMAs, valor do alvos.py no horário, ~42,6K) OU RSI fechando ABAIXO da Média do RSI. Perder a MA7/MA21 com o RSI ACIMA da Média NÃO fecha o trade (alerta "🚨 Perdemos a MA7!" ⬇️). Intracandle não stopa.
+- Alvos dele: 🎯 Linha Vermelha (~60K) e 🎯 Resistência Superior no RSI (70).
+- Linha de ação: "Mantemos o trade, 🎯 Linha Vermelha. ❌ Suporte na Linha Azul (valor)." (1 número).
+- Veredito do 343 (substitui a baliza 50 da regra 25/11 item 3): RSI ACIMA da Média = "343: BULLISH ⬆️" (ressalva se o preço estiver ABAIXO da MA7: "(ABAIXO da MA7, mas ACIMA da Média no RSI)"); ABAIXO da Média = "343: BEARISH ⬇️". Troque de novo quando ele declarar outra.
+- Se ele declarar outro stop, alvo ou saída, seguimos o que ele disser.
