@@ -484,3 +484,10 @@ Dollynho 17/12 14:09 (343): "Suporte na MA7." + "🎯 Resistência Superior no R
 - Stoch fechando ABAIXO de 80 = "🚨 Perdemos a Resistência Superior no Stoch! CUIDADO!!" ⬇️, alerta, não fecha o trade.
 - Linha de ação: "Mantemos o trade, 🎯 Resistência Superior no RSI e Linha Vermelha. ❌ Stop: fechamento ABAIXO da MA7 (valor)." (1 número). RSI fechando ≥ 70 = "QED, tocamos na Resistência Superior no RSI!" (sem parcial por conta própria).
 - Se ele declarar outro stop, alvo ou saída, seguimos o que ele disser.
+
+## Long: perda da MA7 com RSI ACIMA do Suporte Inferior = possível beartrap (Augustus aprovou, 17/12 ~21:50) — VALE SEMPRE
+Dollynho 17/12 21:00 (343, long de 16/12 com "Suporte na MA7"): "Perdemos a MA7/EMA7; Mas nos mantemos ACIMA do Suporte Inferior no RSI, portanto, possivelmente é um beartrap! ... Seguimos, aguardando a confirmação para evitar o beartrap." (sem saída). Espelho da regra do short de 09/11 (recuperar a MA7 com RSI ABAIXO do Suporte Inferior não fecha o short).
+- Long aberto com stop na MA7 (/EMA7): se o 343 fechar ABAIXO da MA7 com o RSI ainda ACIMA do Suporte Inferior (~43,6), o trade NÃO fecha. Mensagem: "🚨 Perdemos a MA7/EMA7! ⬇️" + "Mas seguimos ACIMA do Suporte Inferior no RSI: possível beartrap! ↔️" + linha de ação "Mantemos o trade, aguardando a confirmação. ❌ Stop: confirmação ABAIXO da MA7 (valor da próxima vela)."
+- O trade fecha: (a) no fechamento seguinte que CONFIRMAR ABAIXO da MA7 da vela (média dos últimos 6 fechamentos); (b) já no fechamento em que o 343 estiver ABAIXO da MA7 com o RSI ABAIXO de 43,6; (c) fechamento abaixo da entrada (no lucro o stop nunca volta ao prejuízo). Fechou de volta ACIMA da MA7 = "👀 Bear trap na MA7;" ⬆️ e o stop volta a ser a MA7 normal.
+- Short: espelho (perder… recuperar a MA7 com RSI ABAIXO do Suporte Inferior não fecha; já valia desde 09/11).
+- Se ele declarar saída/outro stop, vale o dele.
