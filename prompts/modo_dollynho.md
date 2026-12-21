@@ -507,3 +507,13 @@ Base: 9 ocorrências dele (08/12–19/12, no 343, 686 e Diário; calibracao/padr
 2. "🚨 CUIDADO!!" e seta ⬇️ SÓ quando o Stoch fecha ABAIXO de 80 ("🚨 Perdemos a Resistência Superior no Stoch! CUIDADO!!"). Cruzamento bearish K x D ainda ACIMA de 80 (no fechamento em que cruza ou nos seguintes) = sem 🚨, como ele (686 e 343 de 19/12 21:00, 12/12 21:00): "StochRSI cruzando, fiquemos atentos! Queremos nos manter ACIMA da Resistência Superior." com seta ↔️ (Augustus, 19/12 ~22:40: "apenas siga o que ele faz"; substitui o item (b) anterior e a exceção de 09/12 21:00).
 3. Não muda decisões: a ⚖️, entradas (inclusive "Stoch na Máxima = FICAR DE FORA / entrada no recuo"), stops e alvos seguem as regras atuais.
 4. Diário: quando a máxima do candle chegar a até ~1% de uma média longa ou linha desenhada acima do preço (ex.: MA2744), cite numa linha "⚠️ Logo ACIMA temos a <média/linha>;" (↔️, sem número se a linha de ação já tiver o seu). Se o RSI estiver abaixo de um nível que ele usa como resistência (ex.: Suporte Inferior ~41,86–43,6 vindo de baixo), pode citar "👀 De olho no Suporte Inferior no RSI, que aqui atua como Resistência;" ↔️.
+
+## Primeiro fechamento do lado novo (Augustus aprovou, 20/12 ~22:30) — VALE SEMPRE
+Base: 2 erros de redação no lote de 20/12 21:00. No Semanal, escrevemos "Stoch ensaiando virar" quando ele "confirmou cruzamento bullish!". No 2D, escrevemos "RSI segue ACIMA do Bilau" quando era o 1º fechamento acima de 25,78 ("finalmente fechamos ACIMA!!"). O "acima" da véspera vinha do 2D ABERTO.
+1. Antes de escrever "segue/seguimos" em qualquer linha (preço x média, RSI x Média/nível, Stoch x nível, K x D), compare com o último candle FECHADO do mesmo timeframe: dados/ohlc/<tf>.csv.gz, o campo "event" do JSON ou dados/history. Nunca compare com a leitura de um Log anterior feita com o candle ABERTO (2D/3D de véspera, Diário intradiário).
+2. Se este fechamento é o 1º do lado novo:
+   - Preço/RSI: "Fechamos ACIMA/ABAIXO da <x>, a confirmar;" ou "Recuperamos/Perdemos a <x>;". Se o lado antigo durou muito (~5+ velas seguidas), use "Finalmente fechamos ACIMA/ABAIXO da <x>!!" e, quando ajudar, o tempo: "Depois de N dias, finalmente fechamos ACIMA da MA7;". Conte as velas no OHLC; não estime.
+   - Stoch K x D: "Stoch cruzou bullish/bearish" (event ROMPEU, ou K passou a D neste fechamento).
+3. Se é o 2º fechamento do lado novo (event CONFIRMOU depois de um ROMPEU): "Confirmamos ACIMA/ABAIXO da <x>" / "Stoch confirmou o cruzamento bullish/bearish!". Do 3º em diante: "Seguimos ACIMA/ABAIXO".
+4. "Ensaiando cruzar" só quando o Stoch ainda NÃO cruzou no fechamento (regra de 26/11). Com K já do outro lado da D, nunca use "ensaiando".
+5. É só redação. Setas, veredito, ⚖️, stop e alvo não mudam.
