@@ -59,7 +59,7 @@
       "👀 RSI 44,62: de volta ACIMA do Suporte Inferior (confirma/anula 21:00); Média 37,76",
       "suportes: MA7 47.405 (próx. vela 47.379), EMA7 47.192, MA21 45.925 (stop próx. vela 45.918), Azul das EMAs ~43,5K, fundo 40.782; resistências: EMA21 47.846"
     ],
-    "stop": "Sem trade (20/12 21:00). Próxima entrada long: RSI ACIMA da Média + fechamento ACIMA da MA7 (próx. vela 46.492); short só no padrão (rejeição MA7/EMA7 + RSI rejeitando ~43,6 + Stoch virando) ou se ele declarar.",
+    "stop": "Sem trade (20/12 21:00). Plano 21/12 02:43: REENTRAR LONG seguindo o Dollynho se fechar ACIMA da MA21 (~46.037); stop = fechamento ABAIXO da MA21 da próxima vela. Fechando ABAIXO → fora; long volta a exigir fechamento ACIMA da MA7 com RSI ACIMA da Média.",
     "historico_stop": [
       "18/12 02:43: long 43.976 zerado em 44.800 (+1,87%) — confirmou ABAIXO da MA7 (45.189) após a perda de 17/12 21:00",
       "17/12 19:52: MA7 próx. vela 44.611 → 45.183 (seguindo 'Suporte na MA7' do Dollynho)",
@@ -352,7 +352,7 @@
       "fonte": "calibracao/dollynho/2026-12-15_1409_343m.md"
     },
     "dollynho_15_12_2100": "686: 'Confirmamos a Rejeição da MA7/EMA7; 👀 StochRSI praticamente ZERADO!' | 343: 'Confirmamos também aqui a Rejeição da MA7; Nos mantemos ACIMA da Dourada; StochRSI cruzou bearish, embora ainda ACIMA do Suporte Inferior; Mas nos mantemos de fora, voltamos a aguardar o arrefecimento total do StochRSI ou a recuperação da MA7 que está logo acima.' → ELE ESTÁ FORA (ordem da Dourada não preenchida ou já saiu; não declarou).",
-    "pendencia_seguir_dollynho": "20/12 ~22:27: ele segue long e nós estamos fora desde 19:52. Aguardando decisão do Augustus: reentrar long seguindo ele (stop = fechamento ABAIXO da MA21) ou ficar fora até o nosso gatilho (fechamento ACIMA da MA7 com RSI ACIMA da Média).",
+    "pendencia_seguir_dollynho": "20/12 ~22:30: decidido (recomendação do Claude, Augustus pediu a opinião): reentrar long no fechamento de 21/12 02:43 se o 343 fechar ACIMA da MA21 (~46.037); stop = fechamento ABAIXO da MA21 da próxima vela; RSI < Média vira alerta. Fechando ABAIXO da MA21 → fora. Ver prompts/modo_dollynho.md (Reentrada long de 20/12).",
     "dollynho_16_12_2100": "343: 'Ainda ABAIXO da MA7; Confirmamos ACIMA da Média no RSI!! Vejam a Divergência formada com o último fundo! StochRSI está dando a dica. Mantemos a posição e seguimos!' → ELE ESTÁ POSICIONADO (provável long; entrada não vista — hipótese: Azul ~42,7K em 16/12 14:09 ou 19:52). Divergência dele: fundos de fechamento 05/12 x 16/12 (~43,0K) com RSI ~13 → ~30; nosso campo divergence/divergencia_longa do 343 = null (mín 42.456 não é menor que 40.782).",
     "alvos_dollynho": "🎯 DELE (17/12 14:09): 'Aqui queremos ver uma aceleração do movimento: 🎯 Resistência Superior no RSI; 🎯 Linha Vermelha!' + 'Suporte na MA7.' + Stoch: 'Precisamos nos manter ACIMA da Resistência Superior'. | 🎯 DELE (16/12 22:26. resposta a seguidor 'algum alvo irmão?'): 'Linha vermelha. lá no alto. ~60k' = Linha Vermelha do 343 (linhas_ativas.json; ~60.637 em 16/12 21:00. descendo ~63/dia; +37.9% da entrada 43.976). Alvo do long aberto em 16/12 21:00.",
     "dollynho_17_12_1409": "343: Confirmamos ACIMA da MA21; RSI ACIMA da Resistência Inferior; Stoch na Máxima (manter ACIMA do 80); 🎯 Resistência Superior no RSI (70) e Linha Vermelha; Suporte na MA7; Seguimos (mantém o long).",

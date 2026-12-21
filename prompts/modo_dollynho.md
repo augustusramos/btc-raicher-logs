@@ -517,3 +517,11 @@ Base: 2 erros de redação no lote de 20/12 21:00. No Semanal, escrevemos "Stoch
 3. Se é o 2º fechamento do lado novo (event CONFIRMOU depois de um ROMPEU): "Confirmamos ACIMA/ABAIXO da <x>" / "Stoch confirmou o cruzamento bullish/bearish!". Do 3º em diante: "Seguimos ACIMA/ABAIXO".
 4. "Ensaiando cruzar" só quando o Stoch ainda NÃO cruzou no fechamento (regra de 26/11). Com K já do outro lado da D, nunca use "ensaiando".
 5. É só redação. Setas, veredito, ⚖️, stop e alvo não mudam.
+
+## Reentrada long de 20/12: seguir o long dele (Augustus, 20/12 ~22:30: "o que você acha melhor?" → recomendação do Claude aplicada; ele pode vetar)
+Dollynho 20/12 22:22, em resposta a "segue o long irmão?": "Sim, seguimos! rs". Ele segue no long de 16/12 21:00 (43.976) com "Suporte na MA21" (343, 21:00) e não saiu quando o RSI perdeu a Média do RSI às 19:52 (nós saímos a 45.892). É a 2ª vez neste long que a nossa saída diverge da dele (1ª: 18/12 02:43, reentrada 18/12 14:09).
+- No fechamento do 343 de 21/12 02:43: se fechar ACIMA da MA21 da vela (média dos últimos 20 fechamentos; ~46.037), ⚖️ ABRIR LONG no fechamento. Grave "entrada" long em estado.json com "via": "seguindo o Dollynho ('Sim, seguimos!' 20/12 22:22)". Mensagem: "Voltamos ao long junto com ele, suporte na MA21 (valor)."
+- Se fechar ABAIXO da MA21: sem entrada. "Perdemos a MA21, o suporte dele; seguimos fora." O plano volta ao gatilho normal (ACIMA da MA7 com o RSI ACIMA da Média).
+- Stop do long reaberto: fechamento do 343 ABAIXO da MA21 da PRÓXIMA vela (média dos últimos 20 fechamentos), candle a candle; intracandle não stopa. RSI fechando ABAIXO da Média do RSI NÃO fecha mais este long: é alerta ("RSI segue ABAIXO da Média; atenção!" ⬇️). Isso substitui, para esta posição, o "RSI fechando ABAIXO da Média" da seção de 18/12. O veredito do 343 continua pela Média do RSI (só narração).
+- Alvos dele: 🎯 Linha Vermelha (~60K) e 🎯 RSI 70. Linha de ação: "Mantemos o trade, 🎯 Linha Vermelha. ❌ Suporte na MA21 (valor)."
+- Se ele declarar outro stop, alvo ou saída, seguimos o que ele disser. Se o Augustus vetar esta reentrada, apague esta seção e fique fora.
