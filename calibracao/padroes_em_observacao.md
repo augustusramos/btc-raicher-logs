@@ -76,3 +76,7 @@ Regra (30/11): acumular ocorrências e só perguntar ao Augustus quando estiver 
 | 15/12/2026 21:00 | 686 | 'StochRSI praticamente ZERADO!' com K 2,19 (nossa regra: K 1–5 = 'ainda não zerou') | redação; sem efeito no preço ainda |
 | 'MA7 cruzando bullish a MA77, a confirmar' com gap ~1% e projeção de 2 velas (extensão da regra 26/11 MA7 x MA21 para a MA77) | 19/12 14:09 343 (MA7 46.035 x MA77 46.509, gap −1,0%) | regra 26/11 só cobre MA7 x MA21; regra 01/12 de projeções (citamos '~2 velas') | a conferir 19:52/21:00: cruzou? | 1 |
 | '👀 RSI indo testar a Média' com gap grande (8,5 pts) mas convergindo (RSI caindo, Média subindo) | 19/12 14:09 343 (RSI 59,71→58,33; Média 48,34→49,87) | regra 17/11: gap ≤ ~3 e convergindo | a conferir: RSI testa a Média nos próximos fechamentos? | 1 |
+
+## Agulhada Clássica no 343 (harmonização MA7/MA21/MA77)
+- 20/12/2026 21:00 (343): "harmonização das Médias para uma possível AGULHADA CLÁSSICA nos próximos dias". MA7 46.589 / MA21 45.939 / MA77 46.526 (faixa de 1,4%); MA7 já ACIMA da MA77; falta a MA21 cruzar ACIMA da MA77 (~21 velas com preço parado). Resultado no preço: a conferir.
+- 13/12/2026 21:00 (343, relacionado): "Médias harmonizadas MA7-MA21-MA49, muito bom desde que não percamos a MA49".
