@@ -80,3 +80,8 @@ Regra (30/11): acumular ocorrências e só perguntar ao Augustus quando estiver 
 ## Agulhada Clássica no 343 (harmonização MA7/MA21/MA77)
 - 20/12/2026 21:00 (343): "harmonização das Médias para uma possível AGULHADA CLÁSSICA nos próximos dias". MA7 46.589 / MA21 45.939 / MA77 46.526 (faixa de 1,4%); MA7 já ACIMA da MA77; falta a MA21 cruzar ACIMA da MA77 (~21 velas com preço parado). Resultado no preço: a conferir.
 - 13/12/2026 21:00 (343, relacionado): "Médias harmonizadas MA7-MA21-MA49, muito bom desde que não percamos a MA49".
+- 21/12/2026 08:26 (343): "👀 Agulhamos nas MA7/21/49;" — MA7 46.099 / MA21 46.022 / MA49 46.092 (faixa de 0,17%), preço fechou ABAIXO das três (45.219). Ele leu como agulhada (não como cruzamento bearish). Resultado no preço: a conferir.
+
+## Long mantido ao perder a média de suporte com RSI ACIMA do Suporte Inferior (possível bear trap)
+- 17/12/2026 21:00 (343): perdeu a MA7/EMA7 (suporte declarado) com RSI ACIMA do Suporte Inferior → "possivelmente é um beartrap", manteve. (Virou regra 17/12 ~21:50 só para a MA7.)
+- 21/12/2026 08:26 (343): confirmou ABAIXO da MA21 (suporte declarado 20/12 21:00) com RSI 43,93 ACIMA do Suporte Inferior (43,6) e Stoch K 18 → "manterei a posição... RSI nos indica possível Bear trap", renova compras na Linha Azul. 2ª ocorrência (agora com a MA21). Resultado no preço: a conferir.
