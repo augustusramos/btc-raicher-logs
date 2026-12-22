@@ -81,6 +81,7 @@ Regra (30/11): acumular ocorrências e só perguntar ao Augustus quando estiver 
 - 20/12/2026 21:00 (343): "harmonização das Médias para uma possível AGULHADA CLÁSSICA nos próximos dias". MA7 46.589 / MA21 45.939 / MA77 46.526 (faixa de 1,4%); MA7 já ACIMA da MA77; falta a MA21 cruzar ACIMA da MA77 (~21 velas com preço parado). Resultado no preço: a conferir.
 - 13/12/2026 21:00 (343, relacionado): "Médias harmonizadas MA7-MA21-MA49, muito bom desde que não percamos a MA49".
 - 21/12/2026 08:26 (343): "👀 Agulhamos nas MA7/21/49;" — MA7 46.099 / MA21 46.022 / MA49 46.092 (faixa de 0,17%), preço fechou ABAIXO das três (45.219). Ele leu como agulhada (não como cruzamento bearish). Resultado no preço: a conferir.
+- 22/12/2026 08:26 (343): "🚨 Agulhada Clássica segue sendo possível nas próximas horas!" — MA7 45.183 / MA49 45.859 / MA21 45.936 (faixa de 1,7%), preço 45.438 recuperou a MA7/EMA7, Stoch cruzou bullish saindo do zero. 4ª menção. Resultado no preço: a conferir.
 
 ## Long mantido ao perder a média de suporte com RSI ACIMA do Suporte Inferior (possível bear trap)
 - 17/12/2026 21:00 (343): perdeu a MA7/EMA7 (suporte declarado) com RSI ACIMA do Suporte Inferior → "possivelmente é um beartrap", manteve. (Virou regra 17/12 ~21:50 só para a MA7.)
@@ -91,3 +92,4 @@ Regra (30/11): acumular ocorrências e só perguntar ao Augustus quando estiver 
 
 ## Preço lateralizando com o Stoch zerado = positivo; gatilho na recuperação do Suporte Inferior (20) do Stoch
 - 21/12/2026 21:00 (343, ele long desde 16/12): 'estou satisfeito em ver o preço lateralizar enquanto o StochRSI morre junto com sua Média. Estou com bons auspícios para quando ele recuperar o Suporte Inferior.' Dados: K 0,00 = D 0,00 (3º fechamento zerado), inside bar (mín 44.801 > 44.426). Compara com a regra 28/11 ~22:30 (arrefecimento total = K > D após zerar), que dispara antes do K passar de 20. 1ª ocorrência explícita do 20 como gatilho. Resultado no preço: a conferir (próximos fechamentos do 343).
+- 22/12/2026 08:26 (343): com K 10,25 > D 3,42 (ainda ABAIXO de 20) ele já escreveu '👀 StochRSI cruzou bullish!' em tom positivo, sem esperar o 20 — coincide com a nossa regra do arrefecimento total (entrada long a 45.438).
