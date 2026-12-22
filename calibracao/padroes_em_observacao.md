@@ -85,3 +85,6 @@ Regra (30/11): acumular ocorrências e só perguntar ao Augustus quando estiver 
 ## Long mantido ao perder a média de suporte com RSI ACIMA do Suporte Inferior (possível bear trap)
 - 17/12/2026 21:00 (343): perdeu a MA7/EMA7 (suporte declarado) com RSI ACIMA do Suporte Inferior → "possivelmente é um beartrap", manteve. (Virou regra 17/12 ~21:50 só para a MA7.)
 - 21/12/2026 08:26 (343): confirmou ABAIXO da MA21 (suporte declarado 20/12 21:00) com RSI 43,93 ACIMA do Suporte Inferior (43,6) e Stoch K 18 → "manterei a posição... RSI nos indica possível Bear trap", renova compras na Linha Azul. 2ª ocorrência (agora com a MA21). Resultado no preço: a conferir.
+
+## Stoch cruzando bearish ACIMA de 80 com 🚨/CUIDADO (contradiz a regra 19/12 item 2)
+- 21/12/2026 21:00 (1D, fora): K 85,89 < D 90,72, ainda > 80 → 'StochRSI ainda ACIMA da Resistência Superior, mas cruzou e está ensaiando perdê-la! CUIDADO!' + 🚨 no print. Em 19/12 21:00 e 12/12 21:00 (686/343, long aberto) o mesmo cruzamento acima de 80 veio sem 🚨. Hipótese: com trade aberto/long ele trata como 'atentos'; fora e com o preço já ABAIXO da MA7, vira alerta. 1ª ocorrência. Resultado no preço: a conferir (Diário 22/12).
