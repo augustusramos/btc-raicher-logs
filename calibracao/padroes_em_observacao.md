@@ -88,3 +88,6 @@ Regra (30/11): acumular ocorrências e só perguntar ao Augustus quando estiver 
 
 ## Stoch cruzando bearish ACIMA de 80 com 🚨/CUIDADO (contradiz a regra 19/12 item 2)
 - 21/12/2026 21:00 (1D, fora): K 85,89 < D 90,72, ainda > 80 → 'StochRSI ainda ACIMA da Resistência Superior, mas cruzou e está ensaiando perdê-la! CUIDADO!' + 🚨 no print. Em 19/12 21:00 e 12/12 21:00 (686/343, long aberto) o mesmo cruzamento acima de 80 veio sem 🚨. Hipótese: com trade aberto/long ele trata como 'atentos'; fora e com o preço já ABAIXO da MA7, vira alerta. 1ª ocorrência. Resultado no preço: a conferir (Diário 22/12). → VIROU REGRA (Augustus, 21/12 ~23:15: 'pode fazer já'; prompts/modo_dollynho.md).
+
+## Preço lateralizando com o Stoch zerado = positivo; gatilho na recuperação do Suporte Inferior (20) do Stoch
+- 21/12/2026 21:00 (343, ele long desde 16/12): 'estou satisfeito em ver o preço lateralizar enquanto o StochRSI morre junto com sua Média. Estou com bons auspícios para quando ele recuperar o Suporte Inferior.' Dados: K 0,00 = D 0,00 (3º fechamento zerado), inside bar (mín 44.801 > 44.426). Compara com a regra 28/11 ~22:30 (arrefecimento total = K > D após zerar), que dispara antes do K passar de 20. 1ª ocorrência explícita do 20 como gatilho. Resultado no preço: a conferir (próximos fechamentos do 343).
