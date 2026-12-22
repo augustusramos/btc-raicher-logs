@@ -532,3 +532,10 @@ Dollynho 21/12 08:26 (343): "Senhores, manterei a posição aqui, sobretudo pq o
 - Stop: ele não deu. Mensagem "stop justinho"; nas notas internas, referência = fechamento do 343 ABAIXO da Azul. 🎯 dele: Linha Vermelha (~60K) e RSI 70; primeiro a MA7/EMA7 do 343 (próxima vela).
 - Enquanto não toca: linha de ação "Seguimos fora. Ele segue comprado e renova compras na Linha Azul (valor); entramos junto se chegarmos lá." (1 número). O gatilho de long normal (343 fechando ACIMA da MA7 com o RSI ACIMA da Média, ou arrefecimento total do Stoch) continua valendo; vale o que vier primeiro.
 - Se ele mudar o plano (sair, outro nível, entrar antes), seguimos o que ele disser. Se o Augustus vetar, apague esta seção.
+
+## Stoch cruzando bearish ACIMA de 80 estando FORA = 🚨 CUIDADO (Augustus aprovou, 21/12 ~23:15) — VALE SEMPRE
+Base: Dollynho 21/12 21:00 (Diário, fora, preço já ABAIXO da MA7): "StochRSI ainda ACIMA da Resistência Superior, mas cruzou e está ensaiando perdê-la! CUIDADO!" + 🚨 no print (K 85,89 < D 90,72). Ajusta o item 2 da regra de 19/12 ~22:05:
+- FORA do trade: Stoch com K ABAIXO da D (cruzou no fechamento ou já cruzado) e ainda ACIMA de 80 → "🚨 StochRSI ainda ACIMA da Resistência Superior, mas cruzou e está ensaiando perdê-la! CUIDADO!" com seta ⬇️. Vale para 343, 686, Diário e prazos maiores.
+- COM TRADE LONG ABERTO: segue o item 2 de 19/12 ("StochRSI cruzando, fiquemos atentos! Queremos nos manter ACIMA da Resistência Superior." ↔️, sem 🚨).
+- Stoch fechando ABAIXO de 80 continua "🚨 Perdemos a Resistência Superior no Stoch! CUIDADO!!" ⬇️ em qualquer caso.
+- Só redação e seta: não muda ⚖️, entrada, stop nem alvo. O veredito pode levar a ressalva "(Stoch cruzou acima de 80)" quando ajudar.
