@@ -539,3 +539,10 @@ Base: Dollynho 21/12 21:00 (Diário, fora, preço já ABAIXO da MA7): "StochRSI 
 - COM TRADE LONG ABERTO: segue o item 2 de 19/12 ("StochRSI cruzando, fiquemos atentos! Queremos nos manter ACIMA da Resistência Superior." ↔️, sem 🚨).
 - Stoch fechando ABAIXO de 80 continua "🚨 Perdemos a Resistência Superior no Stoch! CUIDADO!!" ⬇️ em qualquer caso.
 - Só redação e seta: não muda ⚖️, entrada, stop nem alvo. O veredito pode levar a ressalva "(Stoch cruzou acima de 80)" quando ajudar.
+
+## Possível Agulhada Clássica no 343 e RSI colado no 70 (Augustus aprovou, 22/12 ~20:05) — VALE SEMPRE, SÓ NARRAÇÃO
+Base: 5 menções dele à Agulhada Clássica no 343 (20/12 21:00, 21/12 08:26, 22/12 08:26 e 19:52 "QED, AGULHADA CLÁSSICA NESTE CANDLE!!!"; calibracao/padroes_em_observacao.md); as anteriores antecederam a alta de ~7,6% a partir de ~45,1K.
+1. **Possível Agulhada Clássica:** quando, no 343m.json, `projecoes.cruzamentos` mostrar a MA7 cruzando para cima a MA21 E a MA77 em até ~3 velas (`velas_para_cruzar_preco_parado` ≤ 3 nos dois pares), depois de um candle que fechou ACIMA das três médias (MA7, MA21, MA77), a linha de projeção vira "🚨 Possível Agulhada Clássica!" ⬆️ (no lugar de "👀 Se o preço ficar aqui, a MA7 cruza a MA21..."). Espelho para baixo: "🚨 Possível Agulhada bearish!" ⬇️ (a confirmar com ele; usar só se as três cruzarem para baixo).
+2. **QED:** só quando a MA7 já tiver cruzado de fato ACIMA da MA21 e da MA77 nos dados do fechamento (MA7 > MA21 e MA7 > MA77): "QED, Agulhada Clássica!" ⬆️. Não repetir nos fechamentos seguintes.
+3. **RSI colado no 70:** RSI do timeframe entre ~66 e 70 (a até ~4 pontos da Resistência Superior, vindo de baixo) = "Estamos imediatamente ABAIXO da Resistência Superior no RSI; queremos ver um breakout aqui!!" ↔️ (no lugar de citar o 70 só como 🎯). Fechou ≥ 70 = "QED, breakout da Resistência Superior no RSI!" ⬆️.
+4. Não muda ⚖️, entrada, stop, alvo nem veredito.
