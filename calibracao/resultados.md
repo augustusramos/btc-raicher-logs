@@ -23,9 +23,10 @@ Atualizar SEMPRE que um trade fechar (regra em prompts/modo_dollynho.md).
 | 13 | long | 15/12 08:26, 44.220 (toque na Dourada, ordem do Dollynho) | 16/12 02:43, 44.887 (zerado seguindo ele: fora, aguardando arrefecimento/MA7) | +1,51% | seguindo o Dollynho |
 | 14 | long | 16/12 21:00, 43.976 (seguindo o Dollynho) | 18/12 02:43, 44.800 (stop: confirmou ABAIXO da MA7 após possível beartrap) | +1,87% | seguindo o Dollynho; máx do trade 46.447 (+5,6%) |
 | 15 | long | 18/12 14:09, 45.220 (reentrada seguindo o Dollynho) | 20/12 19:52, 45.892 (stop pela baliza: RSI fechou ABAIXO da Média) | +1,48% | seguindo a baliza dele (Média do RSI); máx do trade 47.444 (+4,9%) |
+| 16 | long | 22/12 08:26, 45.438 (arrefecimento total do Stoch) | 23/12 19:52, 46.931 (stop: confirmou ABAIXO da MA7 após possível beartrap) | +3,28% | Dollynho segue long desde 16/12; máx do trade 49.537 (+9,0%) |
 
-**Resumo (03/11–18/12):** 14 trades; 5 ganhos, 9 perdas. Soma ~+27,0% (est.), quase toda dos shorts de 03/11 e 01/12 e do long de 05/12.
-Sem o trade 1: +7,7% em 13 trades. Perda média −1,58%; maior perda −4,19% (long de 03/12).
+**Resumo (03/11–23/12):** 16 trades; 7 ganhos, 9 perdas. Soma ~+31,8% (est.), quase toda dos shorts de 03/11 e 01/12 e do long de 05/12.
+Sem o trade 1: +12,5% em 15 trades. Perda média −1,58%; maior perda −4,19% (long de 03/12).
 
 ## Trades do Dollynho (343, pelos posts)
 | Lado | Entrada | Saída | Resultado | Fonte |
