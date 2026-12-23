@@ -546,3 +546,11 @@ Base: 5 menções dele à Agulhada Clássica no 343 (20/12 21:00, 21/12 08:26, 2
 2. **QED:** só quando a MA7 já tiver cruzado de fato ACIMA da MA21 e da MA77 nos dados do fechamento (MA7 > MA21 e MA7 > MA77): "QED, Agulhada Clássica!" ⬆️. Não repetir nos fechamentos seguintes.
 3. **RSI colado no 70:** RSI do timeframe entre ~66 e 70 (a até ~4 pontos da Resistência Superior, vindo de baixo) = "Estamos imediatamente ABAIXO da Resistência Superior no RSI; queremos ver um breakout aqui!!" ↔️ (no lugar de citar o 70 só como 🎯). Fechou ≥ 70 = "QED, breakout da Resistência Superior no RSI!" ⬆️.
 4. Não muda ⚖️, entrada, stop, alvo nem veredito.
+
+## Long: seguir o que o Dollynho está fazendo (Augustus, 23/12 ~20:30: "siga o que ele está fazendo" / "faça o que ele está fazendo") — VALE SEMPRE
+Origem: 23/12 19:52 nós zeramos o long de 45.438 (+3,28%) na confirmação ABAIXO da MA7; ele seguiu long ("Nosso principal obstáculo é a EMA77; Mas nos mantemos ACIMA da MA77 e agora acima da EMA7"). 3ª saída nossa antes dele no long de 16/12.
+- Long reaberto no fechamento do 343 de 23/12 19:52 (46.931), estado.json 343m.entrada.
+- Enquanto ele estiver comprado, o nosso long segue o dele: só fecha quando ele anunciar saída/stop, ou num stop que ele declarar. Nossas regras de stop na MA7/MA21/baliza (inclusive 17/12 e o aperto de 02/12) viram ALERTA na mensagem, não saída. Ex.: "🚨 Perdemos a MA7! ⬇️" + "Mas a EMA7 e a MA77 seguram, como ele quer; ↔️".
+- Sem stop dele: "stop justinho" na mensagem; nas notas internas, referência = fechamento ABAIXO da EMA7 E da MA77 do 343 (os apoios que ele citou) → alerta forte e conferir o post dele.
+- Linha de ação: "Mantemos o trade junto com ele, 🎯 Resistência Superior no RSI e Linha Vermelha. Stop justinho." Obstáculo imediato: EMA77.
+- Quando ele estiver fora, valem as regras normais de entrada/saída. Se ele declarar outro stop, alvo ou saída, seguimos o que ele disser.
