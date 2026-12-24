@@ -106,3 +106,9 @@ Regra (30/11): acumular ocorrências e só perguntar ao Augustus quando estiver 
 
 ## RSI abaixo do Suporte Inferior vindo de baixo no Diário = "Suporte Inferior atuando como Resistência"
 - 23/12/2026 21:00 (Diário): RSI 41,32 (Suporte Inferior do print 41,86), acima da Média 33,30. Ele: "Suporte Inferior atuando como Resistência no RSI, precisamos nos manter ACIMA da Média!". Já previsto como opcional na regra 19/12 item 4; nós omitimos.
+
+## RSI com a Média "bastante próxima" (≈4 pts) com long aberto = "precisamos nos manter ACIMA"
+- 23/12/2026 21:00 (343, long): RSI 55,03, Média 50,71. Ele: "Média do RSI já bastante próxima, precisamos nos manter ACIMA;". Mesma ideia no Diário do mesmo lote ("precisamos nos manter ACIMA da Média!"). Regra 17/11 só cobria diferença ≤ ~3 pts ("RSI indo testar a Média"). 1ª ocorrência no 343 com essa redação.
+
+## 686: ele cita a MA7/EMA7 em vez da baliza EMA21
+- 23/12/2026 21:00 (686): "Aqui nos mantemos ACIMA da MA7/EMA7;" — sem citar a EMA21 (baliza declarada em 25/11). Observar se a baliza do 686 voltou a ser a MA7/EMA7.
