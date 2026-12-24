@@ -100,3 +100,9 @@ Regra (30/11): acumular ocorrências e só perguntar ao Augustus quando estiver 
 
 ## Stoch no 50 chamado de "Resistência Inferior" (vindo de baixo)
 - 23/12/2026 21:00 (3D): Stoch K 53,47 rompeu o 50 subindo. Ele: "StochRSI ganhou a Resistência Inferior" (rótulo "RESISTÊNCIA INFERIOR" no 50 do print). Nós: "Stoch rompeu o Suporte Superior". 1ª ocorrência registrada; comparar com 22/12 19:52 (ele "breakout do Suporte Inferior do StochRSI" no 20) e com usos de "Suporte Superior" no Stoch.
+
+## Stoch K ≈ D acima de 80, fora do trade = só 👀 (sem 🚨)
+- 23/12/2026 21:00 (Diário, fora): K 85,06 < D 85,61 (colados, 2º fechamento depois do cruzamento de 21/12), acima de 80. Ele: sem texto, só "ACIMA" + 👀 no print. Nós: 🚨 CUIDADO (regra 21/12). Contraste com 21/12 21:00 (K 85,89 < D 90,72, no fechamento do cruzamento): ele 🚨 CUIDADO. 1ª ocorrência.
+
+## RSI abaixo do Suporte Inferior vindo de baixo no Diário = "Suporte Inferior atuando como Resistência"
+- 23/12/2026 21:00 (Diário): RSI 41,32 (Suporte Inferior do print 41,86), acima da Média 33,30. Ele: "Suporte Inferior atuando como Resistência no RSI, precisamos nos manter ACIMA da Média!". Já previsto como opcional na regra 19/12 item 4; nós omitimos.
