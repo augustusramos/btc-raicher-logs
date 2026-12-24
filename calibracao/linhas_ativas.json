@@ -296,6 +296,25 @@
       "visto_em": "2026-12-05",
       "fonte": "print 343 de 05/12/2026 08:26 (calibracao/dollynho/2026-12-05_0826_343m_print.png); medida por pixel no print do celular (eixo ~22,2 $/px; caixa 43.814 conferida); ~−77/dia; erro ~±0,5% | 1ª aparição sem nome no print 343 de 05/12 01:13 (azul ~43,6K)",
       "papel": "'Fechamos ACIMA da Azul das EMAs' (05/12 08:26): suporte logo abaixo da Dourada Pontilhada; pavios de 04/12 21:00 e 05/12 08:26 furaram e fecharam ACIMA | 05/12 14:09: 'Fechamos ABAIXO da Linha AZUL' (alias 'Linha AZUL'); print 14:34 confirma ~43,6K no candle de 14:09"
+    },
+    {
+      "nome": "Linha Amarela (343)",
+      "autor": "dollynho",
+      "tf": "343m",
+      "p1": [
+        "2026-12-16 03:43",
+        50769
+      ],
+      "p2": [
+        "2026-12-23 05:10",
+        50181
+      ],
+      "visto_em": "2026-12-24",
+      "fonte": "print 343 de 24/12/2026 14:10 (calibracao/dollynho/2026-12-24_1409_343m_print.png); medida por pixel, escala log (52.000/48.600/46.400 no eixo), ~83/dia; ~50,07K às 14:09 de 24/12 (máx 49.917 a ~0,3%). Pode ser a mesma Downtrend de Agulhadas/Linha Vermelha do Diário (~49,8–50,0K no mesmo horário), desenhada no 343; registrada à parte até confirmar",
+      "papel": "'🎅 Estamos quase a tocar a Linha Amarela!!' (24/12 14:09); print: 'ABAIXO DA LINHA AMARELA' — resistência imediata do long",
+      "aliases": [
+        "Linha Amarela"
+      ]
     }
   ]
 }
