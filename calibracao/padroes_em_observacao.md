@@ -97,3 +97,6 @@ Regra (30/11): acumular ocorrências e só perguntar ao Augustus quando estiver 
 
 ## Stoch cruzando bearish ABAIXO de 80 com long aberto = só 👀 (sem 🚨/CUIDADO)
 - 23/12/2026 08:26 (343, long desde 16/12, Agulhada recém-confirmada): K 64,75 < D 69,92, a perna subiu até ~79 sem romper o 80. Ele: nenhuma linha de texto sobre o Stoch, só 👀 no print. Nós escrevemos '🚨 Stoch cruzou bearish sem romper a Resistência Superior! CUIDADO!! ⬇️' (regra 'cruzou de fato = 🚨'). Compara com 19/12 (cruzamento acima de 80 com long = 'fiquemos atentos', sem 🚨). 1ª ocorrência abaixo de 80. Resultado no preço: a conferir (14:09).
+
+## Stoch no 50 chamado de "Resistência Inferior" (vindo de baixo)
+- 23/12/2026 21:00 (3D): Stoch K 53,47 rompeu o 50 subindo. Ele: "StochRSI ganhou a Resistência Inferior" (rótulo "RESISTÊNCIA INFERIOR" no 50 do print). Nós: "Stoch rompeu o Suporte Superior". 1ª ocorrência registrada; comparar com 22/12 19:52 (ele "breakout do Suporte Inferior do StochRSI" no 20) e com usos de "Suporte Superior" no Stoch.
