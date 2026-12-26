@@ -1,0 +1,410 @@
+{
+ "tf": "2W",
+ "bar_open": "2026-12-07T00:00:00+00:00",
+ "bar_close": "2026-12-21T00:00:00+00:00",
+ "open": 46384.76,
+ "high": 51085.8,
+ "low": 42455.93,
+ "close": 46406.22,
+ "change_pct": 0.0,
+ "bars_available": 401,
+ "mas": {
+  "ma7": {
+   "value": 68129.76,
+   "dist_pct": -31.89,
+   "touched_wick": false,
+   "pos": "ABAIXO",
+   "event": null
+  },
+  "ma21": {
+   "value": 69520.51,
+   "dist_pct": -33.25,
+   "touched_wick": false,
+   "pos": "ABAIXO",
+   "event": null
+  },
+  "ma49": {
+   "value": 85788.06,
+   "dist_pct": -45.91,
+   "touched_wick": false,
+   "pos": "ABAIXO",
+   "event": null
+  },
+  "ma77": {
+   "value": 79994.88,
+   "dist_pct": -41.99,
+   "touched_wick": false,
+   "pos": "ABAIXO",
+   "event": null
+  },
+  "ma200": {
+   "value": 46966.74,
+   "dist_pct": -1.19,
+   "touched_wick": true,
+   "pos": "ABAIXO",
+   "event": "CONFIRMOU ABAIXO"
+  },
+  "ma231": {
+   "value": 41492.63,
+   "dist_pct": 11.84,
+   "touched_wick": false,
+   "pos": "ACIMA",
+   "event": null
+  },
+  "ma343": {
+   "value": 28477.13,
+   "dist_pct": 62.96,
+   "touched_wick": false,
+   "pos": "ACIMA",
+   "event": null
+  },
+  "ema7": {
+   "value": 61296.88,
+   "dist_pct": -24.29,
+   "touched_wick": false,
+   "pos": "ABAIXO",
+   "event": null
+  },
+  "ema21": {
+   "value": 70595.43,
+   "dist_pct": -34.26,
+   "touched_wick": false,
+   "pos": "ABAIXO",
+   "event": null
+  },
+  "ema49": {
+   "value": 75529.78,
+   "dist_pct": -38.56,
+   "touched_wick": false,
+   "pos": "ABAIXO",
+   "event": null
+  },
+  "ema77": {
+   "value": 72524.13,
+   "dist_pct": -36.01,
+   "touched_wick": false,
+   "pos": "ABAIXO",
+   "event": null
+  },
+  "ema231": {
+   "value": 48699.97,
+   "dist_pct": -4.71,
+   "touched_wick": true,
+   "pos": "ABAIXO",
+   "event": "CONFIRMOU ABAIXO"
+  },
+  "ema343": {
+   "value": 34371.12,
+   "dist_pct": 35.02,
+   "touched_wick": false,
+   "pos": "ACIMA",
+   "event": null
+  }
+ },
+ "support_mas": [
+  "ma231",
+  "ema343",
+  "ma343"
+ ],
+ "resistance_mas": [
+  "ma200",
+  "ema231",
+  "ema7"
+ ],
+ "ladder_below": [
+  [
+   "ma231",
+   41492.63
+  ],
+  [
+   "ema343",
+   34371.12
+  ],
+  [
+   "ma343",
+   28477.13
+  ]
+ ],
+ "ladder_above": [
+  [
+   "ma200",
+   46966.74
+  ],
+  [
+   "ema231",
+   48699.97
+  ],
+  [
+   "ema7",
+   61296.88
+  ],
+  [
+   "ma7",
+   68129.76
+  ],
+  [
+   "ma21",
+   69520.51
+  ],
+  [
+   "ema21",
+   70595.43
+  ],
+  [
+   "ema77",
+   72524.13
+  ],
+  [
+   "ema49",
+   75529.78
+  ],
+  [
+   "ma77",
+   79994.88
+  ],
+  [
+   "ma49",
+   85788.06
+  ]
+ ],
+ "wick_touches": [
+  "ma200",
+  "ema231"
+ ],
+ "ma_crosses": [
+  {
+   "par": "MA7 x MA21",
+   "event": "PERDEU (confirma/anula na proxima vela)",
+   "ma7_pos": "ABAIXO",
+   "gap_pct": -2.0,
+   "cruzando": false,
+   "direcao": "bearish"
+  }
+ ],
+ "cruzes_rs2": [
+  {
+   "cruz": "amarela",
+   "par": "MA21 x MA77",
+   "nova_no_fechamento": false,
+   "ultima": {
+    "quando": "2026-08-17 00:00:00+00:00",
+    "sentido": "bearish",
+    "valor": 74697.42,
+    "velas_atras": 8
+   }
+  },
+  {
+   "cruz": "branca",
+   "par": "MA77 x MA231",
+   "nova_no_fechamento": false,
+   "ultima": null
+  }
+ ],
+ "projecoes": {
+  "base": "preço parado no último fechamento",
+  "ma7_proxima_vela": 62693.91,
+  "cruzamentos": [
+   {
+    "par": "MA7 x MA21",
+    "MA_curta_esta": "ABAIXO",
+    "velas_para_cruzar_preco_parado": null,
+    "preco_para_cruzar_na_proxima": 104873.19,
+    "distancia_pct": 125.99
+   },
+   {
+    "par": "MA7 x MA77",
+    "MA_curta_esta": "ABAIXO",
+    "velas_para_cruzar_preco_parado": null,
+    "preco_para_cruzar_na_proxima": 180108.33,
+    "distancia_pct": 288.11
+   },
+   {
+    "par": "MA7 x MA343",
+    "MA_curta_esta": "ACIMA",
+    "velas_para_cruzar_preco_parado": null,
+    "preco_para_cruzar_na_proxima": null,
+    "distancia_pct": null
+   },
+   {
+    "par": "MA21 x MA77",
+    "MA_curta_esta": "ABAIXO",
+    "velas_para_cruzar_preco_parado": null,
+    "preco_para_cruzar_na_proxima": 387004.95,
+    "distancia_pct": 733.95
+   },
+   {
+    "par": "MA77 x MA231",
+    "MA_curta_esta": "ACIMA",
+    "velas_para_cruzar_preco_parado": null,
+    "preco_para_cruzar_na_proxima": null,
+    "distancia_pct": null
+   }
+  ]
+ },
+ "rsi": {
+  "value": 32.25,
+  "ma": 42.91,
+  "vs_ma": {
+   "pos": "ABAIXO",
+   "event": null
+  },
+  "vs_50": {
+   "pos": "ABAIXO",
+   "event": null
+  },
+  "levels_auto": [
+   {
+    "value": 36.84,
+    "strength": 0.158,
+    "name": "Resistencia Inferior"
+   },
+   {
+    "value": 41.17,
+    "strength": 0.13,
+    "name": "Resistencia Inferior"
+   },
+   {
+    "value": 47.45,
+    "strength": 0.205,
+    "name": "Resistencia Inferior"
+   },
+   {
+    "value": 54.67,
+    "strength": 0.194,
+    "name": "Resistencia Superior"
+   },
+   {
+    "value": 59.33,
+    "strength": 0.163,
+    "name": "Resistencia Superior"
+   },
+   {
+    "value": 63.8,
+    "strength": 0.15,
+    "name": "Resistencia Superior"
+   }
+  ],
+  "levels_known": {
+   "72.86": 72.86,
+   "Resistencia Superior": 70.0,
+   "Linha 50": 50.0,
+   "Suporte Inferior (aprox)": 43.6,
+   "Regiao dos Traps": 40.54,
+   "Dips historicos": 35.74,
+   "30": 30.0,
+   "23.67": 23.67
+  },
+  "level_events": {
+   "36.84": {
+    "pos": "ABAIXO",
+    "event": "CONFIRMOU ABAIXO"
+   },
+   "41.17": {
+    "pos": "ABAIXO",
+    "event": null
+   },
+   "47.45": {
+    "pos": "ABAIXO",
+    "event": null
+   },
+   "54.67": {
+    "pos": "ABAIXO",
+    "event": null
+   },
+   "59.33": {
+    "pos": "ABAIXO",
+    "event": null
+   },
+   "63.8": {
+    "pos": "ABAIXO",
+    "event": null
+   }
+  },
+  "nearest_above": {
+   "value": 36.84,
+   "strength": 0.158,
+   "name": "Resistencia Inferior"
+  },
+  "nearest_below": null,
+  "reset_level": 36.84,
+  "bars_since_reset": 0,
+  "calibration": [],
+  "known_level_events": {
+   "72.86": {
+    "pos": "ABAIXO",
+    "event": null
+   },
+   "Resistencia Superior": {
+    "pos": "ABAIXO",
+    "event": null
+   },
+   "Linha 50": {
+    "pos": "ABAIXO",
+    "event": null
+   },
+   "Suporte Inferior (aprox)": {
+    "pos": "ABAIXO",
+    "event": null
+   },
+   "Regiao dos Traps": {
+    "pos": "ABAIXO",
+    "event": null
+   },
+   "Dips historicos": {
+    "pos": "ABAIXO",
+    "event": "CONFIRMOU ABAIXO"
+   },
+   "30": {
+    "pos": "ACIMA",
+    "event": null
+   },
+   "23.67": {
+    "pos": "ACIMA",
+    "event": null
+   }
+  },
+  "known_nearest_above": [
+   "Dips historicos",
+   35.74
+  ],
+  "known_nearest_below": [
+   "30",
+   30.0
+  ],
+  "in_traps_zone": false,
+  "divergence": null,
+  "divergencia_longa": null
+ },
+ "stoch": {
+  "k": 2.31,
+  "d": 23.56,
+  "cross": null,
+  "k_vs_d": {
+   "pos": "ABAIXO",
+   "event": null
+  },
+  "zone": "ZERADO",
+  "levels": {
+   "Suporte Inferior": {
+    "pos": "ABAIXO",
+    "event": "PERDEU (confirma/anula na proxima vela)"
+   },
+   "Suporte Superior": {
+    "pos": "ABAIXO",
+    "event": null
+   },
+   "Resistencia Superior": {
+    "pos": "ABAIXO",
+    "event": null
+   }
+  }
+ },
+ "horizontal_levels": {
+  "Fundo 2025-NOV": {
+   "value": 80537,
+   "dist_pct": -42.38,
+   "pos": "ABAIXO",
+   "event": null
+  }
+ }
+}
