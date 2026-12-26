@@ -112,3 +112,6 @@ Regra (30/11): acumular ocorrências e só perguntar ao Augustus quando estiver 
 
 ## 686: ele cita a MA7/EMA7 em vez da baliza EMA21
 - 23/12/2026 21:00 (686): "Aqui nos mantemos ACIMA da MA7/EMA7;" — sem citar a EMA21 (baliza declarada em 25/11). Observar se a baliza do 686 voltou a ser a MA7/EMA7.
+
+## Fechamento colado (≤ ~0,3%) em linha desenhada = ainda do lado antigo
+- 25/12/2026 21:00 (Diário): fechamento 49.876, Linha Vermelha 49.859 pelo alvos.py e ~49,86K remedida no print dele (+0,03%, dentro do erro). Ele: "QED, Linha Vermelha fazendo o seu papel: Fechamos ABAIXO dela". Nós: "🚨 Recuperamos a Linha Vermelha, por pouco". Na 1ª ocorrência, a proposta é tratar fechamento a até ~0,3% de linha manual como teste ("Fechamos colados na Linha Vermelha, principal Resistência aqui"), não como rompimento. Ver se ele repete. Comparar com 25/12 08:26 (343 fechou +0,5% acima da Linha Amarela: ele "🚨 Fechamos ACIMA"). Preço depois: a conferir no Diário de 26/12.
