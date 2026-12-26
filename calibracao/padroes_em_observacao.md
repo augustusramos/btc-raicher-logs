@@ -115,3 +115,9 @@ Regra (30/11): acumular ocorrências e só perguntar ao Augustus quando estiver 
 
 ## Fechamento colado (≤ ~0,3%) em linha desenhada = ainda do lado antigo
 - 25/12/2026 21:00 (Diário): fechamento 49.876, Linha Vermelha 49.859 pelo alvos.py e ~49,86K remedida no print dele (+0,03%, dentro do erro). Ele: "QED, Linha Vermelha fazendo o seu papel: Fechamos ABAIXO dela". Nós: "🚨 Recuperamos a Linha Vermelha, por pouco". Na 1ª ocorrência, a proposta é tratar fechamento a até ~0,3% de linha manual como teste ("Fechamos colados na Linha Vermelha, principal Resistência aqui"), não como rompimento. Ver se ele repete. Comparar com 25/12 08:26 (343 fechou +0,5% acima da Linha Amarela: ele "🚨 Fechamos ACIMA"). Preço depois: a conferir no Diário de 26/12.
+
+## RSI do 343 abaixo do 70 com long aberto = "Ficamos devendo um toque na Resistência Superior"
+- 24/12/2026 14:09 e 21:00, 25/12/2026 21:00 (343, long): ele trata o 70 como dívida/alvo ("Seguimos devendo um toque..." / "Ficamos devendo um toque na Resistência Superior;"). Nós: "RSI segue ACIMA da Média". 3 ocorrências; faltam a 4ª e a conferência no preço (o RSI tocar 70 depois).
+
+## RSI recuando para a Média com long aberto = "Queremos ver um bounce na Média a partir daqui" + "Suporte na Média do RSI"
+- 25/12/2026 21:00 (343): RSI 64,32 x Média 61,65 (2,7 pts), Stoch perdendo o 80. Ele: "Queremos ver um bounce na Média a partir daqui." e "Suporte na Média do RSI e na MA7/EMA7." Parecido com a baliza de 18/12 (Média do RSI). 1ª ocorrência com essa redação.
