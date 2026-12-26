@@ -121,3 +121,6 @@ Regra (30/11): acumular ocorrências e só perguntar ao Augustus quando estiver 
 
 ## RSI recuando para a Média com long aberto = "Queremos ver um bounce na Média a partir daqui" + "Suporte na Média do RSI"
 - 25/12/2026 21:00 (343): RSI 64,32 x Média 61,65 (2,7 pts), Stoch perdendo o 80. Ele: "Queremos ver um bounce na Média a partir daqui." e "Suporte na Média do RSI e na MA7/EMA7." Parecido com a baliza de 18/12 (Média do RSI). 1ª ocorrência com essa redação.
+
+## Long aberto com Stoch descendo até o 20 = favorável ("testando o Suporte Inferior... queremos um cruzamento bullish daqui")
+- 21/12/2026 08:26 (343): "o StochRSI já arrefeceu bastante" sustentando o long. 26/12/2026 08:26 (343): "Com o StochRSI já bastante arrefecido, nos mantemos" (K 38,26). 26/12/2026 14:09 (343): "StochRSI testando o Suporte Inferior. Seria bom ver um cruzamento bullish a partir daqui. É o que queremos!" (K 24,64 < D 38,02). Nós escrevemos ⬇️ ("perdeu o Suporte Superior" / "indo testar o Suporte Inferior"). 3 ocorrências; proposta futura: com long aberto e Stoch descendo para o 20 sem perder o suporte da posição, seta ↔️ e frase "StochRSI testando o Suporte Inferior; queremos um cruzamento bullish daqui!". Preço depois: a conferir (343 de 26/12 19:52 em diante).
