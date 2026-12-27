@@ -13,6 +13,11 @@ Não é recomendação; os níveis saem dos dados, nunca de memória. Horários 
    - Zona 1 (recuo): de min(MA21 343, EMA21 343, EMA7 3D) até max(EMA1617 2D, EMA21 1D). Se a faixa ficar maior que ~1,5%, use só as médias a até 1% umas das outras em torno da MA21/EMA21 do 343.
    - Zona 2 (última linha): de MA77 686 até EMA77 343 (suportes declarados pelo Dollynho em 26/12; se estado.json trouxer outro suporte dele no 343/686, use o dele).
    - Stop de referência de cada zona: fechamento do 343 ABAIXO da EMA77 do 343 (zona 1); fechamento do 343 ABAIXO da MA77 do 686 / MA49 do 343, o que estiver mais perto abaixo (zona 2).
+4b. ENTRADAS DECLARADAS PELO DOLLYNHO (resposta 26/12 22:07 a "vê alguma reentrada boa?": "Na MA77, mas se chegar na Linha CIANO seria o ideal."; estado.json 343m.reentrada_dollynho):
+   - Nível D1 = MA77 do 686 (valor atual de dados/686m.json; 47,9K em 26/12). Ele não disse o timeframe; o suporte declarado dele no 686 é a MA77. Cite também a MA77 do 343 (46,7K em 26/12) como a outra leitura possível.
+   - Nível D2 (ideal) = Linha Ciano (343, dez) pelo python -m raicher.alvos --dados dados no horário (~44,9K em 26/12 21:00, descendo ~415/dia; medida PROVISÓRIA).
+   - Toque (mínima ≤ nível + 0,1%) em D1, na MA77 do 343 ou em D2 = alerta tipo "DOLLY-MA77-686", "DOLLY-MA77-343" ou "DOLLY-CIANO", com a frase dele. Esses vêm antes dos demais no texto.
+   Se ele declarar outra entrada (Logs, estado.json, placar), use a dele.
 5. Verifique, nesta ordem (vale o que acontecer; pode haver mais de um):
    A. TOQUE NA ZONA 1 ou 2: a mínima do 343 em formação (aovivo timeframes.343m.agora.low) ou do último 343 fechado (ultimo_fechado.low) chegou à zona (≤ topo da zona + 0,1%). Só alerte se o último fechamento do 343 NÃO estiver ABAIXO do stop de referência da zona (zona ainda válida).
    B. CONFIRMAÇÃO (só no fechamento do 343): último 343 fechado ACIMA da MA7 do 343 E RSI ACIMA da Média do RSI (dados/343m.json), depois de um fechamento anterior ABAIXO da MA7.

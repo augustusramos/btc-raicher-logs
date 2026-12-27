@@ -334,6 +334,25 @@
    "aliases": [
     "Downtrend Vinho"
    ]
+  },
+  {
+   "nome": "Linha Ciano (343, dez)",
+   "autor": "dollynho",
+   "tf": "343m",
+   "p1": [
+    "2026-12-14 12:00",
+    50325
+   ],
+   "p2": [
+    "2026-12-24 21:00",
+    45700
+   ],
+   "visto_em": "2026-12-26",
+   "fonte": "print 343 de 26/12/2026 21:28 (calibracao/dollynho/2026-12-26_2100_343m_print.png); linha ciano sólida descendente, medida por pixel (escala log, eixo 50.050/48.700/47.000/46.500); ~44,9K às 21:00 de 26/12, descendo ~415/dia. PROVISÓRIA: medida com 2 pontos de um print pequeno; conferir no próximo print",
+   "papel": "'Na MA77, mas se chegar na Linha CIANO seria o ideal.' (resposta 26/12 22:07 a 'vê alguma reentrada boa?') — entrada long ideal dele",
+   "aliases": [
+    "Linha CIANO"
+   ]
   }
  ]
 }
