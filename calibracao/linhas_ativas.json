@@ -1,320 +1,339 @@
 {
-  "_sobre": "Linhas inclinadas ATIVAS (desenhadas pelo Dollynho/Raicher). Cada linha = reta em escala log entre p1 e p2 (data/hora Brasília, preço). O valor de hoje é calculado a cada Log por raicher/alvos.py. Ao receber print novo: atualizar p1/p2 (medir 2 pontos da linha) e visto_em. Nenhuma linha é removida automaticamente (regra de remoção em discussão, 26/11).",
-  "linhas": [
-    {
-      "nome": "Linha Vermelha",
-      "autor": "dollynho",
-      "tf": "343m",
-      "p1": [
-        "2026-11-19 03:07",
-        62397
-      ],
-      "p2": [
-        "2026-11-29 18:54",
-        61721
-      ],
-      "visto_em": "2026-11-27",
-      "fonte": "print 343 de 27/11/2026 08:45 (post 2126281231910437356, HYIRgQqW4AADZKE; medido por pixel no Chrome, eixo 0.52 px, conferência preço atual 61747 x 61749)",
-      "papel": "alvo do short de 03/11 (atingido 15/11), depois suporte/resistência; citada como 'Linha Vermelha'"
-    },
-    {
-      "nome": "Linha Ciano",
-      "autor": "dollynho",
-      "tf": "343m",
-      "p1": [
-        "2026-11-19 08:48",
-        61804
-      ],
-      "p2": [
-        "2026-12-01 03:35",
-        61060
-      ],
-      "visto_em": "2026-11-27",
-      "fonte": "print 343 de 27/11/2026 08:45 (post 2126281231910437356, HYIRgQqW4AADZKE; medido por pixel no Chrome, eixo 0.52 px, conferência preço atual 61747 x 61749)",
-      "papel": "paralela abaixo da Vermelha; 'Linha Ciano'"
-    },
-    {
-      "nome": "Linha Branca",
-      "autor": "dollynho",
-      "tf": "343m",
-      "p1": [
-        "2026-11-19 03:07",
-        57815
-      ],
-      "p2": [
-        "2026-11-30 23:19",
-        57311
-      ],
-      "visto_em": "2026-11-27",
-      "fonte": "print 343 de 27/11/2026 08:45 (post 2126281231910437356, HYIRgQqW4AADZKE; medido por pixel no Chrome, eixo 0.52 px, conferência preço atual 61747 x 61749)",
-      "papel": "destino ~57K em 20/11 ('QED! Chegamos na Linha Branca'); 🎯 1 do short de 24/11; suporte intermediário desde 25/11 08:26"
-    },
-    {
-      "nome": "Linha Branca Pontilhada",
-      "autor": "dollynho",
-      "tf": "343m",
-      "p1": [
-        "2026-11-22 18:45",
-        57740
-      ],
-      "p2": [
-        "2026-12-01 03:06",
-        57493
-      ],
-      "visto_em": "2026-11-27",
-      "fonte": "print 343 de 27/11/2026 08:45 (post 2126281231910437356, HYIRgQqW4AADZKE; medido por pixel no Chrome, eixo 0.52 px, conferência preço atual 61747 x 61749) ; pontilhada, res 1,3 px, diferença -0,11%/+0,08% da ativa",
-      "papel": "par da Branca"
-    },
-    {
-      "nome": "Linha Verde Tracejada",
-      "autor": "dollynho",
-      "tf": "343m",
-      "p1": [
-        "2026-11-13 20:05",
-        56200
-      ],
-      "p2": [
-        "2026-11-26 09:09",
-        55162
-      ],
-      "visto_em": "2026-11-25",
-      "fonte": "print 343 de 23/11/2026 14:11 (medido por pixel, ~0,1%)",
-      "papel": "fundo de 21/11 ('Deixamos um fundo na Linha Verde Tracejada'); 🎯 2 do short de 24/11 21:00"
-    },
-    {
-      "nome": "Linha Amarela Tracejada",
-      "autor": "dollynho",
-      "tf": "343m",
-      "p1": [
-        "2026-11-13 20:05",
-        54940
-      ],
-      "p2": [
-        "2026-11-26 09:09",
-        53838
-      ],
-      "visto_em": "2026-11-25",
-      "fonte": "print 343 de 23/11/2026 14:11 (medido por pixel, ~0,1%)",
-      "papel": "abaixo do fundo; perto da rosquinha; 🎯 3 do short de 24/11 21:00"
-    },
-    {
-      "nome": "Linha Azul Pontilhada",
-      "autor": "dollynho",
-      "tf": "343m",
-      "p1": [
-        "2026-11-13 20:05",
-        67187
-      ],
-      "p2": [
-        "2026-11-26 09:09",
-        67432
-      ],
-      "visto_em": "2026-11-25",
-      "fonte": "print 343 de 23/11/2026 14:11 (medido por pixel, ~0,1%)",
-      "papel": "alvo do short atingido 14/11 ('Azul Pontilhada')"
-    },
-    {
-      "nome": "Linha Laranja fina (343)",
-      "autor": "dollynho",
-      "tf": "343m",
-      "p1": [
-        "2026-11-13 20:05",
-        66861
-      ],
-      "p2": [
-        "2026-11-26 09:09",
-        66161
-      ],
-      "visto_em": "2026-11-25",
-      "fonte": "print 343 de 23/11/2026 14:11 (medido por pixel, ~0,1%)",
-      "papel": "linha laranja fina no 343 (sem nome no texto)"
-    },
-    {
-      "nome": "Linha Branca Tracejada (topo)",
-      "autor": "dollynho",
-      "tf": "343m",
-      "p1": [
-        "2026-11-13 20:05",
-        70447
-      ],
-      "p2": [
-        "2026-11-26 09:09",
-        71135
-      ],
-      "visto_em": "2026-11-25",
-      "fonte": "print 343 de 23/11/2026 14:11 (medido por pixel, ~0,1%)",
-      "papel": "tracejada branca acima (sem nome no texto)"
-    },
-    {
-      "nome": "Trend das Agulhadas 29/07+07/09/2025 (Raicher)",
-      "autor": "raicher",
-      "tf": "343m",
-      "p1": [
-        "2025-07-29 14:09",
-        118273
-      ],
-      "p2": [
-        "2026-11-22 21:00",
-        55000
-      ],
-      "visto_em": "2026-11-22",
-      "fonte": "agulhada MA7/21/77 do 343 + toque citado por ele em 22/11 (~55,0K; mín 55.081)",
-      "papel": "suporte do fundo de 22/11"
-    },
-    {
-      "nome": "Trend das Agulhadas 03/03+16/10/2023 (Raicher)",
-      "autor": "raicher",
-      "tf": "686m",
-      "p1": [
-        "2023-03-03 08:26",
-        23317
-      ],
-      "p2": [
-        "2026-11-22 21:00",
-        57500
-      ],
-      "visto_em": "2026-11-22",
-      "fonte": "agulhada MA7/21/77 do 686 + valor citado por ele em 22/11 (~57,5K)",
-      "papel": "ascendente, suporte do fundo"
-    },
-    {
-      "nome": "Linha Vinho",
-      "autor": "dollynho",
-      "tf": "686m",
-      "p1": [
-        "2026-11-09 07:40",
-        57141
-      ],
-      "p2": [
-        "2026-12-04 13:44",
-        58112
-      ],
-      "visto_em": "2026-11-26",
-      "fonte": "print 686 de 26/11/2026 21:02 (post 2126106065242898551, HYFx1tXXAAECX4k; medido por pixel no Chrome, eixo 0.5 px, conferência preço atual 60599 x 60600)",
-      "papel": "roxo/vinho ascendente no 686; tocada em 25/11 ('QED, tocamos na Linha Vinho!!'); ~57,8K em 25/11. Obs.: fica a ~0,1% da 'Trend das Agulhadas 03/03+16/10/2023 (Raicher)' do 686 — provável a mesma reta; confirmar com o Augustus antes de fundir"
-    },
-    {
-      "nome": "Linha Laranja (686)",
-      "autor": "dollynho",
-      "tf": "686m",
-      "p1": [
-        "2026-11-09 07:40",
-        59534
-      ],
-      "p2": [
-        "2026-12-04 13:44",
-        58430
-      ],
-      "visto_em": "2026-11-26",
-      "fonte": "print 686 de 26/11/2026 21:02 (post 2126106065242898551, HYFx1tXXAAECX4k; medido por pixel no Chrome, eixo 0.5 px, conferência preço atual 60599 x 60600)",
-      "papel": "linha laranja descendente no 686 logo acima da Vinho (sem nome no texto)"
-    },
-    {
-      "nome": "Linha Amarela (686)",
-      "autor": "dollynho",
-      "tf": "686m",
-      "p1": [
-        "2026-11-09 07:40",
-        59153
-      ],
-      "p2": [
-        "2026-12-04 13:44",
-        58041
-      ],
-      "visto_em": "2026-11-26",
-      "fonte": "print 686 de 26/11/2026 21:02 (post 2126106065242898551, HYFx1tXXAAECX4k; medido por pixel no Chrome, eixo 0.5 px, conferência preço atual 60599 x 60600)",
-      "papel": "linha amarela descendente no 686 logo acima da Vinho (sem nome no texto)"
-    },
-    {
-      "nome": "Linha Vermelha do Diário",
-      "autor": "dollynho",
-      "tf": "1D",
-      "p1": [
-        "2026-10-22 03:24",
-        56237
-      ],
-      "p2": [
-        "2026-12-06 09:10",
-        51700
-      ],
-      "visto_em": "2026-12-09",
-      "fonte": "prints Diário 23/11 e 24/11/2026 medidos por pixel (batem em $1); aparece também em 25/11 e 26/11 | conferida no print Diário 05/12/2026 01:15 (Log 348; 'Downtrend Vermelha'): ~51,9K em 04/12 e ~50,2K em ~21/12, bate com p1/p2 (sem ajuste) | conferida de novo no print Diário 05/12/2026 22:15 (Log 349): ~51,8K em 05/12 e ~50,4K em ~19/12, bate com p1/p2 (sem ajuste) | conferida no print Diário 08/12/2026 21:02 (\"ABAIXO DA DOWNTREND VERMELHA\", ~51,5K) | conferida no print Diário 09/12/2026 21:08 ('ABAIXO DA DOWNTREND VERMELHA'; ~51K na vela de 10/12); p1/p2 mantidos (~51,4K)",
-      "papel": "descendente abaixo da EMA2401; ~52,8K no fim de nov, cruzando EMA2744/MA2401 (região de fundo)",
-      "aliases": [
-        "Downtrend Vermelha",
-        "Downtrend de Agulhadas Clássicas"
-      ]
-    },
-    {
-      "nome": "Downtrend de Agulhadas Clássicas (Diário)",
-      "autor": "dollynho",
-      "tf": "1D",
-      "p1": [
-        "2025-10-01 21:00",
-        115100
-      ],
-      "p2": [
-        "2026-08-09 21:00",
-        64300
-      ],
-      "visto_em": "2026-12-09",
-      "fonte": "print Diário 03/12/2026 09:10 (calibracao/dollynho/2026-12-03_0910_1D_print.png); medida por pixel, escala log; passa pelas Agulhadas 7/21/77 do Diário de out/2025 e ago/2026; ~51,3–51,8K em 03/12 (erro ~±1%) | 09/12/2026 21:00: ele chama a Linha Vermelha do Diário de 'Linha Vermelha... da Downtrend de Agulhadas Clássicas' (as duas retas dão ~51,2–51,4K em 09/12: mesma linha)",
-      "papel": "'A primeira Downtrend de Agulhadas Clássica está sendo testada!' (03/12 09:11) — suporte do fundo de 03/12 (mín 51.100)"
-    },
-    {
-      "nome": "Dourada Pontilhada (343)",
-      "autor": "dollynho",
-      "tf": "343m",
-      "p1": [
-        "2026-11-26 10:30",
-        45900
-      ],
-      "p2": [
-        "2026-12-04 15:50",
-        45162
-      ],
-      "visto_em": "2026-12-05",
-      "fonte": "print 343 de 04/12/2026 14:11 (calibracao/dollynho/2026-12-04_1409_343m_print.png); medida por pixel (borda esquerda ~45,9K em 26/11 ~10:30; rótulo dele 45.162 em ~04/12 15:50); ~−85 a −90/dia; erro ~±1% | conferida no print 343 de 05/12/2026 01:13 (~45,0–45,1K no candle; sem ajuste)",
-      "papel": "'Nosso suporte mais próximo aqui é os ~45k' (04/12 14:09), abaixo dos 50K (MA42 2M) e dos 47k | nome dele (04/12 21:00): 'Dourada Pontilhada', 'uma linha de Agulhadas Clássicas'; 'QED, Fechamos ACIMA da Dourada Pontilhada'",
-      "aliases": [
-        "Linha Pontilhada ~45K (343)",
-        "Linha Pontilhada"
-      ]
-    },
-    {
-      "nome": "Azul das EMAs (343)",
-      "autor": "dollynho",
-      "tf": "343m",
-      "p1": [
-        "2026-11-26 17:00",
-        44280
-      ],
-      "p2": [
-        "2026-12-10 05:00",
-        43230
-      ],
-      "visto_em": "2026-12-05",
-      "fonte": "print 343 de 05/12/2026 08:26 (calibracao/dollynho/2026-12-05_0826_343m_print.png); medida por pixel no print do celular (eixo ~22,2 $/px; caixa 43.814 conferida); ~−77/dia; erro ~±0,5% | 1ª aparição sem nome no print 343 de 05/12 01:13 (azul ~43,6K)",
-      "papel": "'Fechamos ACIMA da Azul das EMAs' (05/12 08:26): suporte logo abaixo da Dourada Pontilhada; pavios de 04/12 21:00 e 05/12 08:26 furaram e fecharam ACIMA | 05/12 14:09: 'Fechamos ABAIXO da Linha AZUL' (alias 'Linha AZUL'); print 14:34 confirma ~43,6K no candle de 14:09"
-    },
-    {
-      "nome": "Linha Amarela (343)",
-      "autor": "dollynho",
-      "tf": "343m",
-      "p1": [
-        "2026-12-16 03:43",
-        50769
-      ],
-      "p2": [
-        "2026-12-23 05:10",
-        50181
-      ],
-      "visto_em": "2026-12-24",
-      "fonte": "print 343 de 24/12/2026 14:10 (calibracao/dollynho/2026-12-24_1409_343m_print.png); medida por pixel, escala log (52.000/48.600/46.400 no eixo), ~83/dia; ~50,07K às 14:09 de 24/12 (máx 49.917 a ~0,3%). Pode ser a mesma Downtrend de Agulhadas/Linha Vermelha do Diário (~49,8–50,0K no mesmo horário), desenhada no 343; registrada à parte até confirmar",
-      "papel": "'🎅 Estamos quase a tocar a Linha Amarela!!' (24/12 14:09); print: 'ABAIXO DA LINHA AMARELA' — resistência imediata do long",
-      "aliases": [
-        "Linha Amarela"
-      ]
-    }
-  ]
+ "_sobre": "Linhas inclinadas ATIVAS (desenhadas pelo Dollynho/Raicher). Cada linha = reta em escala log entre p1 e p2 (data/hora Brasília, preço). O valor de hoje é calculado a cada Log por raicher/alvos.py. Ao receber print novo: atualizar p1/p2 (medir 2 pontos da linha) e visto_em. Nenhuma linha é removida automaticamente (regra de remoção em discussão, 26/11).",
+ "linhas": [
+  {
+   "nome": "Linha Vermelha",
+   "autor": "dollynho",
+   "tf": "343m",
+   "p1": [
+    "2026-11-19 03:07",
+    62397
+   ],
+   "p2": [
+    "2026-11-29 18:54",
+    61721
+   ],
+   "visto_em": "2026-11-27",
+   "fonte": "print 343 de 27/11/2026 08:45 (post 2126281231910437356, HYIRgQqW4AADZKE; medido por pixel no Chrome, eixo 0.52 px, conferência preço atual 61747 x 61749)",
+   "papel": "alvo do short de 03/11 (atingido 15/11), depois suporte/resistência; citada como 'Linha Vermelha'"
+  },
+  {
+   "nome": "Linha Ciano",
+   "autor": "dollynho",
+   "tf": "343m",
+   "p1": [
+    "2026-11-19 08:48",
+    61804
+   ],
+   "p2": [
+    "2026-12-01 03:35",
+    61060
+   ],
+   "visto_em": "2026-11-27",
+   "fonte": "print 343 de 27/11/2026 08:45 (post 2126281231910437356, HYIRgQqW4AADZKE; medido por pixel no Chrome, eixo 0.52 px, conferência preço atual 61747 x 61749)",
+   "papel": "paralela abaixo da Vermelha; 'Linha Ciano'"
+  },
+  {
+   "nome": "Linha Branca",
+   "autor": "dollynho",
+   "tf": "343m",
+   "p1": [
+    "2026-11-19 03:07",
+    57815
+   ],
+   "p2": [
+    "2026-11-30 23:19",
+    57311
+   ],
+   "visto_em": "2026-11-27",
+   "fonte": "print 343 de 27/11/2026 08:45 (post 2126281231910437356, HYIRgQqW4AADZKE; medido por pixel no Chrome, eixo 0.52 px, conferência preço atual 61747 x 61749)",
+   "papel": "destino ~57K em 20/11 ('QED! Chegamos na Linha Branca'); 🎯 1 do short de 24/11; suporte intermediário desde 25/11 08:26"
+  },
+  {
+   "nome": "Linha Branca Pontilhada",
+   "autor": "dollynho",
+   "tf": "343m",
+   "p1": [
+    "2026-11-22 18:45",
+    57740
+   ],
+   "p2": [
+    "2026-12-01 03:06",
+    57493
+   ],
+   "visto_em": "2026-11-27",
+   "fonte": "print 343 de 27/11/2026 08:45 (post 2126281231910437356, HYIRgQqW4AADZKE; medido por pixel no Chrome, eixo 0.52 px, conferência preço atual 61747 x 61749) ; pontilhada, res 1,3 px, diferença -0,11%/+0,08% da ativa",
+   "papel": "par da Branca"
+  },
+  {
+   "nome": "Linha Verde Tracejada",
+   "autor": "dollynho",
+   "tf": "343m",
+   "p1": [
+    "2026-11-13 20:05",
+    56200
+   ],
+   "p2": [
+    "2026-11-26 09:09",
+    55162
+   ],
+   "visto_em": "2026-11-25",
+   "fonte": "print 343 de 23/11/2026 14:11 (medido por pixel, ~0,1%)",
+   "papel": "fundo de 21/11 ('Deixamos um fundo na Linha Verde Tracejada'); 🎯 2 do short de 24/11 21:00"
+  },
+  {
+   "nome": "Linha Amarela Tracejada",
+   "autor": "dollynho",
+   "tf": "343m",
+   "p1": [
+    "2026-11-13 20:05",
+    54940
+   ],
+   "p2": [
+    "2026-11-26 09:09",
+    53838
+   ],
+   "visto_em": "2026-11-25",
+   "fonte": "print 343 de 23/11/2026 14:11 (medido por pixel, ~0,1%)",
+   "papel": "abaixo do fundo; perto da rosquinha; 🎯 3 do short de 24/11 21:00"
+  },
+  {
+   "nome": "Linha Azul Pontilhada",
+   "autor": "dollynho",
+   "tf": "343m",
+   "p1": [
+    "2026-11-13 20:05",
+    67187
+   ],
+   "p2": [
+    "2026-11-26 09:09",
+    67432
+   ],
+   "visto_em": "2026-11-25",
+   "fonte": "print 343 de 23/11/2026 14:11 (medido por pixel, ~0,1%)",
+   "papel": "alvo do short atingido 14/11 ('Azul Pontilhada')"
+  },
+  {
+   "nome": "Linha Laranja fina (343)",
+   "autor": "dollynho",
+   "tf": "343m",
+   "p1": [
+    "2026-11-13 20:05",
+    66861
+   ],
+   "p2": [
+    "2026-11-26 09:09",
+    66161
+   ],
+   "visto_em": "2026-11-25",
+   "fonte": "print 343 de 23/11/2026 14:11 (medido por pixel, ~0,1%)",
+   "papel": "linha laranja fina no 343 (sem nome no texto)"
+  },
+  {
+   "nome": "Linha Branca Tracejada (topo)",
+   "autor": "dollynho",
+   "tf": "343m",
+   "p1": [
+    "2026-11-13 20:05",
+    70447
+   ],
+   "p2": [
+    "2026-11-26 09:09",
+    71135
+   ],
+   "visto_em": "2026-11-25",
+   "fonte": "print 343 de 23/11/2026 14:11 (medido por pixel, ~0,1%)",
+   "papel": "tracejada branca acima (sem nome no texto)"
+  },
+  {
+   "nome": "Trend das Agulhadas 29/07+07/09/2025 (Raicher)",
+   "autor": "raicher",
+   "tf": "343m",
+   "p1": [
+    "2025-07-29 14:09",
+    118273
+   ],
+   "p2": [
+    "2026-11-22 21:00",
+    55000
+   ],
+   "visto_em": "2026-11-22",
+   "fonte": "agulhada MA7/21/77 do 343 + toque citado por ele em 22/11 (~55,0K; mín 55.081)",
+   "papel": "suporte do fundo de 22/11"
+  },
+  {
+   "nome": "Trend das Agulhadas 03/03+16/10/2023 (Raicher)",
+   "autor": "raicher",
+   "tf": "686m",
+   "p1": [
+    "2023-03-03 08:26",
+    23317
+   ],
+   "p2": [
+    "2026-11-22 21:00",
+    57500
+   ],
+   "visto_em": "2026-11-22",
+   "fonte": "agulhada MA7/21/77 do 686 + valor citado por ele em 22/11 (~57,5K)",
+   "papel": "ascendente, suporte do fundo"
+  },
+  {
+   "nome": "Linha Vinho",
+   "autor": "dollynho",
+   "tf": "686m",
+   "p1": [
+    "2026-11-09 07:40",
+    57141
+   ],
+   "p2": [
+    "2026-12-04 13:44",
+    58112
+   ],
+   "visto_em": "2026-11-26",
+   "fonte": "print 686 de 26/11/2026 21:02 (post 2126106065242898551, HYFx1tXXAAECX4k; medido por pixel no Chrome, eixo 0.5 px, conferência preço atual 60599 x 60600)",
+   "papel": "roxo/vinho ascendente no 686; tocada em 25/11 ('QED, tocamos na Linha Vinho!!'); ~57,8K em 25/11. Obs.: fica a ~0,1% da 'Trend das Agulhadas 03/03+16/10/2023 (Raicher)' do 686 — provável a mesma reta; confirmar com o Augustus antes de fundir"
+  },
+  {
+   "nome": "Linha Laranja (686)",
+   "autor": "dollynho",
+   "tf": "686m",
+   "p1": [
+    "2026-11-09 07:40",
+    59534
+   ],
+   "p2": [
+    "2026-12-04 13:44",
+    58430
+   ],
+   "visto_em": "2026-11-26",
+   "fonte": "print 686 de 26/11/2026 21:02 (post 2126106065242898551, HYFx1tXXAAECX4k; medido por pixel no Chrome, eixo 0.5 px, conferência preço atual 60599 x 60600)",
+   "papel": "linha laranja descendente no 686 logo acima da Vinho (sem nome no texto)"
+  },
+  {
+   "nome": "Linha Amarela (686)",
+   "autor": "dollynho",
+   "tf": "686m",
+   "p1": [
+    "2026-11-09 07:40",
+    59153
+   ],
+   "p2": [
+    "2026-12-04 13:44",
+    58041
+   ],
+   "visto_em": "2026-11-26",
+   "fonte": "print 686 de 26/11/2026 21:02 (post 2126106065242898551, HYFx1tXXAAECX4k; medido por pixel no Chrome, eixo 0.5 px, conferência preço atual 60599 x 60600)",
+   "papel": "linha amarela descendente no 686 logo acima da Vinho (sem nome no texto)"
+  },
+  {
+   "nome": "Linha Vermelha do Diário",
+   "autor": "dollynho",
+   "tf": "1D",
+   "p1": [
+    "2026-10-22 03:24",
+    56237
+   ],
+   "p2": [
+    "2026-12-06 09:10",
+    51700
+   ],
+   "visto_em": "2026-12-09",
+   "fonte": "prints Diário 23/11 e 24/11/2026 medidos por pixel (batem em $1); aparece também em 25/11 e 26/11 | conferida no print Diário 05/12/2026 01:15 (Log 348; 'Downtrend Vermelha'): ~51,9K em 04/12 e ~50,2K em ~21/12, bate com p1/p2 (sem ajuste) | conferida de novo no print Diário 05/12/2026 22:15 (Log 349): ~51,8K em 05/12 e ~50,4K em ~19/12, bate com p1/p2 (sem ajuste) | conferida no print Diário 08/12/2026 21:02 (\"ABAIXO DA DOWNTREND VERMELHA\", ~51,5K) | conferida no print Diário 09/12/2026 21:08 ('ABAIXO DA DOWNTREND VERMELHA'; ~51K na vela de 10/12); p1/p2 mantidos (~51,4K)",
+   "papel": "descendente abaixo da EMA2401; ~52,8K no fim de nov, cruzando EMA2744/MA2401 (região de fundo)",
+   "aliases": [
+    "Downtrend Vermelha",
+    "Downtrend de Agulhadas Clássicas"
+   ]
+  },
+  {
+   "nome": "Downtrend de Agulhadas Clássicas (Diário)",
+   "autor": "dollynho",
+   "tf": "1D",
+   "p1": [
+    "2025-10-01 21:00",
+    115100
+   ],
+   "p2": [
+    "2026-08-09 21:00",
+    64300
+   ],
+   "visto_em": "2026-12-09",
+   "fonte": "print Diário 03/12/2026 09:10 (calibracao/dollynho/2026-12-03_0910_1D_print.png); medida por pixel, escala log; passa pelas Agulhadas 7/21/77 do Diário de out/2025 e ago/2026; ~51,3–51,8K em 03/12 (erro ~±1%) | 09/12/2026 21:00: ele chama a Linha Vermelha do Diário de 'Linha Vermelha... da Downtrend de Agulhadas Clássicas' (as duas retas dão ~51,2–51,4K em 09/12: mesma linha)",
+   "papel": "'A primeira Downtrend de Agulhadas Clássica está sendo testada!' (03/12 09:11) — suporte do fundo de 03/12 (mín 51.100)"
+  },
+  {
+   "nome": "Dourada Pontilhada (343)",
+   "autor": "dollynho",
+   "tf": "343m",
+   "p1": [
+    "2026-11-26 10:30",
+    45900
+   ],
+   "p2": [
+    "2026-12-04 15:50",
+    45162
+   ],
+   "visto_em": "2026-12-05",
+   "fonte": "print 343 de 04/12/2026 14:11 (calibracao/dollynho/2026-12-04_1409_343m_print.png); medida por pixel (borda esquerda ~45,9K em 26/11 ~10:30; rótulo dele 45.162 em ~04/12 15:50); ~−85 a −90/dia; erro ~±1% | conferida no print 343 de 05/12/2026 01:13 (~45,0–45,1K no candle; sem ajuste)",
+   "papel": "'Nosso suporte mais próximo aqui é os ~45k' (04/12 14:09), abaixo dos 50K (MA42 2M) e dos 47k | nome dele (04/12 21:00): 'Dourada Pontilhada', 'uma linha de Agulhadas Clássicas'; 'QED, Fechamos ACIMA da Dourada Pontilhada'",
+   "aliases": [
+    "Linha Pontilhada ~45K (343)",
+    "Linha Pontilhada"
+   ]
+  },
+  {
+   "nome": "Azul das EMAs (343)",
+   "autor": "dollynho",
+   "tf": "343m",
+   "p1": [
+    "2026-11-26 17:00",
+    44280
+   ],
+   "p2": [
+    "2026-12-10 05:00",
+    43230
+   ],
+   "visto_em": "2026-12-05",
+   "fonte": "print 343 de 05/12/2026 08:26 (calibracao/dollynho/2026-12-05_0826_343m_print.png); medida por pixel no print do celular (eixo ~22,2 $/px; caixa 43.814 conferida); ~−77/dia; erro ~±0,5% | 1ª aparição sem nome no print 343 de 05/12 01:13 (azul ~43,6K)",
+   "papel": "'Fechamos ACIMA da Azul das EMAs' (05/12 08:26): suporte logo abaixo da Dourada Pontilhada; pavios de 04/12 21:00 e 05/12 08:26 furaram e fecharam ACIMA | 05/12 14:09: 'Fechamos ABAIXO da Linha AZUL' (alias 'Linha AZUL'); print 14:34 confirma ~43,6K no candle de 14:09"
+  },
+  {
+   "nome": "Linha Amarela (343)",
+   "autor": "dollynho",
+   "tf": "343m",
+   "p1": [
+    "2026-12-16 03:43",
+    50769
+   ],
+   "p2": [
+    "2026-12-23 05:10",
+    50181
+   ],
+   "visto_em": "2026-12-24",
+   "fonte": "print 343 de 24/12/2026 14:10 (calibracao/dollynho/2026-12-24_1409_343m_print.png); medida por pixel, escala log (52.000/48.600/46.400 no eixo), ~83/dia; ~50,07K às 14:09 de 24/12 (máx 49.917 a ~0,3%). Pode ser a mesma Downtrend de Agulhadas/Linha Vermelha do Diário (~49,8–50,0K no mesmo horário), desenhada no 343; registrada à parte até confirmar",
+   "papel": "'🎅 Estamos quase a tocar a Linha Amarela!!' (24/12 14:09); print: 'ABAIXO DA LINHA AMARELA' — resistência imediata do long",
+   "aliases": [
+    "Linha Amarela"
+   ]
+  },
+  {
+   "nome": "Downtrend Vinho (3D)",
+   "autor": "dollynho",
+   "tf": "3D",
+   "p1": [
+    "2026-08-28 21:00",
+    63790
+   ],
+   "p2": [
+    "2027-02-12 21:00",
+    46580
+   ],
+   "visto_em": "2026-12-26",
+   "fonte": "print 3D de 26/12/2026 21:00 (calibracao/dollynho/2026-12-26_2100_3D_print.png); medida por pixel, escala log (63.000/52.000/49.382/46.000 no eixo); ~51,0K no fechamento de 26/12 21:00, ~95/dia",
+   "papel": "'De olho na Downtrend Vinho logo ACIMA.' (3D 26/12 21:00) — resistência do 3D",
+   "aliases": [
+    "Downtrend Vinho"
+   ]
+  }
+ ]
 }
