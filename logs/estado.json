@@ -406,6 +406,12 @@
       "quando": "26/12/2026 22:07",
       "frase": "Na MA77, mas se chegar na Linha CIANO seria o ideal.",
       "niveis": "MA77 (686: 47.918 / 343: 46.747 em 26/12 21:00 — ele não disse qual; suporte declarado dele no 686 é a MA77) e Linha Ciano (343, ~44,9K em 26/12 21:00, descendo ~415/dia, provisória)"
+    },
+    "dollynho_27_12_0826": {
+      "post": "343 | 👀 Fechamos ACIMA da MA7/EMA7!! | Linha Amarela ainda nos segurando; | Se você está fora, aguarde um fechamento ACIMA da Média no RSI e da Linha Amarela. | StochRSI dando a entender que acontecerá. | Seguimos!",
+      "visto": "27/12 ~14:25 (print do Augustus)",
+      "gatilho_reentrada_para_quem_esta_fora": "fechamento do 343 ACIMA da Média do RSI E da Linha Amarela",
+      "conferido_14_09": "CUMPRIDO no fechamento de 27/12 14:09: 343 49.916 > Linha Amarela 49.820 (alvos.py, +0,19%); RSI 62,30 > Média 61,50. Margem pequena; confirmação 19:52. Ele segue comprado (sem saída)."
     }
   },
   "686m": {
