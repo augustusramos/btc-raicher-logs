@@ -554,3 +554,10 @@ Origem: 23/12 19:52 nós zeramos o long de 45.438 (+3,28%) na confirmação ABAI
 - Sem stop dele: "stop justinho" na mensagem; nas notas internas, referência = fechamento ABAIXO da EMA7 E da MA77 do 343 (os apoios que ele citou) → alerta forte e conferir o post dele.
 - Linha de ação: "Mantemos o trade junto com ele, 🎯 Resistência Superior no RSI e Linha Vermelha. Stop justinho." Obstáculo imediato: EMA77.
 - Quando ele estiver fora, valem as regras normais de entrada/saída. Se ele declarar outro stop, alvo ou saída, seguimos o que ele disser.
+
+## 3D: Downtrend Vinho e 🎯 Suporte Inferior no RSI (Augustus, 26/12 ~21:45: "faça o que ele fizer") — VALE SEMPRE
+Dollynho 26/12 21:00 (3D): "🚨 Fechamos ACIMA da EMA7; Seguimos ACIMA da Média no RSI; Estamos cruzando a Resistência Superior no StochRSI. De olho na Downtrend Vinho logo ACIMA. 🎯 E no Suporte Inferior no RSI." (estado.json 3D.alvos_dollynho).
+- No bloco TRÊS DIAS, a resistência principal é a Downtrend Vinho (3D) (valor pelo raicher/alvos.py NO HORÁRIO do Log; ~51,0K em 26/12, descendo ~95/dia), não a MA777. Linha de ação: "De olho na Downtrend Vinho logo ACIMA (valor). 🎯 Suporte Inferior no RSI." (1 número). Suporte (EMA7 do 3D) só se mudar ou for tocado.
+- Máxima a até ~0,3% da linha e fechamento abaixo = "Rejeitamos a Downtrend Vinho;" ⬇️; fechamento ACIMA = "🚨 Fechamos ACIMA da Downtrend Vinho, a confirmar!" ⬆️. RSI 3D fechando ≥ ~43,6 = "QED, tocamos no Suporte Inferior no RSI!" e o próximo 🎯 é o que ele disser (sem ele, 50).
+- Fechamento do 3D ACIMA de uma média-chave (EMA7) ele marca com 🚨 (positivo): pode usar "🚨 Fechamos ACIMA da <média>;" ⬆️.
+- Regra geral reforçada: no 3D (e nos demais timeframes), quando ele trocar resistência, suporte ou alvo, os Logs passam a usar o dele (estado.json <tf>.alvos_dollynho) até ele mudar de novo.
