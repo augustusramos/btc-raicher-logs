@@ -6,5 +6,20 @@
     "zona1_recuo": "48,6–48,9K (MA21/EMA21 343 48.658/48.635, EMA7 3D 48.588, EMA1617 2D 48.781, EMA21 1D 48.863)",
     "zona2_ultima_linha": "47,9–48,0K (EMA77 343 47.979, MA77 686 47.918)"
   },
-  "alertas_enviados": []
+  "alertas_enviados": [
+    {
+      "tipo": "B",
+      "candle": "2026-12-27 14:09",
+      "preco": 49915.53,
+      "texto": "343 fechou ACIMA da MA7 (49.426) com RSI 62,30 ACIMA da Média 61,50",
+      "enviado_em": "2026-12-27 14:20 (Log 343)"
+    },
+    {
+      "tipo": "D",
+      "candle": "2026-12-27 14:09",
+      "preco": 49915.53,
+      "texto": "343 fechou ACIMA da Linha Amarela (49.820), a confirmar 19:52",
+      "enviado_em": "2026-12-27 14:20 (Log 343)"
+    }
+  ]
 }
