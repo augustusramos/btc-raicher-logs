@@ -1,0 +1,10 @@
+{
+  "_como_usar": "Estado dos alertas de reentrada (prompts/alerta_reentrada.md). Cada execução lê, compara e grava. Evita repetir o mesmo alerta.",
+  "ativo": true,
+  "criado": "2026-12-26 21:55 (Brasília), pedido do Augustus: 'se tiver alguma reentrada preciso que me avise assim que possível'",
+  "zonas_referencia_26_12_2100": {
+    "zona1_recuo": "48,6–48,9K (MA21/EMA21 343 48.658/48.635, EMA7 3D 48.588, EMA1617 2D 48.781, EMA21 1D 48.863)",
+    "zona2_ultima_linha": "47,9–48,0K (EMA77 343 47.979, MA77 686 47.918)"
+  },
+  "alertas_enviados": []
+}
