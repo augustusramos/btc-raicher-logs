@@ -48,6 +48,13 @@
       "preco": 47643.75,
       "texto": "Zona 1 (48,59–48,90K) atravessada no mesmo candle (citada no alerta A2); stop ref. fechamento < EMA77 343 48.169",
       "enviado_em": "2026-12-28 06:05 (alerta agendado)"
+    },
+    {
+      "tipo": "C",
+      "candle": "2026-12-28 14:09",
+      "preco": 48560.34,
+      "texto": "Arrefecimento total: Stoch K 0,27 (<1) no fechamento anterior e agora K 5,49 > D 2,98 cruzou bullish no fechamento; mín 48.058 dentro das zonas 1 (48,59–48,90K) e 2 (47,38–48,17K); sem B (ABAIXO da MA7 49.069, RSI 49,24 < Média 56,43)",
+      "enviado_em": "2026-12-28 14:12 (alerta agendado)"
     }
   ]
 }
