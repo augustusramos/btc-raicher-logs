@@ -20,6 +20,13 @@
       "preco": 49915.53,
       "texto": "343 fechou ACIMA da Linha Amarela (49.820), a confirmar 19:52",
       "enviado_em": "2026-12-27 14:20 (Log 343)"
+    },
+    {
+      "tipo": "A1",
+      "candle": "2026-12-28 02:43",
+      "preco": 48888.96,
+      "texto": "Toque na zona 1 (48,59–48,86K): mínima 48.889 no 343 em formação; stop ref. fechamento < EMA77 343 48.138",
+      "enviado_em": "2026-12-27 20:59 (alerta agendado)"
     }
   ]
 }
