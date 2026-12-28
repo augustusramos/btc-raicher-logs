@@ -64,7 +64,7 @@
       "👀 RSI 44,62: de volta ACIMA do Suporte Inferior (confirma/anula 21:00); Média 37,76",
       "suportes: MA7 47.405 (próx. vela 47.379), EMA7 47.192, MA21 45.925 (stop próx. vela 45.918), Azul das EMAs ~43,5K, fundo 40.782; resistências: EMA21 47.846"
     ],
-    "stop": "Long de 46.931 (reentrada 23/12 19:52) segue o Dollynho: fecha quando ele anunciar saída ou stop. Desde 26/12 08:26 ele declara 'Com o StochRSI já bastante arrefecido, nos mantemos, com Suporte na EMA77.' (não chamou de stop). Referência de ALERTA FORTE nas notas (regra 23/12): fechamento do 343 ABAIXO da EMA77 do 343 (47.873 em 26/12 08:26) → conferir o post dele. Mensagem: 'Suporte na EMA77 (valor). Stop justinho.' (Antes: MA7/EMA7 + Média do RSI, 25/12 21:00; antes: EMA7 + MA77.)",
+    "stop": "Long de 46.931 segue o Dollynho (fecha quando ele anunciar saída/stop). 27/12 21:00 ele: 'Mas seguimos ACIMA da MA21' + 'BTFD na MA77!' (compra no recuo, sem stop declarado; não repetiu 'Suporte na EMA77'). Referência de ALERTA FORTE nas notas: fechamento do 343 ABAIXO da MA77 do 343 (46.887) → conferir post dele; EMA77 (48.166) e MA21 (49.215) = alertas intermediários. Mensagem: 'Suporte na MA21 (valor); BTFD na MA77. Stop justinho.' | ANTES: Long de 46.931 (reentrada 23/12 19:52) segue o Dollynho: fecha quando ele anunciar saída ou stop. Desde 26/12 08:26 ele declara 'Com o StochRSI já bastante arrefecido, nos mantemos, com Suporte na EMA77.' (não chamou de stop). Referência de ALERTA FORTE nas notas (regra 23/12): fechamento do 343 ABAIXO da EMA77 do 343 (47.873 em 26/12 08:26) → conferir o post dele. Mensagem: 'Suporte na EMA77 (valor). Stop justinho.' (Antes: MA7/EMA7 + Média do RSI, 25/12 21:00; antes: EMA7 + MA77.)",
     "historico_stop": [
       "23/12 14:09: fechou 46.805 ABAIXO do stop 46.890 com RSI 53,75 > 43,6 → possível beartrap, stop vira confirmação ABAIXO da MA7 próx. vela 47.117",
       "23/12 02:43: aperto MA21 46.260 → MA7 46.514 (próx. vela; MA21 próx. vela 46.267 abaixo)",
@@ -403,9 +403,10 @@
     "dollynho_23_12_0826": "'QED! AGULHAMOS!! 🚨 AGULHADA CLÁSSICA!!' / 'Seguimos ACIMA da MA7; Mas agora ABAIXO da EMA77;' / 'bastante espaço até a Resistência Superior no RSI, é o nosso Alvo imediato!' / 'Seguimos!' — segue long (16/12 21:00, 43.976), 🎯 RSI 70 e Linha Vermelha ~60K (print), 'ACIMA DA DOURADA'; Stoch só 👀; sem stop declarado.",
     "dollynho_25_12_2100": "'Fechamos ABAIXO da Linha AMARELA; Mas até aqui, nenhum fechamento abaixo da MA7; Ficamos devendo um toque na Resistência Superior; Queremos ver um bounce na Média a partir daqui. 🚨 StochRSI perdeu a Resistência Superior. Suporte na Média do RSI e na MA7/EMA7. Seguimos.' — segue long (16/12 21:00, 43.976), sem saída; 🎯 Linha Vermelha e RSI 70 no print.",
     "reentrada_dollynho": {
-      "quando": "26/12/2026 22:07",
-      "frase": "Na MA77, mas se chegar na Linha CIANO seria o ideal.",
-      "niveis": "MA77 (686: 47.918 / 343: 46.747 em 26/12 21:00 — ele não disse qual; suporte declarado dele no 686 é a MA77) e Linha Ciano (343, ~44,9K em 26/12 21:00, descendo ~415/dia, provisória)"
+      "quando": "27/12/2026 21:00",
+      "frase": "BTFD na MA77! (343) | 686: Possível dip na MA7/MA49.",
+      "niveis": "MA77 do 343 (46.887 em 27/12 21:00) ≈ MA49 do 686 (46.957) → zona ~46,9K; Linha Ciano (343, provisória) segue como ideal mais funda (resposta 26/12 22:07)",
+      "anterior": "26/12 22:07: Na MA77, mas se chegar na Linha CIANO seria o ideal."
     },
     "dollynho_27_12_0826": {
       "post": "343 | 👀 Fechamos ACIMA da MA7/EMA7!! | Linha Amarela ainda nos segurando; | Se você está fora, aguarde um fechamento ACIMA da Média no RSI e da Linha Amarela. | StochRSI dando a entender que acontecerá. | Seguimos!",
@@ -462,7 +463,7 @@
       "conferencia": "fechou 50.431; EMA21 49.499 CONFIRMOU; RSI 50,07 > 50; Stoch 100 TETO; 🎯 MA49 54.679 / EMA49 53.723; suporte MA21 47.821",
       "print": "calibracao/dollynho/2026-12-09_2100_686m_print.png"
     },
-    "alvos_dollynho": "🎯 DELE (19/12 21:00): 'Nosso Alvo aqui é a Linha Vinho!' (linhas_ativas.json, ascendente; 58.708 em 19/12 21:00). Substitui o 🎯 MA77 de 18/12. Suporte implícito: MA49 686 (46.623) e Resistência Inferior do RSI (50) como Suporte Superior. | 🎯 DELE (16/12 21:00): 'Queremos uma recuperação da MA7' (686 MA7 44.556, próx. vela 44.311); fora. | 🎯 DELE (09/12 21:00): MA49/EMA49 do 686 (54.679 / 53.723 no fechamento 09/12). Suporte: MA21 do 686 (47.821). Sem trade dele declarado no 686.",
+    "alvos_dollynho": "DELE (27/12 21:00): 'Possível dip na MA7/MA49.' (MA49 686 46.957); não repetiu 'Suporte na MA77' (47.520). | 🎯 DELE (19/12 21:00): 'Nosso Alvo aqui é a Linha Vinho!' (linhas_ativas.json, ascendente; 58.708 em 19/12 21:00). Substitui o 🎯 MA77 de 18/12. Suporte implícito: MA49 686 (46.623) e Resistência Inferior do RSI (50) como Suporte Superior. | 🎯 DELE (16/12 21:00): 'Queremos uma recuperação da MA7' (686 MA7 44.556, próx. vela 44.311); fora. | 🎯 DELE (09/12 21:00): MA49/EMA49 do 686 (54.679 / 53.723 no fechamento 09/12). Suporte: MA21 do 686 (47.821). Sem trade dele declarado no 686.",
     "dollynho_10_12_2100": "686: Estamos de volta ABAIXO de todas as Médias!!!; 👀 Fechamos ACIMA da Média no RSI; StochRSI confirmou ABAIXO da Resistência Superior; Voltamos a ficar de castigo, aguardando arrefecimento do StochRSI. Print: ABAIXO DA MA21; RSI ACIMA DA MÉDIA; Suporte Inferior 43,83. = FORA.",
     "dollynho_11_12_2100": "686: '👀 Fechamos ACIMA da MA7; Mas ainda estamos ABAIXO da Média no RSI; 👀 StochRSI ainda ACIMA do Suporte Inferior;' Print 00:14: 'ACIMA DA MA21', RSI 'ABAIXO DA MÉDIA' (Suporte Inferior 43,83). Nos dados o 686 fechou ABAIXO da MA7 47.598 e ACIMA da MA21 46.901: provável troca MA7/MA21 ou leitura da vela aberta (47.388 > MA7 próx. vela 47.126). = FORA.",
     "dollynho_12_12_2100": "686: 'Estamos ACIMA da MA7/EMA7; Fechamos ACIMA da MA21; Perdemos o Suporte Inferior no RSI; Estamos na Região dos Traps, mas ainda ACIMA da Média; Suporte na MA7.' Print: rótulo 'ACIMA DA EMA21' sobre velas de 08–09/12 (provável antigo; dado ABAIXO da EMA21 48.280). Sem trade.",
