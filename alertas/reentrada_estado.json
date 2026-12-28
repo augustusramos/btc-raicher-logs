@@ -27,6 +27,13 @@
       "preco": 48888.96,
       "texto": "Toque na zona 1 (48,59–48,86K): mínima 48.889 no 343 em formação; stop ref. fechamento < EMA77 343 48.138",
       "enviado_em": "2026-12-27 20:59 (alerta agendado)"
+    },
+    {
+      "tipo": "A2",
+      "candle": "2026-12-28 02:43",
+      "preco": 48205.0,
+      "texto": "Toque na zona 2 (47,52–48,17K): mínima 48.205 no 343 em formação; stop ref. fechamento < MA77 686 47.520",
+      "enviado_em": "2026-12-28 02:00 (alerta agendado)"
     }
   ]
 }
