@@ -137,3 +137,6 @@ Regra (30/11): acumular ocorrências e só perguntar ao Augustus quando estiver 
 
 ## Stoch saindo do 20 = "StochRSI dentro do range!! É aqui que a magia acontece!!"
 - 28/12/2026 21:00 (343): K 27,90 > D 15,87, rompeu o 20. Ele: 'StochRSI dentro do range!! É aqui que a magia acontece!!'. Nós: 'Stoch de volta ACIMA do Suporte Inferior! ⬆️' (mesmo sentido). 1ª ocorrência dessa redação.
+
+## RSI que sobe até a Média e cai = "Rejeição da Média no RSI"
+- 29/12/2026 08:26 (343): RSI 54,82 colado ABAIXO da Média 54,94 às 02:43, caiu para 45,86. Ele: 'Observem também a Rejeição da Média no RSI;'. Nós: não citamos (abrimos com a perda da MA7/EMA7). 1ª ocorrência registrada; preço depois: a conferir.
