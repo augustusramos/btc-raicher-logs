@@ -103,6 +103,8 @@ Regra (30/11): acumular ocorrências e só perguntar ao Augustus quando estiver 
 
 ## Stoch K ≈ D acima de 80, fora do trade = só 👀 (sem 🚨)
 - 23/12/2026 21:00 (Diário, fora): K 85,06 < D 85,61 (colados, 2º fechamento depois do cruzamento de 21/12), acima de 80. Ele: sem texto, só "ACIMA" + 👀 no print. Nós: 🚨 CUIDADO (regra 21/12). Contraste com 21/12 21:00 (K 85,89 < D 90,72, no fechamento do cruzamento): ele 🚨 CUIDADO. 1ª ocorrência.
+- 27/12/2026 21:00 (Diário, fora): K 95,36 < D 96,30 (cruzou no fechamento), > 80. Ele: só 'ACIMA' + 👀 no print. Nós: 🚨 (regra 21/12). 2ª ocorrência.
+- 28/12/2026 21:00 (Diário, fora): K 91,71 < D 94,95 (CONFIRMOU o cruzamento bearish), > 80. Ele: 'E o Stoch segue ACIMA da Resistência Superior.' + 'ACIMA' 👀 no print, sem 🚨. Nós: '🚨 StochRSI confirmou o cruzamento bearish, ainda ACIMA da Resistência Superior. CUIDADO! ⬇️'. 3ª ocorrência (contradiz a regra de 21/12 ~23:15, que teve 1 caso). Falta a 4ª e o preço depois (Diário de 29/12) para levar ao Augustus.
 
 ## RSI abaixo do Suporte Inferior vindo de baixo no Diário = "Suporte Inferior atuando como Resistência"
 - 23/12/2026 21:00 (Diário): RSI 41,32 (Suporte Inferior do print 41,86), acima da Média 33,30. Ele: "Suporte Inferior atuando como Resistência no RSI, precisamos nos manter ACIMA da Média!". Já previsto como opcional na regra 19/12 item 4; nós omitimos.
@@ -124,3 +126,6 @@ Regra (30/11): acumular ocorrências e só perguntar ao Augustus quando estiver 
 
 ## Long aberto com Stoch descendo até o 20 = favorável ("testando o Suporte Inferior... queremos um cruzamento bullish daqui")
 - 21/12/2026 08:26 (343): "o StochRSI já arrefeceu bastante" sustentando o long. 26/12/2026 08:26 (343): "Com o StochRSI já bastante arrefecido, nos mantemos" (K 38,26). 26/12/2026 14:09 (343): "StochRSI testando o Suporte Inferior. Seria bom ver um cruzamento bullish a partir daqui. É o que queremos!" (K 24,64 < D 38,02). Nós escrevemos ⬇️ ("perdeu o Suporte Superior" / "indo testar o Suporte Inferior"). 3 ocorrências; proposta futura: com long aberto e Stoch descendo para o 20 sem perder o suporte da posição, seta ↔️ e frase "StochRSI testando o Suporte Inferior; queremos um cruzamento bullish daqui!". Preço depois: a conferir (343 de 26/12 19:52 em diante).
+
+## RSI do Diário entre o Suporte Inferior e a Resistência Inferior = "Seguimos dentro do range no RSI"
+- 28/12/2026 21:00 (Diário): RSI 46,81, entre o Suporte Inferior (41,86 no print) e a Resistência Inferior (50), ACIMA da Média 39,31. Ele: 'Seguimos dentro do range no RSI;' (print 'ABAIXO DA RESISTÊNCIA INFERIOR'). Nós omitimos o RSI (nada mudou). 1ª ocorrência com essa redação.
