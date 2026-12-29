@@ -126,6 +126,14 @@ Regra (30/11): acumular ocorrências e só perguntar ao Augustus quando estiver 
 
 ## Long aberto com Stoch descendo até o 20 = favorável ("testando o Suporte Inferior... queremos um cruzamento bullish daqui")
 - 21/12/2026 08:26 (343): "o StochRSI já arrefeceu bastante" sustentando o long. 26/12/2026 08:26 (343): "Com o StochRSI já bastante arrefecido, nos mantemos" (K 38,26). 26/12/2026 14:09 (343): "StochRSI testando o Suporte Inferior. Seria bom ver um cruzamento bullish a partir daqui. É o que queremos!" (K 24,64 < D 38,02). Nós escrevemos ⬇️ ("perdeu o Suporte Superior" / "indo testar o Suporte Inferior"). 3 ocorrências; proposta futura: com long aberto e Stoch descendo para o 20 sem perder o suporte da posição, seta ↔️ e frase "StochRSI testando o Suporte Inferior; queremos um cruzamento bullish daqui!". Preço depois: a conferir (343 de 26/12 19:52 em diante).
+- 28/12/2026 21:00 (686, long aberto no 343): Stoch K 14,84 < D 20,70, ABAIXO do 20 (na vela aberta já virando). Ele: 'StochRSI está dando a dica!' (positivo). Nós: 'Stoch confirmou ABAIXO do Suporte Inferior, já bastante arrefecido; ⬇️'. 4ª ocorrência do tom positivo com Stoch embaixo e long aberto (1ª no 686). Preço depois: a conferir (686 de 29/12 08:26).
 
 ## RSI do Diário entre o Suporte Inferior e a Resistência Inferior = "Seguimos dentro do range no RSI"
 - 28/12/2026 21:00 (Diário): RSI 46,81, entre o Suporte Inferior (41,86 no print) e a Resistência Inferior (50), ACIMA da Média 39,31. Ele: 'Seguimos dentro do range no RSI;' (print 'ABAIXO DA RESISTÊNCIA INFERIOR'). Nós omitimos o RSI (nada mudou). 1ª ocorrência com essa redação.
+
+## RSI acima do 50 vindo de baixo = "Resistência Inferior agora atuando como Suporte Superior"
+- 28/12/2026 21:00 (343): RSI 53,09, 2º fechamento acima do 50. Ele: 'Confirmamos ACIMA da Resistência Inferior no RSI, agora atuando como Suporte Superior;'. Nós: 'Confirmamos ACIMA da Resistência Inferior no RSI, ainda ABAIXO da Média; ↔️'. 1ª ocorrência dessa redação.
+- 28/12/2026 21:00 (686): RSI fez fundo ~50 e subiu (54,96). Ele: 'Vejam que reação perfeita no Suporte Superior no RSI;'. Nós: 'RSI segue ABAIXO da Média; ⬇️'. Mesma ideia (o 50 como suporte), 1ª no 686.
+
+## Stoch saindo do 20 = "StochRSI dentro do range!! É aqui que a magia acontece!!"
+- 28/12/2026 21:00 (343): K 27,90 > D 15,87, rompeu o 20. Ele: 'StochRSI dentro do range!! É aqui que a magia acontece!!'. Nós: 'Stoch de volta ACIMA do Suporte Inferior! ⬆️' (mesmo sentido). 1ª ocorrência dessa redação.
