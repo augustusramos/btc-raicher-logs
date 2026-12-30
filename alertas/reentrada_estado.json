@@ -83,6 +83,13 @@
       "preco": 48601.64,
       "texto": "Arrefecimento total: Stoch K 0,00 nos 2 fechamentos anteriores e agora K 11,89 > D 3,96 cruzou bullish; mín 47.641 (fundo local)",
       "enviado_em": "2026-12-30 02:5x (Log 343)"
+    },
+    {
+      "tipo": "D",
+      "candle": "2026-12-30 19:52",
+      "preco": 49678.85,
+      "texto": "343 fechou 49.679 ACIMA da Linha Amarela (49.554), a confirmar 02:43; também recuperou a MA21 48.871",
+      "enviado_em": "2026-12-30 20:0x (Log 343)"
     }
   ]
 }
