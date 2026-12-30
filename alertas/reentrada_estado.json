@@ -69,6 +69,20 @@
       "preco": 48236.59,
       "texto": "343 fechou 48.237 ABAIXO da EMA77 343 48.239 (por 2 dólares): zona 1 perdeu a validade",
       "enviado_em": "2026-12-29 08:3x (Log 343)"
+    },
+    {
+      "tipo": "B",
+      "candle": "2026-12-30 02:43",
+      "preco": 48601.64,
+      "texto": "343 fechou ACIMA da MA7 (48.455) com RSI 50,53 ACIMA da Média 50,42, após 4 fechamentos abaixo da MA7",
+      "enviado_em": "2026-12-30 02:5x (Log 343)"
+    },
+    {
+      "tipo": "C",
+      "candle": "2026-12-30 02:43",
+      "preco": 48601.64,
+      "texto": "Arrefecimento total: Stoch K 0,00 nos 2 fechamentos anteriores e agora K 11,89 > D 3,96 cruzou bullish; mín 47.641 (fundo local)",
+      "enviado_em": "2026-12-30 02:5x (Log 343)"
     }
   ]
 }
