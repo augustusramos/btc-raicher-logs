@@ -18,6 +18,7 @@ Atualizar SEMPRE que um trade fechar (regra em prompts/modo_dollynho.md).
 | 8 | short | 01/12 19:52, 59.667 | 03/12 08:26, ~54.593 (alvo Linha Verde Tracejada; mín da vela 52.000) | +8,50% | junto com o Dollynho; pelo fechamento 52.980 seria +11,21% |
 | 9 | long | 03/12 08:26, ~53.900 (est., Rosquinha) | 04/12 02:43, 51.640 (stop: fechou ABAIXO de 52.000) | −4,19% | seguindo o Dollynho (inversão na Rosquinha); stop do Augustus, ele sem stop |
 | 10 | long | 05/12 19:52, 43.292 (arrefecimento total do Stoch) | 10/12 14:09, 47.564 (stop: fechou ABAIXO da MA21) | +9,87% | seguindo o Dollynho ("Suporte na MA21"); máx do trade 51.086 (09/12 19:52) |
+| — | long (aberto) | 23/12 19:52, 46.931 (seguindo o Dollynho) | PARCIAL 31/12 08:26, ~51.003 (est., junto com ele: 'Realizamos parcial aqui') | ~+8,68% na parcial (est.) | resto aberto, 🎯 EMA231 343 (53.733); tamanho da parcial não informado |
 | 11 | long | 12/12 19:52, 48.040 (baliza: ACIMA da MA21 + RSI > 50) | 12/12 21:00, 47.606 (stop: fechou ABAIXO da MA21) | −0,90% | trade nosso; Dollynho sem entrada declarada |
 | 12 | long | 14/12 21:00, 45.693 (arrefecimento total do Stoch) | 15/12 02:43, 44.395 (stop: fechou ABAIXO de 45.030) | −2,84% | trade nosso; Dollynho fora (ordens na Dourada/Azul) |
 | 13 | long | 15/12 08:26, 44.220 (toque na Dourada, ordem do Dollynho) | 16/12 02:43, 44.887 (zerado seguindo ele: fora, aguardando arrefecimento/MA7) | +1,51% | seguindo o Dollynho |
