@@ -594,6 +594,13 @@
    "post": "Log 375. DIÁRIO | 🚨 Breakout da Linha Vermelha!! | Vejam o Bounce no Suporte Inferior no RSI! | Fechamos ACIMA da Resistência Inferior! | Stoch segue favorável! | Seguimos!",
    "print": "ACIMA DA VERMELHA; RSI 'ACIMA DA RESISTÊNCIA SUPERIOR' (rótulo), bounce no 41,86; Stoch 👀; preço 50.022 ~21:08",
    "decisao": "fora no Diário; sem alvo/suporte novo"
+  },
+  "raicher_30_12_2100": {
+   "post": "Diário fechou com rompimento na linha Rosada. RSI fechando em 50.32. Meu alvo está na MA77 nos 62.5 ish. Confirma/Anula o rompimento em 24h.",
+   "linha_rosada": "= Linha Vermelha do Diário (Downtrend de Agulhadas), ~49,4K em 30/12 21:00",
+   "alvo": "MA77 1D (62.832 no nosso dado)",
+   "confirma_anula": "Diário de 31/12 21:00",
+   "prints": "calibracao/raicher/2026-12-30_1D_post.png, _print.png"
   }
  },
  "1W": {
