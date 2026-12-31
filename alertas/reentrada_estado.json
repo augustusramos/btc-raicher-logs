@@ -104,6 +104,13 @@
    "preco": 48820.0,
    "texto": "Toque na zona 1 (48,45–48,93K): mínima 48.820 no 343 fechado 14:09 (fechou 49.039, ABAIXO da MA7); stop ref. fechamento < EMA77 343 48.496; long dos Logs (46.931) segue aberto com o Dollynho",
    "enviado_em": "2026-12-31 14:20 (Log 343)"
+  },
+  {
+   "tipo": "D",
+   "candle": "2026-12-31 19:52",
+   "preco": 49593.75,
+   "texto": "343 fechou 49.594 de volta ACIMA da Linha Amarela (49.473), a confirmar 21:00; mínima 48.962 tocou a MA21 49.036 e voltou; segue ABAIXO da MA7 (próx. vela ~50.083)",
+   "enviado_em": "2026-12-31 20:0x (Log 343)"
   }
  ]
 }
