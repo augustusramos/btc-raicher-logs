@@ -1,95 +1,102 @@
 {
-  "_como_usar": "Estado dos alertas de reentrada (prompts/alerta_reentrada.md). Cada execução lê, compara e grava. Evita repetir o mesmo alerta.",
-  "ativo": true,
-  "criado": "2026-12-26 21:55 (Brasília), pedido do Augustus: 'se tiver alguma reentrada preciso que me avise assim que possível'",
-  "zonas_referencia_26_12_2100": {
-    "zona1_recuo": "48,6–48,9K (MA21/EMA21 343 48.658/48.635, EMA7 3D 48.588, EMA1617 2D 48.781, EMA21 1D 48.863)",
-    "zona2_ultima_linha": "47,9–48,0K (EMA77 343 47.979, MA77 686 47.918)"
+ "_como_usar": "Estado dos alertas de reentrada (prompts/alerta_reentrada.md). Cada execução lê, compara e grava. Evita repetir o mesmo alerta.",
+ "ativo": true,
+ "criado": "2026-12-26 21:55 (Brasília), pedido do Augustus: 'se tiver alguma reentrada preciso que me avise assim que possível'",
+ "zonas_referencia_26_12_2100": {
+  "zona1_recuo": "48,6–48,9K (MA21/EMA21 343 48.658/48.635, EMA7 3D 48.588, EMA1617 2D 48.781, EMA21 1D 48.863)",
+  "zona2_ultima_linha": "47,9–48,0K (EMA77 343 47.979, MA77 686 47.918)"
+ },
+ "alertas_enviados": [
+  {
+   "tipo": "B",
+   "candle": "2026-12-27 14:09",
+   "preco": 49915.53,
+   "texto": "343 fechou ACIMA da MA7 (49.426) com RSI 62,30 ACIMA da Média 61,50",
+   "enviado_em": "2026-12-27 14:20 (Log 343)"
   },
-  "alertas_enviados": [
-    {
-      "tipo": "B",
-      "candle": "2026-12-27 14:09",
-      "preco": 49915.53,
-      "texto": "343 fechou ACIMA da MA7 (49.426) com RSI 62,30 ACIMA da Média 61,50",
-      "enviado_em": "2026-12-27 14:20 (Log 343)"
-    },
-    {
-      "tipo": "D",
-      "candle": "2026-12-27 14:09",
-      "preco": 49915.53,
-      "texto": "343 fechou ACIMA da Linha Amarela (49.820), a confirmar 19:52",
-      "enviado_em": "2026-12-27 14:20 (Log 343)"
-    },
-    {
-      "tipo": "A1",
-      "candle": "2026-12-28 02:43",
-      "preco": 48888.96,
-      "texto": "Toque na zona 1 (48,59–48,86K): mínima 48.889 no 343 em formação; stop ref. fechamento < EMA77 343 48.138",
-      "enviado_em": "2026-12-27 20:59 (alerta agendado)"
-    },
-    {
-      "tipo": "A2",
-      "candle": "2026-12-28 02:43",
-      "preco": 48205.0,
-      "texto": "Toque na zona 2 (47,52–48,17K): mínima 48.205 no 343 em formação; stop ref. fechamento < MA77 686 47.520",
-      "enviado_em": "2026-12-28 02:00 (alerta agendado)"
-    },
-    {
-      "tipo": "A2",
-      "candle": "2026-12-28 08:26",
-      "preco": 47643.75,
-      "texto": "Zona 2 (47,52–48,17K) aprofundada: mínima 47.644 no 343 em formação, 0,26% acima da MA77 686 47.520; stop ref. fechamento < MA77 686 47.520 / MA49 343 47.584",
-      "enviado_em": "2026-12-28 06:05 (alerta agendado)"
-    },
-    {
-      "tipo": "A1",
-      "candle": "2026-12-28 08:26",
-      "preco": 47643.75,
-      "texto": "Zona 1 (48,59–48,90K) atravessada no mesmo candle (citada no alerta A2); stop ref. fechamento < EMA77 343 48.169",
-      "enviado_em": "2026-12-28 06:05 (alerta agendado)"
-    },
-    {
-      "tipo": "C",
-      "candle": "2026-12-28 14:09",
-      "preco": 48560.34,
-      "texto": "Arrefecimento total: Stoch K 0,27 (<1) no fechamento anterior e agora K 5,49 > D 2,98 cruzou bullish no fechamento; mín 48.058 dentro das zonas 1 (48,59–48,90K) e 2 (47,38–48,17K); sem B (ABAIXO da MA7 49.069, RSI 49,24 < Média 56,43)",
-      "enviado_em": "2026-12-28 14:12 (alerta agendado)"
-    },
-    {
-      "tipo": "A2",
-      "candle": "2026-12-29 08:26",
-      "preco": 48127.55,
-      "texto": "Toque na zona 2 (47,12–48,24K): mínima 48.128 no 343 fechado; stop ref. fechamento < MA77 686 47.123 / MA49 343 47.872",
-      "enviado_em": "2026-12-29 08:3x (Log 343)"
-    },
-    {
-      "tipo": "E1",
-      "candle": "2026-12-29 08:26",
-      "preco": 48236.59,
-      "texto": "343 fechou 48.237 ABAIXO da EMA77 343 48.239 (por 2 dólares): zona 1 perdeu a validade",
-      "enviado_em": "2026-12-29 08:3x (Log 343)"
-    },
-    {
-      "tipo": "B",
-      "candle": "2026-12-30 02:43",
-      "preco": 48601.64,
-      "texto": "343 fechou ACIMA da MA7 (48.455) com RSI 50,53 ACIMA da Média 50,42, após 4 fechamentos abaixo da MA7",
-      "enviado_em": "2026-12-30 02:5x (Log 343)"
-    },
-    {
-      "tipo": "C",
-      "candle": "2026-12-30 02:43",
-      "preco": 48601.64,
-      "texto": "Arrefecimento total: Stoch K 0,00 nos 2 fechamentos anteriores e agora K 11,89 > D 3,96 cruzou bullish; mín 47.641 (fundo local)",
-      "enviado_em": "2026-12-30 02:5x (Log 343)"
-    },
-    {
-      "tipo": "D",
-      "candle": "2026-12-30 19:52",
-      "preco": 49678.85,
-      "texto": "343 fechou 49.679 ACIMA da Linha Amarela (49.554), a confirmar 02:43; também recuperou a MA21 48.871",
-      "enviado_em": "2026-12-30 20:0x (Log 343)"
-    }
-  ]
+  {
+   "tipo": "D",
+   "candle": "2026-12-27 14:09",
+   "preco": 49915.53,
+   "texto": "343 fechou ACIMA da Linha Amarela (49.820), a confirmar 19:52",
+   "enviado_em": "2026-12-27 14:20 (Log 343)"
+  },
+  {
+   "tipo": "A1",
+   "candle": "2026-12-28 02:43",
+   "preco": 48888.96,
+   "texto": "Toque na zona 1 (48,59–48,86K): mínima 48.889 no 343 em formação; stop ref. fechamento < EMA77 343 48.138",
+   "enviado_em": "2026-12-27 20:59 (alerta agendado)"
+  },
+  {
+   "tipo": "A2",
+   "candle": "2026-12-28 02:43",
+   "preco": 48205.0,
+   "texto": "Toque na zona 2 (47,52–48,17K): mínima 48.205 no 343 em formação; stop ref. fechamento < MA77 686 47.520",
+   "enviado_em": "2026-12-28 02:00 (alerta agendado)"
+  },
+  {
+   "tipo": "A2",
+   "candle": "2026-12-28 08:26",
+   "preco": 47643.75,
+   "texto": "Zona 2 (47,52–48,17K) aprofundada: mínima 47.644 no 343 em formação, 0,26% acima da MA77 686 47.520; stop ref. fechamento < MA77 686 47.520 / MA49 343 47.584",
+   "enviado_em": "2026-12-28 06:05 (alerta agendado)"
+  },
+  {
+   "tipo": "A1",
+   "candle": "2026-12-28 08:26",
+   "preco": 47643.75,
+   "texto": "Zona 1 (48,59–48,90K) atravessada no mesmo candle (citada no alerta A2); stop ref. fechamento < EMA77 343 48.169",
+   "enviado_em": "2026-12-28 06:05 (alerta agendado)"
+  },
+  {
+   "tipo": "C",
+   "candle": "2026-12-28 14:09",
+   "preco": 48560.34,
+   "texto": "Arrefecimento total: Stoch K 0,27 (<1) no fechamento anterior e agora K 5,49 > D 2,98 cruzou bullish no fechamento; mín 48.058 dentro das zonas 1 (48,59–48,90K) e 2 (47,38–48,17K); sem B (ABAIXO da MA7 49.069, RSI 49,24 < Média 56,43)",
+   "enviado_em": "2026-12-28 14:12 (alerta agendado)"
+  },
+  {
+   "tipo": "A2",
+   "candle": "2026-12-29 08:26",
+   "preco": 48127.55,
+   "texto": "Toque na zona 2 (47,12–48,24K): mínima 48.128 no 343 fechado; stop ref. fechamento < MA77 686 47.123 / MA49 343 47.872",
+   "enviado_em": "2026-12-29 08:3x (Log 343)"
+  },
+  {
+   "tipo": "E1",
+   "candle": "2026-12-29 08:26",
+   "preco": 48236.59,
+   "texto": "343 fechou 48.237 ABAIXO da EMA77 343 48.239 (por 2 dólares): zona 1 perdeu a validade",
+   "enviado_em": "2026-12-29 08:3x (Log 343)"
+  },
+  {
+   "tipo": "B",
+   "candle": "2026-12-30 02:43",
+   "preco": 48601.64,
+   "texto": "343 fechou ACIMA da MA7 (48.455) com RSI 50,53 ACIMA da Média 50,42, após 4 fechamentos abaixo da MA7",
+   "enviado_em": "2026-12-30 02:5x (Log 343)"
+  },
+  {
+   "tipo": "C",
+   "candle": "2026-12-30 02:43",
+   "preco": 48601.64,
+   "texto": "Arrefecimento total: Stoch K 0,00 nos 2 fechamentos anteriores e agora K 11,89 > D 3,96 cruzou bullish; mín 47.641 (fundo local)",
+   "enviado_em": "2026-12-30 02:5x (Log 343)"
+  },
+  {
+   "tipo": "D",
+   "candle": "2026-12-30 19:52",
+   "preco": 49678.85,
+   "texto": "343 fechou 49.679 ACIMA da Linha Amarela (49.554), a confirmar 02:43; também recuperou a MA21 48.871",
+   "enviado_em": "2026-12-30 20:0x (Log 343)"
+  },
+  {
+   "tipo": "D",
+   "candle": "2026-12-30 21:00 (Diário)",
+   "preco": 49947.42,
+   "texto": "Diário fechou 49.947 ACIMA da Linha Vermelha do Diário (49.398) com RSI 1D 50,32 > 50, a confirmar 31/12; 343 confirmou ACIMA da Linha Amarela",
+   "enviado_em": "2026-12-30 21:1x (Log 375)"
+  }
+ ]
 }
