@@ -97,6 +97,13 @@
    "preco": 49947.42,
    "texto": "Diário fechou 49.947 ACIMA da Linha Vermelha do Diário (49.398) com RSI 1D 50,32 > 50, a confirmar 31/12; 343 confirmou ACIMA da Linha Amarela",
    "enviado_em": "2026-12-30 21:1x (Log 375)"
+  },
+  {
+   "tipo": "A1",
+   "candle": "2026-12-31 14:09",
+   "preco": 48820.0,
+   "texto": "Toque na zona 1 (48,45–48,93K): mínima 48.820 no 343 fechado 14:09 (fechou 49.039, ABAIXO da MA7); stop ref. fechamento < EMA77 343 48.496; long dos Logs (46.931) segue aberto com o Dollynho",
+   "enviado_em": "2026-12-31 14:20 (Log 343)"
   }
  ]
 }
