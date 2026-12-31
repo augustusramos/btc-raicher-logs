@@ -533,7 +533,13 @@ Dollynho 21/12 08:26 (343): "Senhores, manterei a posição aqui, sobretudo pq o
 - Enquanto não toca: linha de ação "Seguimos fora. Ele segue comprado e renova compras na Linha Azul (valor); entramos junto se chegarmos lá." (1 número). O gatilho de long normal (343 fechando ACIMA da MA7 com o RSI ACIMA da Média, ou arrefecimento total do Stoch) continua valendo; vale o que vier primeiro.
 - Se ele mudar o plano (sair, outro nível, entrar antes), seguimos o que ele disser. Se o Augustus vetar, apague esta seção.
 
-## Stoch cruzando bearish ACIMA de 80 estando FORA = 🚨 CUIDADO (Augustus aprovou, 21/12 ~23:15) — VALE SEMPRE
+## Stoch ACIMA de 80 cruzado para baixo = "Stoch segue favorável!" (Augustus aprovou, 30/12 ~21:40: "pode seguir o que ele faz") — VALE SEMPRE; SUBSTITUI a seção de 21/12 logo abaixo
+Base: 5 ocorrências dele (23/12, 27/12, 28/12, 29/12 e 30/12 21:00, Diário, fora; calibracao/padroes_em_observacao.md): com o Stoch ACIMA de 80 e K ABAIXO da D, ele não usa 🚨 ("Stoch segue favorável!" / "StochRSI segue ACIMA da Resistência Superior."). O 🚨 de 29/12 errou no preço (Diário +4% em 30/12).
+- Em qualquer timeframe, dentro ou fora do trade: Stoch fechando ACIMA de 80, cruzado para baixo ou não → "Stoch segue favorável!" / "StochRSI segue ACIMA da Resistência Superior!" com seta ⬆️ (ou ↔️ se K e D estão caindo juntos). Sem 🚨, sem "CUIDADO", sem ressalva de Stoch no veredito.
+- "🚨 Perdemos a Resistência Superior no Stoch! CUIDADO!!" ⬇️ SÓ quando o Stoch fecha ABAIXO de 80.
+- Só redação e seta: não muda ⚖️, entrada, stop nem alvo.
+
+## (SUBSTITUÍDA em 30/12 pela seção acima) Stoch cruzando bearish ACIMA de 80 estando FORA = 🚨 CUIDADO (Augustus aprovou, 21/12 ~23:15)
 Base: Dollynho 21/12 21:00 (Diário, fora, preço já ABAIXO da MA7): "StochRSI ainda ACIMA da Resistência Superior, mas cruzou e está ensaiando perdê-la! CUIDADO!" + 🚨 no print (K 85,89 < D 90,72). Ajusta o item 2 da regra de 19/12 ~22:05:
 - FORA do trade: Stoch com K ABAIXO da D (cruzou no fechamento ou já cruzado) e ainda ACIMA de 80 → "🚨 StochRSI ainda ACIMA da Resistência Superior, mas cruzou e está ensaiando perdê-la! CUIDADO!" com seta ⬇️. Vale para 343, 686, Diário e prazos maiores.
 - COM TRADE LONG ABERTO: segue o item 2 de 19/12 ("StochRSI cruzando, fiquemos atentos! Queremos nos manter ACIMA da Resistência Superior." ↔️, sem 🚨).
