@@ -132,6 +132,13 @@
    "preco": 48580.0,
    "texto": "Toque na zona 2 (47,48–48,60K): mínima 48.580 tocou a EMA77 343 48.600 e voltou; stop ref. fechamento < MA77 686 47.484; MA77 343 (BTFD dele) 47.835 não tocada",
    "enviado_em": "2027-01-01 14:2x (Log 343)"
+  },
+  {
+   "tipo": "DOLLY-MA77-343",
+   "candle": "2027-01-01 19:52",
+   "preco": 47645.0,
+   "texto": "Toque na MA77 do 343 (47.861 ao vivo), nível de compra dele ('Compraremos o diploma na MA77!' 14:09): mínima 47.645 no 343 em formação, preço 47.741 às 18:39; MA77 686 47.502 não tocada; alerta forte se fechar < MA77 343",
+   "enviado_em": "2027-01-01 18:4x (análise ao vivo pedida pelo Augustus no chat)"
   }
  ]
 }
