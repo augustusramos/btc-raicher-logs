@@ -111,6 +111,13 @@
    "preco": 49593.75,
    "texto": "343 fechou 49.594 de volta ACIMA da Linha Amarela (49.473), a confirmar 21:00; mínima 48.962 tocou a MA21 49.036 e voltou; segue ABAIXO da MA7 (próx. vela ~50.083)",
    "enviado_em": "2026-12-31 20:0x (Log 343)"
+  },
+  {
+   "tipo": "D",
+   "candle": "2027-01-01 08:26",
+   "preco": 49515.38,
+   "texto": "343 fechou 49.515 ACIMA da Linha Amarela (~49.430), a confirmar 14:09; recuperou a EMA7 49.496, ainda ABAIXO da MA7 49.833",
+   "enviado_em": "2027-01-01 08:3x (Log 343)"
   }
  ]
 }
