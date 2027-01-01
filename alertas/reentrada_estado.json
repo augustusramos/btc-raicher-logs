@@ -118,6 +118,20 @@
    "preco": 49515.38,
    "texto": "343 fechou 49.515 ACIMA da Linha Amarela (~49.430), a confirmar 14:09; recuperou a EMA7 49.496, ainda ABAIXO da MA7 49.833",
    "enviado_em": "2027-01-01 08:3x (Log 343)"
+  },
+  {
+   "tipo": "A1",
+   "candle": "2027-01-01 14:09",
+   "preco": 48580.0,
+   "texto": "Toque na zona 1 (48,67–48,96K): mínima 48.580 no 343 fechado 14:09 (fechou 49.218, ACIMA da MA21 49.125, ABAIXO da MA7); stop ref. fechamento < EMA77 343 48.600",
+   "enviado_em": "2027-01-01 14:2x (Log 343)"
+  },
+  {
+   "tipo": "A2",
+   "candle": "2027-01-01 14:09",
+   "preco": 48580.0,
+   "texto": "Toque na zona 2 (47,48–48,60K): mínima 48.580 tocou a EMA77 343 48.600 e voltou; stop ref. fechamento < MA77 686 47.484; MA77 343 (BTFD dele) 47.835 não tocada",
+   "enviado_em": "2027-01-01 14:2x (Log 343)"
   }
  ]
 }
