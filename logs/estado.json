@@ -871,5 +871,11 @@
   "postura": "31/12 21:00 (dez FECHADO): 59.539→49.320 (−17,16%), máx 61.428, mín 40.782; PERDEU EMA77 56.921 e MA77 (rosquinha) 54.393; RSI 39,05 < Média 47,19; Stoch 13,77 perdeu o 20 | ",
   "atualizado": "2026-12-31 21:00"
  },
- "atualizado": "2027-01-01 14:09 (Brasília)"
+ "atualizado": "2027-01-01 14:09 (Brasília)",
+ "2M": {
+  "raicher_01_01_2225": "Raicher 01/01 22:25 (print): 2M de nov-dez fechou 'na MA42, fundo em todos os outros ciclos' (4ª vez); RSI 2M em ATL apoiado no Suporte Inferior (1ª vez na história); Stoch ainda não zerou = pode haver dip ainda neste 2M (jan-fev); 'Qualquer D será devidamente B' (dip = compra). Nossos dados (Bitstamp): fechamento 49.320, MA42 2M ~50.530 (−2,4%), RSI 44,91 < Média 63,25, Stoch K 16,3 > D 15,3. Longo prazo: não muda o trade 343/686."
+ },
+ "3M": {
+  "raicher_01_01_2225": "Raicher 01/01 22:25 (print): 3M de out-dez fechou 'na MA28, fundo histórico nesse intervalo'; RSI 3M em ATL; Stoch 'com cara de querer cruzar' = inversão esperada neste 3M (jan-mar); 'aproveite a oportunidade geracional'. Nossos dados (1M reagrupado em trimestres): fechamento 49.320, MA28 3M ~50.368 (−2,1%). 3M não está no config; longo prazo, não muda o trade 343/686."
+ }
 }
