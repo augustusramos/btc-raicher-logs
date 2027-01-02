@@ -160,6 +160,13 @@
    "preco": 47562.31,
    "texto": "343 fechou ABAIXO da EMA77 343 (48.573): zona 1 perdeu a validade; também ABAIXO da MA77 343 (47.859)",
    "enviado_em": "2027-01-01 19:5x (Log 343)"
+  },
+  {
+   "tipo": "E2",
+   "candle": "2027-01-01 21:00",
+   "preco": 47316.95,
+   "texto": "343 fechou 47.317 ABAIXO da MA77 686 (47.494): suporte dele perdido, sem reentrada no recuo por ora; mín 46.919 tocou a entrada do long 46.931; também CONFIRMOU ABAIXO da MA77 343 47.873",
+   "enviado_em": "2027-01-01 21:1x (Log 377)"
   }
  ]
 }
